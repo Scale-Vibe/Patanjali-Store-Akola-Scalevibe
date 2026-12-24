@@ -1,0 +1,25 @@
+{
+  "name": "Patanjali Store, Akola (MH)",
+  "short_name": "Patanjali Akola",
+  "description": "Order Patanjali products from Patanjali Store, Akola (MH).",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFF8E7",
+  "theme_color": "#3F6B2A",
+  "icons": [
+    {
+      "src": "akolacustomer.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "akolacustomer.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
