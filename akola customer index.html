@@ -1,0 +1,1519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#3F6B2A">
+<meta name="google" content="notranslate">
+<title>Patanjali Store, Akola (MH)</title>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="akolacustomer.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Patanjali Akola">
+<style>
+:root{--bg:#FFF8E7;--card:#FFFDF5;--pista:#93C572;--deep:#3F6B2A;--tint:#E6F0D9;--text:#1E2E14;--muted:#667A52;--amber:#E8A33D;--line:#E9E3C8;--ok:#1F8A3E;--sh:0 4px 16px rgba(30,46,20,.08);--hh:64px}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Devanagari",sans-serif;font-size:17px;max-width:480px;margin:0 auto;min-height:100vh;padding-bottom:170px}
+body.lock{overflow:hidden;height:100vh;padding-bottom:0}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+[hidden]{display:none!important}
+svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
+.serif{font-family:Georgia,"Noto Serif Devanagari",serif}
+.primary{width:100%;min-height:56px;border-radius:28px;background:linear-gradient(135deg,#3F6B2A,#5A8A3E);color:#fff;font-weight:700;font-size:18px;box-shadow:0 8px 20px rgba(63,107,42,.25);display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none}
+.ghost{min-height:52px;border-radius:26px;border:1.5px solid var(--deep);color:var(--deep);font-weight:700;width:100%;margin-top:12px}
+
+.link{color:var(--deep);font-weight:700;min-height:48px;padding:0 14px}
+.seg{display:inline-flex;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:3px;gap:2px}
+.seg button{min-width:36px;height:40px;padding:0 6px;border-radius:11px;font-weight:800;font-size:14px;color:var(--muted);transition:background .25s,color .25s}
+.seg button.on{background:var(--deep);color:#fff}
+
+/* greeting + banners */
+.hello{margin:4px 16px 0;font-weight:800;color:var(--deep);font-size:17px}
+.hello[hidden]{display:none}
+.slide.ib{padding:0;cursor:pointer;background:var(--tint)}
+.slide.ib img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.slide.ib .cap{position:absolute;left:0;right:0;bottom:0;padding:22px 16px 12px;background:linear-gradient(transparent,rgba(0,0,0,.55));color:#fff;font-weight:800;font-size:18px}
+.who{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.who .link{min-height:40px;padding:0 6px}
+.retry{grid-column:1/-1;text-align:center;padding:30px 0}
+.retry .ghost{width:auto;padding:0 28px;display:inline-block}
+
+/* header */
+header{position:sticky;top:0;z-index:20;height:var(--hh);background:rgba(255,248,231,.95);backdrop-filter:blur(10px);padding:0 12px;display:flex;align-items:center;gap:8px}
+.lg{width:42px;height:42px;border-radius:13px;background:var(--card);display:grid;place-items:center;color:var(--deep);box-shadow:var(--sh);flex:0 0 42px}
+.bt{flex:1;min-width:0;line-height:1.12;font-weight:800;color:var(--deep);font-size:16px}
+.bt span{display:block;white-space:nowrap}
+.hb{min-width:44px;height:44px;border-radius:14px;background:var(--deep);color:#fff;display:grid;place-items:center;box-shadow:var(--sh);flex:0 0 44px}
+.srch{position:sticky;top:var(--hh);z-index:19;padding:2px 12px 8px;background:linear-gradient(var(--bg) 75%,rgba(255,248,231,0))}
+.srch label{display:block;position:relative}
+.srch svg{position:absolute;left:16px;top:50%;transform:translateY(-50%);color:var(--muted);width:22px;height:22px}
+.srch input{width:100%;min-height:52px;border-radius:16px;border:1.5px solid var(--line);background:var(--card);padding:0 16px 0 48px;font:inherit;font-size:17px;color:var(--text);outline:none}
+.srch input:focus{border-color:var(--pista)}
+
+/* home */
+.loc{display:flex;align-items:center;gap:8px;margin:4px 14px 0;font-size:14px;color:var(--muted)}
+.loc svg{width:18px;height:18px;color:var(--deep)}
+.loc span{flex:1;min-width:0}
+.call{display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:0 14px;border-radius:21px;background:var(--card);border:1.5px solid var(--line);color:var(--deep);font-weight:700;font-size:14px;text-decoration:none}
+.call svg{width:16px;height:16px}
+.chips{display:flex;gap:10px;overflow-x:auto;padding:10px 14px 4px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;min-height:46px;padding:0 18px;border-radius:24px;background:var(--card);border:1.5px solid var(--line);font-size:16px;font-weight:600;white-space:nowrap;transition:background .3s,color .3s,transform .2s}
+.chip:active{transform:scale(.95)}
+.chip.on{background:var(--deep);border-color:var(--deep);color:#fff}
+.banner{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:12px 14px 4px;scrollbar-width:none}
+.banner::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:center;border-radius:20px;padding:20px 18px 0;min-height:166px;position:relative;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--sh)}
+.slide .k{font-size:11.5px;font-weight:800;letter-spacing:1.2px;opacity:.85;margin-bottom:8px}
+.slide h2{font-size:26px;line-height:1.14;margin-bottom:6px;max-width:82%}
+.slide p{font-size:14.5px;max-width:74%;opacity:.92}
+.slide .strip{margin:auto -18px 0;padding:9px 18px;font-size:12.5px;font-weight:700;letter-spacing:.3px;background:rgba(0,0,0,.18);margin-top:14px}
+.slide .wm{position:absolute;right:-14px;top:14px;width:130px;height:130px;opacity:.2;stroke-width:1}
+.s1{background:linear-gradient(135deg,#2F5420,#4C7A33);color:#F4F9EC}
+.s2{background:linear-gradient(135deg,#B9DB9A,#93C572);color:#1E2E14}
+.s3{background:linear-gradient(135deg,#FFFDF5,#E6F0D9);color:#2F5420;border:1px solid var(--line)}
+.s3 .strip{background:#3F6B2A;color:#fff}
+.dots{display:flex;gap:6px;justify-content:center;margin:8px 0 2px}
+.dots i{width:7px;height:7px;border-radius:4px;background:#cdd7bb;transition:width .3s,background .3s}
+.dots i.on{width:22px;background:var(--deep)}
+.sech{display:flex;justify-content:space-between;align-items:baseline;padding:12px 16px 2px}
+.sech h3{font-size:20px}
+.sech small{color:var(--muted)}
+
+/* products */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;padding:10px 12px}
+.card{background:var(--card);border-radius:20px;padding:10px;box-shadow:var(--sh);display:flex;flex-direction:column;min-width:0;position:relative}
+.card.in{animation:rise .42s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(12px) scale(.98)}to{opacity:1;transform:none}}
+.img{aspect-ratio:1/1;border-radius:14px;background:linear-gradient(145deg,#E6F0D9,#D3E6BD);display:grid;place-items:center;color:var(--deep);overflow:hidden;margin-bottom:8px}
+.img svg{width:46px;height:46px;stroke-width:1.3;opacity:.75}
+.img img{width:100%;height:100%;object-fit:cover}
+.n{font-weight:800;font-size:15.5px;line-height:1.25;min-height:39px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.sizes{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}
+.sz{min-height:38px;padding:0 11px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);font-size:13.5px;font-weight:600;transition:background .2s,color .2s}
+.sz.on{background:var(--deep);color:#fff;border-color:var(--deep)}
+.vsel{width:100%;min-height:44px;margin-top:8px;border-radius:12px;border:1.5px solid var(--line);background:#fff;padding:0 10px;font:inherit;font-size:14.5px;color:var(--text)}
+.one{margin-top:6px;font-size:13.5px;color:var(--muted);min-height:20px}
+.pr{margin:8px 0 10px;line-height:1.25}
+.pr b{font-size:21px;font-family:Georgia,serif}
+.pr .sp{display:block;font-size:12px;color:var(--ok);font-weight:800;letter-spacing:.3px}
+.pr .mp{font-size:12px;color:var(--muted);margin-left:5px}
+.pr .mr{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:2px}
+.pr s{font-size:13px;color:#8a9a78}
+.off{display:inline-block;font-size:12px;font-weight:800;color:#fff;background:var(--ok);border-radius:8px;padding:2px 7px}
+.pr .sv{display:inline-block;margin-top:4px;font-size:13px;font-weight:800;color:var(--ok);background:#E3F4E6;border-radius:8px;padding:2px 8px}
+.buy{margin-top:auto}
+.add{width:100%;min-height:48px;border-radius:14px;background:var(--deep);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;gap:8px;transition:transform .2s}
+.add:active{transform:scale(.95)}
+.add svg{width:20px;height:20px}
+.step{display:flex;align-items:center;justify-content:space-between;background:var(--deep);color:#fff;border-radius:14px;min-height:48px}
+.step button{width:52px;height:48px;display:grid;place-items:center}
+.step svg{width:20px;height:20px;stroke-width:2.3}
+.step span{font-weight:800;font-size:18px}
+.out{position:absolute;inset:0;border-radius:20px;background:rgba(255,253,245,.85);display:grid;place-items:center;font-weight:800;color:#9A3B2E;font-size:17px;text-align:center;padding:8px}
+.none{grid-column:1/-1;text-align:center;color:var(--muted);padding:34px 0}
+.more{display:block;margin:6px auto 0;min-height:48px;padding:0 24px;border-radius:24px;border:1.5px solid var(--deep);color:var(--deep);font-weight:700}
+.skg .sk{border-radius:20px;height:270px}
+.sk{background:linear-gradient(90deg,#EFE9CF 25%,#F8F3DF 37%,#EFE9CF 63%);background-size:400% 100%;animation:sh 1.3s infinite}
+@keyframes sh{0%{background-position:100% 50%}100%{background-position:0 50%}}
+
+/* categories (two pane) */
+.catwrap{display:flex;height:calc(100vh - var(--hh) - 62px - 92px);height:calc(100dvh - var(--hh) - 62px - 92px);border-top:1px solid var(--line)}
+.lpane{width:96px;flex:0 0 96px;overflow-y:auto;overscroll-behavior:contain;background:var(--card);position:relative;scrollbar-width:none}
+.lpane::-webkit-scrollbar{display:none}
+.lind{position:absolute;left:0;top:0;width:4px;height:60px;background:var(--deep);border-radius:0 4px 4px 0;transition:transform .3s cubic-bezier(.3,.8,.3,1),height .3s}
+.lm{width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 6px;font-size:13px;line-height:1.2;font-weight:600;color:var(--muted);text-align:center;transition:background .25s,color .25s}
+.lm .lic{width:46px;height:46px;border-radius:50%;background:var(--tint);display:grid;place-items:center;color:var(--deep);transition:transform .3s,background .3s}
+.lm .lic img{width:100%;height:100%;object-fit:contain;display:block;pointer-events:none;filter:drop-shadow(0 3px 5px rgba(30,46,20,.18))}
+.lm.on{background:var(--bg);color:var(--deep);font-weight:800}
+.lm.on .lic{background:var(--pista);transform:scale(1.08)}
+.lm.on .lic svg{animation:pop .45s}
+@keyframes pop{0%{transform:scale(.6) rotate(-12deg)}60%{transform:scale(1.25) rotate(6deg)}100%{transform:scale(1)}}
+.rpane{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:12px 12px 24px}
+.rpane.swap{animation:swap .25s ease-out}
+@keyframes swap{from{opacity:.2;transform:translateX(14px)}to{opacity:1;transform:none}}
+.rh{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px}
+.rh h3{font-size:19px;line-height:1.2}
+.rh button{display:flex;align-items:center;gap:2px;color:var(--deep);font-weight:700;font-size:14px;min-height:44px;white-space:nowrap}
+.rh button svg{width:16px;height:16px;stroke-width:2.2}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px 8px}
+.tile{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;font-size:13px;font-weight:600;line-height:1.22;padding:4px 0;transition:transform .2s}
+.tile:active{transform:scale(.94)}
+.tile .tc{width:70px;height:70px;border-radius:22px;display:grid;place-items:center;color:var(--deep);box-shadow:var(--sh)}
+.tile .tc svg{width:34px;height:34px;stroke-width:1.5}
+.tile .tc img{width:100%;height:100%;object-fit:contain;display:block;pointer-events:none;filter:drop-shadow(0 4px 6px rgba(30,46,20,.2))}
+.tile small{color:var(--muted);font-weight:500;font-size:12px}
+.t0{background:linear-gradient(145deg,#E6F0D9,#CFE3B8)}.t1{background:linear-gradient(145deg,#F3EBCB,#E5D9A8)}.t2{background:linear-gradient(145deg,#DCEBD0,#B9DB9A)}.t3{background:linear-gradient(145deg,#EEF3DC,#D9E7B8)}
+
+/* product list screen */
+.vh{display:flex;align-items:center;gap:10px;margin:6px 12px 8px}
+.vh .hb{background:var(--card);color:var(--deep);border:1.5px solid var(--line);box-shadow:none}
+.vh h2{font-size:21px;flex:1;min-width:0;line-height:1.2}
+.vh small{color:var(--muted);font-size:14px;white-space:nowrap}
+.view{padding:0}
+.box{background:var(--card);border-radius:20px;padding:14px;box-shadow:var(--sh);margin:0 12px 12px}
+.box h3{font-size:18px;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.empty{text-align:center;padding:50px 20px}
+.empty svg{width:72px;height:72px;color:#b9b08a;stroke-width:1.3;margin-bottom:10px}
+.empty h2{font-size:28px;margin-bottom:6px}
+.empty p{color:var(--muted);margin-bottom:20px}
+.li{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.li:last-of-type{border:0}
+.li .t{flex:1;min-width:0}
+.li .t b{display:block;font-size:15.5px;line-height:1.25}
+.li .t small{display:block;color:var(--muted);font-size:13.5px}
+.li .t .sv2{color:var(--ok);font-weight:700}
+.li .t s{color:#8a9a78}
+.mini{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:12px;background:#fff}
+.mini button{width:38px;height:44px;display:grid;place-items:center}
+.mini span{min-width:22px;text-align:center;font-weight:800}
+.mini svg{width:18px;height:18px}
+.trash{width:44px;height:44px;border-radius:12px;border:1.5px solid var(--line);display:grid;place-items:center;color:#9A3B2E}
+.row{display:flex;justify-content:space-between;padding:6px 0;font-size:16px}
+.row.g{color:var(--ok);font-weight:700}
+.row.tt{font-size:20px;font-weight:800;border-top:1px dashed var(--line);margin-top:6px;padding-top:10px;font-family:Georgia,serif}
+.banner2{margin:0 12px 12px;background:#E3F4E6;color:#17692F;border-radius:14px;padding:12px 14px;font-weight:700;font-size:15px}
+.hint{background:var(--tint);border-radius:12px;padding:12px;font-size:14.5px;color:#2F5420;margin-bottom:8px}
+label.l{display:block;font-weight:700;margin:12px 0 6px}
+select.f,.fld,textarea{width:100%;min-height:52px;border-radius:14px;border:1.5px solid var(--line);background:#fff;padding:12px 14px;font:inherit;font-size:17px;color:var(--text);outline:none}
+textarea{min-height:80px;resize:vertical}
+select.f:focus,.fld:focus,textarea:focus{border-color:var(--pista)}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opt{border:2px solid var(--line);border-radius:16px;padding:14px;text-align:left;background:var(--card);min-height:84px;display:flex;flex-direction:column;gap:4px;transition:border-color .3s,background .3s}
+.opt svg{color:var(--deep);width:26px;height:26px}
+.opt b{font-size:16px}
+.opt small{color:var(--muted);font-size:13px}
+.opt.on{border-color:var(--deep);background:#EAF3E0}
+.opt.dis{opacity:.5}
+.msg{font-size:14.5px;color:var(--muted);margin-top:10px}
+.final{position:fixed;left:50%;transform:translateX(-50%);bottom:88px;width:min(480px,100%);background:var(--card);padding:12px 14px;box-shadow:0 -6px 20px rgba(30,46,20,.12);border-radius:20px 20px 0 0;z-index:30}
+.final .r{display:flex;justify-content:space-between;font-weight:800;font-size:18px;margin-bottom:10px}
+.done{text-align:center;padding:26px 16px}
+.done .ck{width:84px;height:84px;border-radius:50%;background:var(--deep);color:#fff;display:grid;place-items:center;margin:0 auto 16px;animation:pop2 .5s}
+.done .ck svg{width:44px;height:44px;stroke-width:2.5}
+@keyframes pop2{0%{transform:scale(.3);opacity:0}70%{transform:scale(1.1)}100%{transform:scale(1);opacity:1}}
+.done h2{font-size:28px;margin-bottom:4px}
+.done .sn{color:var(--muted);font-weight:700;margin-bottom:8px}
+.done .no{font-size:24px;font-weight:800;color:var(--deep);margin:6px 0 16px;font-family:Georgia,serif}
+.done .box{text-align:left;margin:0 0 14px}
+.wa{background:#1FA855}
+.ord{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.pill2{font-size:13px;font-weight:800;border-radius:10px;padding:4px 10px;background:var(--tint);color:var(--deep)}
+.sum{font-size:14.5px;color:var(--muted);margin:6px 0 10px}
+
+/* floating */
+.fab{position:fixed;right:max(12px,calc(50% - 228px));bottom:98px;z-index:25;background:var(--deep);color:#fff;border-radius:28px;min-height:54px;padding:0 18px;display:flex;align-items:center;gap:10px;font-weight:800;box-shadow:0 10px 24px rgba(30,46,20,.3)}
+.fab span{background:var(--card);color:var(--deep);border-radius:14px;padding:3px 10px}
+.bumpy{animation:bump .5s}
+@keyframes bump{0%{transform:scale(1)}35%{transform:scale(1.2)}100%{transform:scale(1)}}
+nav{position:fixed;left:50%;transform:translateX(-50%);bottom:10px;width:min(456px,calc(100% - 20px));background:var(--card);border-radius:28px;display:flex;padding:6px;box-shadow:0 10px 30px rgba(30,46,20,.16);z-index:30;margin-bottom:env(safe-area-inset-bottom,0px)}
+nav .pl{position:absolute;left:6px;top:6px;bottom:6px;width:calc((100% - 12px)/4);background:var(--deep);border-radius:22px;transform:translateX(calc(var(--i,0)*100%));transition:transform .35s cubic-bezier(.3,.9,.3,1)}
+nav button{position:relative;flex:1;min-height:56px;border-radius:22px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:12.5px;font-weight:600;color:var(--muted);transition:color .3s}
+nav button.on{color:#fff}
+nav button svg{transition:fill .3s}
+nav button.on svg{fill:rgba(255,255,255,.2)}
+nav button.pop svg{animation:pop .5s}
+nav .nb{position:absolute;top:2px;right:calc(50% - 26px);background:var(--amber);color:#2b1d00;font-size:11.5px;font-weight:800;min-width:20px;height:20px;border-radius:10px;display:none;place-items:center;padding:0 5px;border:2px solid var(--card)}
+nav .nb.show{display:grid}
+.fly{position:fixed;left:0;top:0;width:44px;height:44px;border-radius:50%;background:var(--pista);color:var(--deep);display:grid;place-items:center;z-index:80;pointer-events:none;box-shadow:0 6px 16px rgba(30,46,20,.3)}
+.toast{position:fixed;left:50%;transform:translateX(-50%) translateY(10px);bottom:160px;background:#1E2E14;color:#fff;padding:11px 20px;border-radius:16px;opacity:0;transition:opacity .3s,transform .3s;pointer-events:none;z-index:90;font-weight:600;max-width:90%;text-align:center}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.sheet{position:fixed;inset:0;background:rgba(30,46,20,.4);display:none;align-items:flex-end;justify-content:center;z-index:70}
+.sheet.show{display:flex}
+.sheet .sb{background:var(--bg);width:min(480px,100%);max-height:88vh;overflow:auto;border-radius:24px 24px 0 0;padding:14px 18px 26px;animation:up .3s}
+@keyframes up{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
+.grab{width:44px;height:5px;border-radius:3px;background:#cfc7a8;margin:0 auto 14px}
+.sheet h3{font-size:22px;margin-bottom:6px}
+@media (max-width:429px){header .lg{display:none}}
+@media (max-width:359px){.bt{font-size:14px}.seg button{min-width:30px}}
+.pwa-card{position:fixed;left:50%;transform:translateX(-50%);bottom:88px;width:min(456px,calc(100% - 20px));background:var(--card);border:1.5px solid var(--line);border-radius:22px;padding:14px;box-shadow:0 14px 34px rgba(30,46,20,.2);z-index:65;display:flex;align-items:center;gap:12px}
+.pwa-card img{width:50px;height:50px;border-radius:14px;object-fit:cover;flex:0 0 50px;background:var(--tint)}
+.pwa-card .pwa-txt{flex:1;min-width:0}
+.pwa-card .pwa-txt b{display:block;font-size:15.5px;color:var(--deep);line-height:1.2}
+.pwa-card .pwa-txt small{display:block;font-size:13px;color:var(--muted);line-height:1.3;margin-top:2px}
+.pwa-card .pwa-acts{display:flex;gap:6px;align-items:center;flex:0 0 auto}
+.pwa-btn{min-height:40px;padding:0 14px;border-radius:12px;background:var(--deep);color:#fff;font-weight:700;font-size:13.5px;white-space:nowrap}
+.pwa-x{min-height:40px;width:36px;border-radius:12px;border:1.5px solid var(--line);color:var(--muted);font-weight:700;font-size:14px}
+.pwa-modal{position:fixed;inset:0;background:rgba(30,46,20,.48);display:flex;align-items:center;justify-content:center;padding:20px;z-index:95}
+.pwa-modal-box{width:min(360px,100%);background:var(--card);border:1.5px solid var(--line);border-radius:24px;padding:24px 20px;text-align:center;box-shadow:0 18px 46px rgba(30,46,20,.28)}
+.pwa-modal-box img{width:64px;height:64px;border-radius:18px;margin:0 auto 12px;display:block;background:var(--tint)}
+.pwa-modal-box h3{font-size:20px;color:var(--deep);margin-bottom:6px}
+.pwa-modal-box p{font-size:14.5px;color:var(--muted);line-height:1.45;margin-bottom:14px}
+.pwa-spin{width:30px;height:30px;border:3px solid var(--tint);border-top-color:var(--deep);border-radius:50%;margin:6px auto 12px;animation:pspin .8s linear infinite}
+@keyframes pspin{to{transform:rotate(360deg)}}
+.alert-box .ab-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.alert-box .ab-row .ghost{margin-top:0;width:auto;flex:1;min-height:44px;font-size:14.5px;padding:0 14px}
+.inbox-row{padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
+.inbox-row:last-child{border-bottom:0}
+.inbox-row b{display:block;color:var(--deep)}
+.inbox-row small{color:var(--muted);font-size:12.5px}
+/* splash screen + dynamic island loader */
+#splash{position:fixed;inset:0;z-index:200;background:#f4f9e8;display:flex;align-items:center;justify-content:center;transition:opacity .45s ease,visibility .45s ease}
+#skipBtn{position:absolute;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));min-height:44px;padding:0 22px;border:0;border-radius:22px;background:rgba(30,46,20,.78);color:#fff;font:700 15px system-ui,sans-serif;cursor:pointer}
+#splash.done{opacity:0;visibility:hidden;pointer-events:none}
+#splash img{width:100%;height:100%;max-width:480px;object-fit:cover;display:block}
+#island{position:fixed;top:max(12px,env(safe-area-inset-top));left:50%;transform:translateX(-50%) translateY(-140%);z-index:210;background:#1e2e14;color:#fff;border-radius:999px;padding:10px 18px;display:flex;align-items:center;gap:10px;box-shadow:0 12px 30px rgba(30,46,20,.32);max-width:calc(100% - 24px);transition:transform .42s cubic-bezier(.22,1,.36,1),opacity .35s ease;opacity:0;pointer-events:none}
+#island.show{transform:translateX(-50%) translateY(0);opacity:1}
+#island .ispin{width:16px;height:16px;border:2px solid rgba(255,255,255,.32);border-top-color:#93C572;border-radius:50%;flex:0 0 16px;animation:pspin .8s linear infinite}
+#island .itxt{font-size:13px;font-weight:700;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* Flipkart Minutes style multi-option trigger + bottom sheet */
+.add-opt{width:100%;min-height:48px;border-radius:14px;background:var(--deep);color:#fff;font-weight:700;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.12;padding:4px 8px;transition:transform .2s}
+.add-opt:active{transform:scale(.95)}
+.add-opt b{font-size:15px}
+.add-opt small{font-size:11.5px;font-weight:600;opacity:.88;margin-top:2px}
+.vs-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+.vs-head h3{margin:0;font-size:20px}
+.vs-x{width:36px;height:36px;border-radius:12px;border:1.5px solid var(--line);color:var(--muted);font-weight:700;flex:0 0 36px}
+.vs-prod{display:flex;gap:12px;align-items:center;padding:10px;background:var(--card);border:1.5px solid var(--line);border-radius:16px;margin-bottom:14px}
+.vs-img{width:70px;height:70px;border-radius:12px;background:linear-gradient(145deg,#E6F0D9,#D3E6BD);display:grid;place-items:center;color:var(--deep);overflow:hidden;flex:0 0 70px}
+.vs-img img{width:100%;height:100%;object-fit:cover}
+.vs-img svg{width:32px;height:32px}
+.vs-meta{flex:1;min-width:0}
+.vs-meta b{display:block;font-size:15.5px;line-height:1.25}
+.vs-meta .pr{margin:4px 0 0}
+.vs-lbl{font-size:14px;font-weight:700;color:var(--text);margin-bottom:8px}
+.vs-pills{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 10px;scrollbar-width:none;scroll-snap-type:x proximity}
+.vs-pills::-webkit-scrollbar{display:none}
+.vs-pill{flex:0 0 auto;min-height:44px;padding:0 15px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);font-size:14px;font-weight:700;color:var(--text);scroll-snap-align:start;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.15}
+.vs-pill.on{background:var(--deep);border-color:var(--deep);color:#fff}
+.vs-pill.oos{opacity:.5;text-decoration:line-through}
+.vs-pill .vq{font-size:10.5px;font-weight:800;margin-top:2px;color:var(--ok)}
+.vs-pill.on .vq{color:#D3E6BD}
+.vs-foot{margin-top:8px}
+/* Leaflet map picker (inline + full screen) */
+.map-wrap{margin-top:10px;border:1.5px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card)}
+.map-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 10px;background:var(--tint);font-size:13px;font-weight:700;color:var(--deep)}
+.map-bar button{padding:5px 10px;border-radius:10px;background:var(--card);border:1px solid var(--line);color:var(--deep);font-size:12.5px;font-weight:700}
+#delMap{width:100%;height:230px;background:#e6f0d9;z-index:1}
+.map-wrap.fs{position:fixed;inset:0;z-index:120;margin:0;border-radius:0;border:0;display:flex;flex-direction:column}
+.map-wrap.fs #delMap{flex:1;height:auto}
+.map-info{padding:8px 10px;font-size:13px;color:var(--muted);line-height:1.35;background:var(--card);border-top:1px solid var(--line)}
+.map-info.err{color:#9A3B2E;font-weight:700}
+.map-info.ok{color:var(--ok);font-weight:700}
+.shop-map-link{display:inline-flex;align-items:center;gap:6px;margin-top:8px;font-size:13.5px;font-weight:700;color:var(--deep);text-decoration:underline}
+.addr-suf{display:block;font-size:12.5px;color:var(--muted);margin-top:4px}
+</style>
+</head>
+<body>
+<div id="splash"><img src="splash.jpg" alt="Patanjali Store, Akola (MH)"><button type="button" id="skipBtn">Skip</button></div>
+<div id="island" role="status" aria-live="polite"><span class="ispin"></span><span class="itxt">Opening app... Welcome to Patanjali Store, Akola (MH)</span></div>
+<script>
+(function(){
+  var sp=document.getElementById("splash"),il=document.getElementById("island"),done=false;
+  function close(){
+    if(done)return;done=true;
+    il.classList.remove("show");sp.classList.add("done");
+    setTimeout(function(){sp.remove()},520);
+  }
+  document.getElementById("skipBtn").onclick=close;
+  setTimeout(function(){if(!done)il.classList.add("show")},120);
+  setTimeout(close,3000);
+})();
+</script>
+
+<script>
+/* ============ CONFIG: change here ============ */
+const CONFIG = {
+  STORE_NAME: "Patanjali Store, Akola (MH)",
+  STORE_PHONE: "+918698242921",
+  WHATSAPP_NUMBER: "918698242921",
+  STORE_ADDRESS: "Sindhi Camp, Pakki Kholi, Akola",
+  SELL_FROM: "mrp",         // "mrp" = customer pays MRP; "sheet" = use the sheet's ex-GST column as price (see notes)
+  DELIVERY_ON: true,        // admin toggle will control this later
+  DELIVERY_MIN: 1000,
+  DELIVERY_CHARGE: 0,
+  OPEN_HOUR: 9, CLOSE_HOUR: 21,   // placeholder, confirm with store
+  UPI_ID: "",
+  MAP_URL: "https://share.google/EzHj1pgl1hjOHywqD",
+  DELIVERY_RADIUS_KM: 8,
+  SHOP_LAT: 20.6923,
+  SHOP_LNG: 77.0030,
+  API_URL: "https://script.google.com/macros/s/AKfycbykZp6iI5xIWLh4dRYR29LnNlxfENBPKD9XbTKg08PrlvambLd9PDrvPoa_1m5oB5JxMQ/exec"  // Google Apps Script web app (/exec)
+};
+</script>
+
+<svg width="0" height="0" style="position:absolute">
+<symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19C5 10 10 5 19 5c0 9-5 14-14 14z"/><path d="M5 19l8-8"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11l8-6 8 6v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></symbol>
+<symbol id="i-box" viewBox="0 0 24 24"><path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/></symbol>
+<symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+<symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6"/></symbol>
+<symbol id="i-back" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+<symbol id="i-next" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></symbol>
+<symbol id="i-store" viewBox="0 0 24 24"><path d="M4 9l1.5-5h13L20 9v1a3 3 0 0 1-6 0 3 3 0 0 1-4 0 3 3 0 0 1-6 0z"/><path d="M5 12v8h14v-8"/></symbol>
+<symbol id="i-scan" viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></symbol>
+<symbol id="i-truck" viewBox="0 0 24 24"><path d="M3 6h11v10H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></symbol>
+<symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h6M9 16h6"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol>
+<symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></symbol>
+<symbol id="i-wheat" viewBox="0 0 24 24"><path d="M12 21V8"/><path d="M12 8c-2-.3-3.5-2-3.5-4 2 .3 3.5 2 3.5 4zM12 8c2-.3 3.5-2 3.5-4-2 .3-3.5 2-3.5 4zM12 14c-2-.3-3.5-2-3.5-4 2 .3 3.5 2 3.5 4zM12 14c2-.3 3.5-2 3.5-4-2 .3-3.5 2-3.5 4zM12 20c-2-.3-3.5-2-3.5-4 2 .3 3.5 2 3.5 4zM12 20c2-.3 3.5-2 3.5-4-2 .3-3.5 2-3.5 4z"/></symbol>
+<symbol id="i-bowl" viewBox="0 0 24 24"><path d="M3 11h18a9 9 0 0 1-18 0z"/><path d="M8 7c0-1.5 1-2 1-3M13 7c0-1.5 1-2 1-3"/></symbol>
+<symbol id="i-chilli" viewBox="0 0 24 24"><path d="M7 7c0 7 4 12 11 12-1-5-3-12-11-12z"/><path d="M7 7c0-2 1-3 3-3"/></symbol>
+<symbol id="i-jar" viewBox="0 0 24 24"><rect x="5" y="8" width="14" height="13" rx="3"/><path d="M7 8V5h10v3M9 13h6"/></symbol>
+<symbol id="i-bottle" viewBox="0 0 24 24"><path d="M10 3h4v4l2 3v10a1.5 1.5 0 0 1-1.5 1.5h-5A1.5 1.5 0 0 1 8 20V10l2-3z"/><path d="M8 14h8"/></symbol>
+<symbol id="i-cup" viewBox="0 0 24 24"><path d="M5 9h12v5a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17M9 3c0 1.5 1 1.5 1 3M13 3c0 1.5 1 1.5 1 3"/></symbol>
+<symbol id="i-pack" viewBox="0 0 24 24"><path d="M6 4h12l-1 16H7z"/><path d="M6 4c2 2 10 2 12 0M9 11h6"/></symbol>
+<symbol id="i-candy" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M8 10L3 7v10l5-3M16 10l5-3v10l-5-3"/></symbol>
+<symbol id="i-dumbbell" viewBox="0 0 24 24"><path d="M3 9v6M6 7v10M18 7v10M21 9v6M6 12h12"/></symbol>
+<symbol id="i-pill" viewBox="0 0 24 24"><rect x="3" y="9" width="18" height="6" rx="3" transform="rotate(-45 12 12)"/><path d="M9.5 9.5l5 5"/></symbol>
+<symbol id="i-tooth" viewBox="0 0 24 24"><path d="M7 4c-2 0-3 2-3 4 0 3 2 3 2 7 0 2 1 5 2 5s1-4 2-4h2c1 0 1 4 2 4s2-3 2-5c0-4 2-4 2-7 0-2-1-4-3-4-2 0-3 1-5 1S9 4 7 4z"/></symbol>
+<symbol id="i-hair" viewBox="0 0 24 24"><path d="M5 8c3-3 11-3 14 0M5 12c3-3 11-3 14 0M5 16c3-3 11-3 14 0"/></symbol>
+<symbol id="i-soap" viewBox="0 0 24 24"><rect x="4" y="9" width="16" height="10" rx="3"/><circle cx="9" cy="5.5" r="1.5"/><circle cx="14" cy="4.5" r="1"/><circle cx="16.5" cy="7" r=".8"/></symbol>
+<symbol id="i-face" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M9 10v.5M15 10v.5M9 14.5c1.5 1.5 4.5 1.5 6 0"/></symbol>
+</svg>
+
+
+<header>
+  <div class="lg"><svg class="i" style="width:26px;height:26px"><use href="#i-leaf"/></svg></div>
+  <div class="bt"><span>Patanjali Store,</span><span>Akola (MH)</span></div>
+  <div class="seg" id="hLangs" role="group"></div>
+  <button class="hb" id="bProfile" onclick="openProfile()"><svg class="i"><use href="#i-user"/></svg></button>
+</header>
+<div class="srch"><label><svg class="i"><use href="#i-search"/></svg><input id="q" type="text" data-ph="search"></label></div>
+
+<main>
+  <div id="vHome">
+    <div class="loc"><svg class="i"><use href="#i-pin"/></svg><span id="locTxt"></span><a class="call" id="callBtn" href="#"><svg class="i"><use href="#i-phone"/></svg><span data-i="callLbl"></span></a></div>
+    <div class="hello" id="hello" hidden></div>
+    <div class="chips" id="chips"></div>
+    <div id="bannerWrap">
+      <div class="banner" id="banner">
+        <div class="slide s1"><svg class="i wm"><use href="#i-leaf"/></svg><div class="k">PATANJALI</div><h2 class="serif" data-i="b1h"></h2><p data-i="b1p"></p><div class="strip">PATANJALI STORE, AKOLA (MH)</div></div>
+        <div class="slide s2"><svg class="i wm"><use href="#i-leaf"/></svg><div class="k">PATANJALI</div><h2 class="serif" data-i="b2h"></h2><p data-i="b2p"></p><div class="strip">PATANJALI STORE, AKOLA (MH)</div></div>
+        <div class="slide s3"><svg class="i wm"><use href="#i-leaf"/></svg><div class="k">PATANJALI</div><h2 class="serif" data-i="b3h"></h2><p data-i="b3p"></p><div class="strip">PATANJALI STORE, AKOLA (MH)</div></div>
+      </div>
+      <div class="dots" id="dots"><i class="on"></i><i></i><i></i></div>
+    </div>
+    <div class="sech"><h3 id="hTitle"></h3><small id="hCount"></small></div>
+    <div class="grid" id="gHome"></div>
+    <button class="more" id="mHome" hidden data-i="showMore" onclick="more('gHome')"></button>
+    <div data-sent="gHome" style="height:1px"></div>
+  </div>
+  <div id="vCats" hidden>
+    <div class="catwrap"><div class="lpane" id="lpane"></div><div class="rpane" id="rpane"></div></div>
+  </div>
+  <div id="vPlist" class="view" hidden>
+    <div class="vh"><button class="hb" onclick="history.back()"><svg class="i"><use href="#i-back"/></svg></button><h2 class="serif" id="pTitle"></h2><small id="pCount"></small></div>
+    <div class="chips" id="pChips"></div>
+    <div class="grid" id="gList"></div>
+    <button class="more" id="mList" hidden data-i="showMore" onclick="more('gList')"></button>
+    <div data-sent="gList" style="height:1px"></div>
+  </div>
+  <div id="vCart" class="view" hidden></div>
+  <div id="vTrack" class="view" hidden></div>
+  <div id="vDone" class="view" hidden></div>
+</main>
+
+<button class="fab" id="fab" onclick="go('cart')" hidden><svg class="i"><use href="#i-bag"/></svg><b data-i="placeO"></b><span id="fabAmt"></span></button>
+<div class="final" id="final" hidden>
+  <div class="r"><span data-i="final"></span><span id="finAmt"></span></div>
+  <button class="primary" onclick="placeOrder()" data-i="place"></button>
+</div>
+
+<nav id="nav">
+  <i class="pl" id="pl"></i>
+  <button id="n0" onclick="go('home')"><svg class="i"><use href="#i-home"/></svg><span data-i="home"></span></button>
+  <button id="n1" onclick="go('cats')"><svg class="i"><use href="#i-grid"/></svg><span data-i="cats"></span></button>
+  <button id="n2" onclick="go('track')"><svg class="i"><use href="#i-box"/></svg><span data-i="track"></span></button>
+  <button id="n3" onclick="go('cart')"><svg class="i"><use href="#i-bag"/></svg><span data-i="cart"></span><span class="nb" id="nb">0</span></button>
+</nav>
+
+<div class="sheet" id="sheet" onclick="if(event.target===this)closeSheet()"><div class="sb" id="sb"></div></div>
+<div class="toast" id="toast"></div>
+<div class="pwa-card" id="pwaCard" hidden>
+  <img src="akolacustomer.png" alt="Patanjali Store, Akola (MH)" onerror="this.style.visibility='hidden'">
+  <div class="pwa-txt">
+    <b>Patanjali Store, Akola (MH)</b>
+    <small id="pwaCardSub">Home screen par add karein aur fast order karein.</small>
+  </div>
+  <div class="pwa-acts">
+    <button type="button" class="pwa-btn" id="pwaInstallBtn" onclick="startPwaInstall()">Install</button>
+    <button type="button" class="pwa-x" onclick="dismissPwaCard()" aria-label="Close">X</button>
+  </div>
+</div>
+<div class="pwa-modal" id="pwaModal" hidden>
+  <div class="pwa-modal-box">
+    <img src="akolacustomer.png" alt="Patanjali Store, Akola (MH)" onerror="this.style.visibility='hidden'">
+    <div class="pwa-spin" id="pwaSpin"></div>
+    <h3 class="serif" id="pwaModalTitle">App install ho raha hai</h3>
+    <p id="pwaModalMsg">Kripya thoda wait karein. Home screen par app add hote hi ye band ho jayega.</p>
+    <button type="button" class="ghost" id="pwaModalClose" hidden onclick="closePwaModal()">Theek hai</button>
+  </div>
+</div>
+
+<script id="data" type="application/json">{"M":[["Atta, Rice & Dal","आटा, चावल व दाल","पीठ, तांदूळ व डाळ","wheat"],["Spices & Masala","मसाले","मसाले","chilli"],["Cooking Oil & Ghee","तेल व घी","तेल व तूप","drop"],["Sugar, Salt & Honey","चीनी, नमक व शहद","साखर, मीठ व मध","jar"],["Beverages","पेय पदार्थ","पेये","cup"],["Snacks & Breakfast","स्नैक्स व नाश्ता","स्नॅक्स व नाश्ता","pack"],["Dry Fruits & Seeds","मेवा व बीज","सुका मेवा व बिया","bowl"],["Sweets & Candy","मिठाई व कैंडी","मिठाई व कँडी","candy"],["Pickles, Sauces & Jams","अचार, सॉस व जैम","लोणची, सॉस व जॅम","jar"],["Health & Wellness","स्वास्थ्य व फिटनेस","आरोग्य व फिटनेस","pill"],["Personal Care","पर्सनल केयर","वैयक्तिक काळजी","face"],["Home Care","घरेलू देखभाल","घरगुती काळजी","bottle"]],"S":[[0,"wheat","Atta & Flour","आटा व मैदा","पीठ व मैदा"],[0,"bowl","Rice & Grains","चावल व अनाज","तांदूळ व धान्य"],[0,"bowl","Pulses, Dals & Soya","दालें व सोया","डाळी व सोया"],[1,"chilli","Powdered Spices","पिसे मसाले","मसाल्याची पूड"],[1,"chilli","Blended Masala & Instant Mix","मिश्रित मसाले व इंस्टेंट मिक्स","मिश्र मसाले व इन्स्टंट मिक्स"],[1,"leaf","Whole Spices, Saffron & Hing","साबुत मसाले, केसर व हींग","अख्खे मसाले, केशर व हिंग"],[2,"drop","Mustard Oil","सरसों का तेल","मोहरीचे तेल"],[2,"drop","Rice Bran Oil","राइस ब्रान तेल","राईस ब्रान तेल"],[2,"drop","Groundnut Oil","मूंगफली तेल","शेंगदाणा तेल"],[2,"drop","Soyabean Oil","सोयाबीन तेल","सोयाबीन तेल"],[2,"drop","Sunflower Oil","सूरजमुखी तेल","सूर्यफूल तेल"],[2,"drop","Other Oils","अन्य तेल","इतर तेल"],[2,"jar","Cow's Ghee","गाय का घी","गाईचे तूप"],[3,"box","Sugar & Jaggery","चीनी व गुड़","साखर व गूळ"],[3,"box","Salt","नमक","मीठ"],[3,"jar","Honey","शहद","मध"],[4,"bottle","Fruit Juices & Drinks","फलों के जूस व ड्रिंक","फळांचे ज्यूस व ड्रिंक"],[4,"cup","Tea","चाय","चहा"],[4,"cup","Health Drink Powders","हेल्थ ड्रिंक पाउडर","हेल्थ ड्रिंक पावडर"],[5,"pack","Namkeen, Papad & Roasted Snacks","नमकीन, पापड़ व भुने स्नैक्स","नमकीन, पापड व भाजलेले स्नॅक्स"],[5,"bowl","Oats, Muesli & Flakes","ओट्स, म्यूसली व फ्लेक्स","ओट्स, म्यूस्ली व फ्लेक्स"],[5,"candy","Bars & Chocolates","बार व चॉकलेट","बार व चॉकलेट"],[7,"candy","Gajjak, Chikki & Rewari","गज्जक, चिक्की व रेवड़ी","गजक, चिक्की व रेवडी"],[7,"candy","Mithai","मिठाई","मिठाई"],[7,"candy","Candy & Digestives","कैंडी व चूरन","कँडी व पाचक"],[6,"bowl","Nuts & Dried Fruits","मेवा व सूखे फल","सुका मेवा व सुकी फळे"],[6,"leaf","Seeds","बीज","बिया"],[8,"jar","Pickles","अचार","लोणची"],[8,"bottle","Ketchup & Sauces","केचप व सॉस","केचप व सॉस"],[8,"jar","Jams","जैम","जॅम"],[9,"leaf","Chyawanprash & Ayurvedic","च्यवनप्राश व आयुर्वेदिक","च्यवनप्राश व आयुर्वेदिक"],[9,"dumbbell","Protein & Fitness","प्रोटीन व फिटनेस","प्रोटीन व फिटनेस"],[9,"pill","Vitamins & Supplements","विटामिन व सप्लीमेंट","जीवनसत्त्वे व सप्लिमेंट"],[9,"leaf","Health Mixes & Superfoods","हेल्थ मिक्स व सुपरफूड","हेल्थ मिक्स व सुपरफूड"],[10,"tooth","Oral Care","दंत देखभाल","दंत काळजी"],[10,"hair","Hair Care","केश देखभाल","केसांची काळजी"],[10,"soap","Soaps & Body Wash","साबुन व बॉडी वॉश","साबण व बॉडी वॉश"],[10,"face","Face Care & Skin","फेस केयर व त्वचा","फेस केअर व त्वचा"],[10,"face","Baby Care","शिशु देखभाल","बाल काळजी"],[10,"soap","Hand Wash","हैंड वॉश","हँड वॉश"],[10,"box","Other Personal Care","अन्य पर्सनल केयर","इतर वैयक्तिक काळजी"],[11,"bottle","Detergents & Laundry","डिटर्जेंट व कपड़े धोना","डिटर्जंट व कपडे धुणे"],[11,"soap","Dish Wash","बर्तन धोने के लिए","भांडी धुण्यासाठी"],[11,"bottle","Cleaners & Fresheners","क्लीनर व फ्रेशनर","क्लीनर व फ्रेशनर"]],"P":[["Bajra Atta",0,[[180006956,"500 g",50.0,47.62]]],["Besan",0,[[180002735,"500 g",65.0,61.9],[150001578,"10 kg · Bulk",1200.0,1142.86]]],["Chana Sattu",0,[[150000903,"500 g",99.0,94.29]]],["Chuhara Khattameetha",0,[[180002995,"100 g",45.0,42.86]]],["Diabetic Atta",0,[[180002750,"1 kg",120.0,114.29]]],["Extra Fibre Atta",0,[[180002747,"1 kg",65.0,61.9]]],["Gluten Free Atta",0,[[180002776,"1 kg",110.0,104.76]]],["Jau Atta",0,[[180002774,"500 g",50.0,47.62]]],["Jawar Atta",0,[[180002775,"500 g",55.0,52.38]]],["Kodo Atta",0,[[180031135,"500 g",110.0,104.76]]],["Kuttu Atta",0,[[180002779,"500 g",85.0,80.95]]],["Maida",0,[[180002780,"1 kg",75.0,71.43]]],["Maize Atta",0,[[180002772,"1 kg",60.0,57.14]]],["Methi Atta",0,[[180002748,"1 kg",100.0,95.24]]],["Missi Atta",0,[[180002749,"1 kg",100.0,95.24]]],["Navratna Atta",0,[[180002737,"2 kg",180.0,171.43]]],["Ragi Atta",0,[[180002773,"1 kg",85.0,80.95]]],["Rajgira Atta",0,[[180025961,"400 g",100.0,95.24]]],["Rava Idli Instant Mix",0,[[150000859,"400 g",90.0,85.71]]],["Singhada Atta",0,[[180002778,"500 g",155.0,147.62]]],["Sooji",0,[[180002751,"500 g",38.0,36.19],[180002781,"1 kg",75.0,71.43]]],["Trad.W.W Chaki Atta W.Brn",0,[[180002977,"5 kg · 6Pc _Sez",198.0,188.57],[180002978,"10 kg · 3Pc _Sez",385.0,366.67]]],["Wheat Grass Powder",0,[[180002932,"100 g",328.0,312.38]]],["Whole Wheat Atta",0,[[150001257,"50 kg",2040.0,2040.0]]],["Barley Dalia",1,[[180002734,"500 g",55.0,52.38]]],["Dalia",1,[[180002974,"500 g",35.0,33.33]]],["Murmura",1,[[150000857,"500 g",60.0,57.14]]],["Poha",1,[[150000779,"500 g",48.0,45.71],[150000780,"1 kg",90.0,85.71]]],["Pushtahar Dalia",1,[[180002738,"500 g",50.0,47.62]]],["Quinoa",1,[[180025911,"200 g",112.0,106.67]]],["Sabudana",1,[[180002938,"500 g",70.0,66.67]]],["Swarna Bajri",1,[[180008628,"750 g",55.0,52.38]]],["Vermicelli Plain",1,[[150001589,"90 g",10.0,9.52],[150000801,"200 g",20.0,19.05],[150000784,"400 g",38.0,36.19],[150000785,"900 g",82.0,78.1]]],["Black Masoor",2,[[150000752,"500 g · R1",65.0,61.9],[150000757,"1000 g · R1",126.0,120.0]]],["Chana Dal",2,[[150000718,"500 g · R1",65.0,61.9],[150000719,"1000 g · R1",128.0,121.9]]],["Kabuli Chana",2,[[150000734,"500 g · R1",72.0,68.57],[150000735,"1000 g · R1",140.0,133.33]]],["Kala Chana",2,[[150000730,"500 g · R1",69.0,65.71],[150000731,"1000 g · R1",135.0,128.57]]],["Malka Masoor",2,[[150000728,"500 g · R1",66.0,62.86],[150000729,"1000 g · R1",128.0,121.9]]],["Mix Dal",2,[[150000736,"500 g · R1",76.0,72.38],[150000737,"1000 g · R1",150.0,142.86]]],["Moong Chilka",2,[[150000722,"500 g · R1",84.0,80.0],[150000723,"1000 g · R1",166.0,158.1]]],["Moong Dhuli",2,[[150000724,"500 g · R1",90.0,85.71],[150000725,"1000 g · R1",178.0,169.52]]],["Moong Sabut",2,[[150000720,"500 g · R1",80.0,76.19],[150000721,"1000 g · R1",158.0,150.48]]],["Rajma",2,[[150000732,"500 g · R1",100.0,95.24],[180002770,"500 g",108.0,102.86],[150000733,"1000 g · R1",196.0,186.67],[180002771,"1000 g",214.0,203.81]]],["Rajma Sharmili",2,[[150000750,"500 g · R1",100.0,95.24],[150000755,"1000 g · R1",198.0,188.57]]],["Soya",2,[[180031257,"750 g · Pouch",172.0,163.81]]],["Soya Chunks",2,[[180025983,"40 g",9.0,8.57],[180002982,"220 g",55.0,52.38]]],["Soya Nutri Chunks 180 +",2,[[180031084,"20 g",51.0,48.57]]],["Tuvar Dal",2,[[180002768,"500 g",101.0,96.19],[150000726,"500 g · R1",102.0,97.14],[180002769,"1000 g",195.0,185.71],[150000727,"1000 g · R1",200.0,190.48]]],["Urad Chilka",2,[[150000751,"500 g · R1",100.0,95.24],[150000756,"1000 g · R1",196.0,186.67]]],["Urad Dhuli",2,[[150000754,"500 g · R1",108.0,102.86],[150000759,"1000 g · R1",210.0,200.0]]],["Urad Whole",2,[[150000753,"500 g · R1",95.0,90.48],[150000758,"1000 g · R1",185.0,176.19]]],["White Peas",2,[[150000912,"500 g · R1 · MRP Rs 50",50.0,47.62],[180005261,"500 g · R1 · MRP Rs 70",70.0,66.67],[150000913,"1000 g · R1 · MRP Rs 98",98.0,93.33],[180005262,"1000 g · R1 · MRP Rs 138",138.0,131.43]]],["Coriander Powder",3,[[180031775,"16 g",10.0,9.52],[180031620,"18 g",10.0,9.52],[180007762,"20 g",10.0,9.52],[180002879,"100 g · 30 Pcs",60.0,57.14],[180025969,"100 g",60.0,57.14],[180002865,"200 g",110.0,104.76],[180002878,"500 g",270.0,257.14]]],["Coriander Whole",3,[[180002893,"200 g",95.0,90.48]]],["Hot Chilli Flakes",3,[[150001196,"50 g",85.0,80.95]]],["Red Chilli Powder",3,[[180031619,"12 g",10.0,9.52],[180007794,"15 g",10.0,9.52],[180010053,"100 g",65.0,61.9],[180002864,"200 g",120.0,114.29]]],["Red Chilli Whole",3,[[180002894,"200 g",110.0,104.76]]],["Turmeric Powder",3,[[180031774,"15 g",10.0,9.52],[180007772,"20 g",10.0,9.52],[180002881,"100 g · 30 Pcs",55.0,52.38],[180025970,"100 g",55.0,52.38],[180002863,"200 g",105.0,100.0],[180002877,"500 g",255.0,242.86]]],["Chaat Masala",4,[[180002884,"100 g · 30 Pcs",50.0,47.62]]],["Chhole Masala",4,[[180002885,"100 g · 30 Pcs",75.0,71.43]]],["Dosa Instant Mix",4,[[150000861,"400 g",90.0,85.71]]],["Garam Masala",4,[[180002883,"100 g · 30 Pcs",100.0,95.24]]],["Jaljeera Masala",4,[[180003008,"28 g",10.0,9.52]]],["Kadhi Masala",4,[[180003005,"22 g",10.0,9.52]]],["Pav Bhaji Masala",4,[[180003004,"22 g",10.0,9.52]]],["Rajma Masala",4,[[180003007,"22 g",10.0,9.52]]],["Rice Idli Instant Mix",4,[[150000860,"400 g",81.0,77.14]]],["Sabzi Masala",4,[[180002882,"100 g · 30 Pcs",75.0,71.43]]],["Shahi Paneer Masala",4,[[180003006,"18 g",10.0,9.52]]],["Ajwain With Aloevera",5,[[180026101,"100 g · New",75.0,71.43],[180002798,"100 g",80.0,76.19]]],["Babaji Saffron",5,[[180031129,"1 g",360.0,342.86]]],["Babaji Saffron 500 Mg",5,[[180031130,"",210.0,200.0]]],["Bandhani Hing",5,[[150000708,"10 g",25.0,23.81],[150001572,"10 g · New",30.0,28.57],[150001604,"10 g · Jar",30.0,28.57],[150000709,"25 g",50.0,47.62],[150001576,"25 g · New",65.0,61.9],[150000844,"50 g",90.0,85.71],[150001573,"50 g · New",120.0,114.29],[150002577,"100 g · – T",232.0,220.95]]],["Bandhani Hing Powder",5,[[150000901,"25 g",50.0,47.62],[150001575,"25 g · New",65.0,61.9],[150000902,"50 g",90.0,85.71],[150001574,"50 g · New",120.0,114.29]]],["Black Pepper Powder",5,[[180002880,"100 g · 30 Pcs",175.0,166.67]]],["Black Pepper Whole",5,[[180026020,"5 g",10.0,9.52],[180002886,"100 g · 30 Pcs",170.0,161.9]]],["Carom Seed",5,[[180002889,"100 g · 30 Pcs",75.0,71.43]]],["Cumin Seed",5,[[180002887,"100 g · 30 Pcs",85.0,80.95]]],["Cumin Whole",5,[[180026019,"12 g",10.0,9.52],[180002896,"200 g",163.0,155.24]]],["Fennel Whole",5,[[180022383,"10 g",10.0,9.52],[180002892,"20 g",10.0,9.52],[180002890,"40 g",10.0,9.52]]],["Fenugreek Seed",5,[[180002888,"100 g · 30 Pcs",32.0,30.48]]],["Gluten Free Hing",5,[[150002596,"10 g",110.0,104.76]]],["Jal Jeera",5,[[180002803,"200 g",85.0,80.95]]],["Kesar",5,[[180002934,"1 g · 48 Pcs",380.0,361.9],[180031631,"1 g · N",380.0,361.9],[180031068,"200 g",57000.0,54285.71]]],["Kesar 500 Mg",5,[[180022335,"",195.0,185.71]]],["Kesar 500 Mg (N)",5,[[180031632,"",195.0,185.71]]],["Khubkala Hedge Mustard Seeds",5,[[180002944,"50 g",60.0,57.14]]],["Large Cardamom",5,[[180002895,"50 g",168.0,160.0]]],["Methi Nimbu",5,[[180002997,"100 g",35.0,33.33]]],["Poppy Seeds",5,[[180005229,"50 g",175.0,166.67]]],["Small Cardamom",5,[[180003009,"25 g",147.0,140.0]]],["Strong Hing",5,[[150002591,"25 g",85.0,80.95],[150002592,"50 g",165.0,157.14]]],["Whole Brown Mustard (Rai)",5,[[180012008,"22 g",10.0,9.52],[180008669,"35 g",10.0,9.52],[180002891,"50 g",10.0,9.52]]],["Kachi Ghani Mustard Oil",6,[[150002680,"750 g · Pouch",188.0,179.05],[150002585,"850 g · Bottle",214.0,203.81]]],["Mustard Oil",6,[[150000891,"200 ml · Bottle · MRP Rs 48",48.0,45.71],[180003023,"200 ml · Bottle · MRP Rs 51",51.0,48.57],[150000890,"500 ml · Bottle · MRP Rs 110",110.0,104.76],[180003022,"500 ml · Bottle · MRP Rs 118",118.0,112.38],[180031255,"750 g · Pouch",188.0,179.05],[180031021,"770 g · Pouch",170.0,161.9],[180031087,"850 g · Bottle",214.0,203.81],[180003018,"1 L · Pouch",225.0,214.29],[180003017,"1 L · Bottle",230.0,219.05],[180025907,"2 L · Pet Jar",460.0,438.1],[180031533,"2 L · Jar 2X6 Bfh",460.0,438.1],[180003019,"5 L · Jar",1150.0,1095.24],[180031587,"5 L · Jar Ladle",1150.0,1095.24],[150000793,"15 L",3550.0,3380.95],[180003025,"15 L · Tin",3550.0,3380.95],[180003024,"15 kg · Tin",3750.0,3571.43]]],["Yellow Mustard Oil",6,[[180031071,"1 L · Bottle",295.0,280.95]]],["Rice Bran Oil",7,[[180031254,"750 g · Pouch",161.0,153.33],[150002666,"750 g",161.0,153.33],[180031026,"770 g · Pouch",148.0,140.95],[150002580,"850 g · Pouch",186.0,177.14],[180003021,"1 L · Pouch · MRP Rs 155",155.0,147.62],[180003020,"1 L · Bottle · MRP Rs 160",160.0,152.38],[180002965,"1 L · Pouch · MRP Rs 195",195.0,185.71],[180002964,"1 L · Bottle · MRP Rs 200",200.0,190.48],[180002971,"5 L · Offer J+P",775.0,738.1],[150000886,"5 L · Offer Pack J+P · MRP Rs 775",775.0,738.1],[180003038,"5 L · Offer Pack J+P · MRP Rs 955",955.0,909.52],[150001439,"5 L · Jar",1000.0,952.38],[180031590,"5 L · Jar Ladle",1000.0,952.38],[180002969,"15 L · Tin",3450.0,3285.71]]],["Ricebran Bottle",7,[[180031089,"850 g",186.0,177.14]]],["Groundnut Oil",8,[[180031253,"750 g · Pouch",182.0,173.33],[180031027,"770 g · Pouch",160.5,152.86],[180031088,"850 g · Bottle",209.0,199.05],[150000762,"1 L · Pouch · MRP Rs 180",180.0,171.43],[150000761,"1 L · Bottle · MRP Rs 185",185.0,176.19],[180002967,"1 L · Pouch · MRP Rs 220",220.0,209.52],[180002966,"1 L · Bottle · MRP Rs 225",225.0,214.29],[150000763,"5 L · Jar · MRP Rs 925",925.0,880.95],[180002968,"5 L · Jar · MRP Rs 1125",1125.0,1071.43],[180031591,"5 L · Jar Ladle",1125.0,1071.43],[180002970,"15 L · Tin",3550.0,3380.95],[150000782,"15 L",3550.0,3380.95],[150000803,"15 kg",3750.0,3571.43],[180003026,"15 kg · Tin",3750.0,3571.43]]],["Fort.Soyabean Oil",9,[[180031022,"770 g · Pouch",145.0,138.1],[180031092,"850 g · Bottle",194.0,184.76],[180031588,"5 L · Jar Ladle",1050.0,1000.0]]],["Fortified Soyabean Oil",9,[[180003033,"1 L · Pouch",205.0,195.24],[180003032,"1 L · Bottle",210.0,200.0],[180003034,"5 L · Jar",1050.0,1000.0]]],["Soyabean Oil",9,[[180031031,"2 L · Pet Jar",420.0,400.0],[180003029,"15 L · Tin",3350.0,3190.48],[180003031,"15 L · Jar Box",3400.0,3238.1],[180003030,"15 kg · Tin",3450.0,3285.71]]],["Fort.Sunflower Oil",10,[[180031023,"770 g · Pouch",163.0,155.24],[180031090,"850 g · Bottle",212.0,201.9]]],["Fortified Sunflower Oil",10,[[180003036,"1 L · Pouch",225.0,214.29],[180003035,"1 L · Bottle",230.0,219.05],[180003037,"5 L · Jar",1150.0,1095.24]]],["Fortified Sunflower Oil Ladle",10,[[180031589,"",1150.0,1095.24]]],["Sunflower Oil",10,[[180031256,"750 g · Pouch",185.0,176.19],[180031032,"2 L · Pet Jar",460.0,438.1],[180003027,"15 L · Tin",3850.0,3666.67],[180003028,"15 L · Jar Box",3900.0,3714.29]]],["Sunflower Seeds",10,[[180025910,"200 g",117.0,111.43]]],["Organic Virgin Coconut Oil",11,[[150001779,"300 ml · Jar",460.0,438.1],[150001778,"500 ml · Jar",650.0,619.05]]],["Sesame Oil",11,[[150000791,"200 ml · Bottle",75.0,71.43],[150000794,"500 ml · Bottle -T 24",162.0,154.29],[150000790,"1 L · Bottle",300.0,285.71]]],["Virgin Coconut Oil",11,[[150000769,"250 ml · Bottle",185.0,176.19],[150000768,"500 ml · Bottle",365.0,347.62]]],["Aastha Cow Ghee",12,[[180009936,"100 ml · Pet Jar",116.0,110.48]]],["Aastha Cows Ghee",12,[[180031424,"725 ml",620.0,590.48]]],["Buffalo Ghee",12,[[150001383,"500 ml",350.0,333.33],[150001382,"1 L",655.0,623.81]]],["Cow Ghee",12,[[150001569,"200 ml",178.0,169.52],[150001570,"500 ml",412.0,392.38],[150001571,"1 L",773.0,736.19]]],["Cows Ghee",12,[[180002957,"200 ml",183.0,174.29],[180009921,"200 ml · Pet Jar",215.0,204.76],[180031267,"425 ml",375.0,357.14],[180031035,"450 ml",405.0,385.71],[180031299,"450 ml · Pet Jar",505.0,480.95],[180002962,"500 ml",438.0,417.14],[180006859,"500 ml · Pet Jar",492.0,468.57],[180031414,"725 ml",620.0,590.48],[180031268,"850 ml",695.0,661.9],[180031420,"900 ml · MRP Rs 731",731.0,696.19],[180031036,"900 ml · MRP Rs 755",755.0,719.05],[180031298,"950 ml · Pet Jar",956.0,910.48],[180002958,"1 L",825.0,785.71],[180006858,"1 L · Pet Jar",932.0,887.62],[180005554,"1.1 L · Value Pack",839.0,799.05],[180002959,"5 L",3970.0,3780.95],[180002960,"15 L",11825.0,11261.9],[150001078,"15 L · Tin",11825.0,11261.9],[180031682,"15 kg",12990.0,12371.43]]],["Desi Ghee",12,[[150001435,"500 ml",350.0,333.33],[150001434,"1 L",655.0,623.81],[180025931,"15 L",9300.0,8857.14]]],["Honey",12,[[180031667,"1 kg",430.0,409.52]]],["Brown Sugar",13,[[180022481,"1 kg",140.0,133.33]]],["Bura",13,[[180002931,"1 kg",105.0,100.0]]],["Chyavanprash Jaggery (Gur)",13,[[180002826,"750 g",375.0,357.14]]],["Desi Shakkar",13,[[180031418,"500 g",65.0,61.9],[180031416,"1 kg",120.0,114.29]]],["Gur",13,[[180002952,"1 kg",130.0,123.81]]],["Khand",13,[[180002953,"1 kg",140.0,133.33]]],["Madhuram",13,[[180002928,"1 kg",120.0,114.29]]],["Sugar",13,[[180002935,"1 kg",80.0,76.19],[180002936,"5 kg",390.0,371.43]]],["Iodized Namak",14,[[150000716,"500 g",10.0,10.0],[150001594,"500 g · New",12.0,12.0],[150000715,"1 kg",20.0,20.0],[150001460,"1 kg · New",22.0,22.0]]],["Iodized Salt",14,[[150002945,"500 g",13.0,13.0],[150002944,"1 kg",25.0,25.0]]],["Kala Namak",14,[[150000830,"100 g",10.0,10.0],[150000829,"200 g",15.0,15.0],[150000839,"1 kg",65.0,65.0]]],["Sendha Namak",14,[[150000833,"100 g",10.0,10.0],[150000832,"200 g",15.0,15.0],[150000831,"1 kg",65.0,65.0]]],["Honey",15,[[180002855,"50 g · Offer Pack",34.0,32.38],[180005563,"50 g",34.0,32.38],[180002853,"100 g",58.0,55.24],[180002849,"250 g",115.0,109.52],[180031301,"250 g · N",115.0,109.52],[180002857,"500 g · Ofp",180.0,171.43],[180002850,"500 g · MRP Rs 225",225.0,214.29],[180031300,"500 g · N",225.0,214.29],[180005546,"500 g · MRP Rs 235",235.0,223.81],[180002856,"1 kg · Ofp",350.0,333.33],[180002848,"1 kg · MRP Rs 430",430.0,409.52],[180031073,"1 kg · N",430.0,409.52],[180005545,"1 kg · MRP Rs 460",460.0,438.1]]],["Honey Squeeze",15,[[180005572,"400 g · 1+1 Combo",340.0,323.81]]],["Honey Squeezy Tube",15,[[180014047,"250 g",110.0,104.76]]],["Mustard Honey",15,[[180012012,"500 g",225.0,214.29]]],["Nutrela Honey",15,[[180004731,"250 g",85.0,80.95],[180004729,"500 g",165.0,157.14],[180004730,"1 kg",315.0,300.0]]],["Organic Wild Honey",15,[[180011841,"200 g",185.0,176.19],[180011840,"400 g",350.0,333.33]]],["Spe. Chywnprsh",15,[[180002823,"500 g · Free Honey 50 gm",215.0,204.76],[180002824,"1 kg",420.0,400.0]]],["Traceable Honey",15,[[180011882,"200 g",100.0,95.24],[180011884,"500 g",235.0,223.81],[180011883,"1 kg",450.0,428.57]]],["Aloevera Juice",16,[[180002999,"1 L · Plain",180.0,171.43],[180002657,"1 L · Fibre",210.0,200.0]]],["Aloevera Juice Fibre (Orange Flav.)",16,[[180002658,"1 L",196.0,186.67]]],["Aloevera Juice With Fiber",16,[[180031010,"500 ml",107.0,101.9],[180030992,"1000 ml · New",206.0,196.19]]],["Amla Aloevera Juice Wheat Grass",16,[[180002672,"500 ml",93.0,88.57]]],["Amla Aloevera Litchi",16,[[180002676,"65 ml",10.0,9.52]]],["Amla Amrit",16,[[180002675,"65 ml",10.0,9.52]]],["Amla Juice",16,[[180002660,"500 ml",75.0,71.43],[180030994,"500 ml · New",75.0,71.43],[180002659,"1 L",140.0,133.33],[180030993,"1000 ml · New",140.0,133.33]]],["Apple Beverage",16,[[180002680,"200 ml",20.0,19.05],[180002688,"1000 ml",95.0,90.48]]],["Apple Beverage (Tetrapack)",16,[[180008666,"160 ml",18.0,17.14],[180008659,"1000 ml",107.0,101.9]]],["Apple Drink",16,[[180009898,"250 ml",20.0,19.05],[180009900,"500 ml",45.0,42.86],[180009901,"1000 ml",80.0,76.19]]],["Arjun Amla Juice",16,[[180002671,"500 ml",75.0,71.43]]],["Bel Sharbat",16,[[180002827,"750 ml",115.0,109.52]]],["Brahmi Sharbat",16,[[180002828,"750 ml",125.0,119.05]]],["Date Syrup",16,[[180007436,"400 g",164.0,156.19]]],["Giloy Amla Juice",16,[[180002670,"500 ml",93.0,88.57]]],["Giloy Juice",16,[[180002829,"500 ml",90.0,85.71]]],["Guava Beverage",16,[[180002679,"65 ml",10.0,9.52],[180002684,"200 ml",20.0,19.05],[180002689,"1000 ml",95.0,90.48]]],["Guava Beverage (Tetrapack)",16,[[180008832,"65 ml",9.0,8.57],[180008663,"160 ml",18.0,17.14],[180008656,"1000 ml",107.0,101.9]]],["Gulab Sharbat",16,[[180002830,"750 ml",125.0,119.05]]],["Honey",16,[[180031141,"500 g",210.0,200.0]]],["Karela Amla Juice",16,[[180002669,"500 ml",80.0,76.19]]],["Karela Jamun 50-50 Juice",16,[[180022420,"500 ml",140.0,133.33]]],["Kesar Badam Sharbat",16,[[180003000,"750 ml",140.0,133.33]]],["Khus Sharbat",16,[[180002831,"750 ml",115.0,109.52]]],["Lauki Amla Juice",16,[[180002661,"1 L",93.0,88.57]]],["Lemon Drink",16,[[180002832,"250 ml",20.0,19.05],[180002833,"500 ml",40.0,38.1]]],["Lemon Squash",16,[[180003001,"750 ml",80.0,76.19]]],["Litchi Basil Drink",16,[[180005444,"200 ml",40.0,38.1],[180031508,"200 ml · N",40.0,38.1],[180031653,"200 ml · Gb",45.0,42.86]]],["Litchi Beverage",16,[[180002682,"200 ml",20.0,19.05],[180002691,"1000 ml",95.0,90.48]]],["Litchi Beverage (Tetrapack)",16,[[180008834,"65 ml",9.0,8.57],[180008661,"160 ml",18.0,17.14],[180008654,"1000 ml",112.0,106.67]]],["Litchi Drink",16,[[180002678,"65 ml",10.0,9.52]]],["Litchi Fruit Drink",16,[[180030989,"160 ml",10.0,9.52]]],["Mango Beverage",16,[[180002681,"200 ml",20.0,19.05],[180002687,"1000 ml",95.0,90.48]]],["Mango Beverage (Tetrapack)",16,[[180008833,"65 ml",9.0,8.57],[180008664,"160 ml",18.0,17.14],[180008657,"1000 ml",107.0,101.9]]],["Mango Drink",16,[[180002677,"65 ml",10.0,9.52],[180031433,"160 ml",10.0,9.52],[180002843,"250 ml",20.0,19.05],[180002835,"500 ml",35.0,33.33],[180002834,"1 L",60.0,57.14]]],["Mango Panna",16,[[180002836,"750 ml",150.0,142.86]]],["Mango Panna Drink",16,[[180031411,"150 ml",12.0,11.43]]],["Mix Fruit Beverage",16,[[180002690,"1000 ml",95.0,90.48]]],["Mixed Fruit Beverage",16,[[180002683,"200 ml",20.0,19.05]]],["Mixed Fruits Beverage (Tetrapack)",16,[[180008667,"160 ml",18.0,17.14],[180008660,"1000 ml",117.0,111.43]]],["Mosambi Drink",16,[[180002845,"250 ml",20.0,19.05],[180031489,"250 ml · N",20.0,19.05],[180002844,"500 ml",40.0,38.1],[180031490,"500 ml · N",40.0,38.1]]],["Nimbu (Lemon) Shikangi",16,[[180004727,"160 ml",10.0,9.52]]],["Orange Aloe Chunk Drink –",16,[[180026086,"200 ml",50.0,47.62]]],["Orange Beverage",16,[[180002685,"200 ml",20.0,19.05],[180002692,"1000 ml",125.0,119.05]]],["Orange Beverage (Tetrapack)",16,[[180008665,"160 ml",18.0,17.14],[180008658,"1000 ml",117.0,111.43]]],["Orange Drink",16,[[180004728,"160 ml",10.0,9.52],[180009902,"250 ml",20.0,19.05],[180009903,"500 ml",45.0,42.86],[180009904,"1000 ml",80.0,76.19]]],["Orange Juice Premium",16,[[180031480,"1 L",160.0,152.38]]],["Orange Squash",16,[[180003002,"750 ml",115.0,109.52]]],["Pine Apple Beverage",16,[[180002693,"1000 ml",125.0,119.05]]],["Pineapple Aloe Chunk Drink –",16,[[180026087,"200 ml",50.0,47.62]]],["Pineapple Basil Drink",16,[[180005443,"200 ml",40.0,38.1],[180031509,"200 ml · N",40.0,38.1],[180031654,"200 ml · Gb",45.0,42.86]]],["Pineapple Beverage (Tetrapack)",16,[[180008662,"160 ml",18.0,17.14],[180008655,"1000 ml",125.0,119.05]]],["Pineapple Beverages",16,[[180002686,"200 ml",20.0,19.05]]],["Pomegranate Aloe Chunk Drink",16,[[180026088,"200 ml",50.0,47.62]]],["Sharbati Whole Wheat Atta",16,[[180002782,"5 kg",340.0,323.81]]],["Strawberry Basil Drink",16,[[180005442,"200 ml",40.0,38.1],[180031510,"200 ml · N",40.0,38.1],[180031655,"200 ml · Gb",45.0,42.86]]],["Sugar Free Rose Sharbat",16,[[180002846,"750 ml",240.0,228.57]]],["Tulsi (Basil) Immunity Drink",16,[[180002847,"200 ml",30.0,28.57],[180031507,"200 ml · N",30.0,28.57],[180031652,"200 ml · Gb",35.0,33.33]]],["Tulsi Panchang Juice",16,[[180002837,"500 ml",90.0,85.71]]],["Gold Tea",17,[[150001998,"9.5 g · Rs 5 Pack",5.0,4.76],[150001490,"10 g · Rs 5 Pack",5.0,4.76],[150001491,"19 g · Rs 10 Pack",10.0,9.52],[150001488,"100 g · Poly",50.0,47.62],[150001489,"100 g",50.0,47.62],[150001492,"250 g · Ceka",140.0,133.33],[150001486,"250 g · Quad",140.0,133.33],[150001487,"500 g · Quad",260.0,247.62],[150001485,"500 g · Standy Pouch",260.0,247.62],[150001494,"500 g · Jar",265.0,252.38],[150001484,"1 kg · Standy Pouch",500.0,476.19],[150001495,"1 kg · Jar",510.0,485.71]]],["Goldtea",17,[[150001493,"500 g · Ceka",260.0,247.62]]],["Oorja Tea",17,[[150001501,"15 g · Rs 5 Pack",5.0,4.76],[150001502,"30 g · Rs 10 Pack",10.0,9.52],[150001500,"100 g",25.0,23.81],[150001499,"100 g · Poly",35.0,33.33],[150001498,"250 g · Poly",55.0,52.38],[150001497,"500 g · Standy Pouch",110.0,104.76],[150001496,"1 kg · Standy Pouch",220.0,209.52]]],["Premium Tea",17,[[150001996,"10 g · Rs 5 Pack",5.0,4.76],[150001783,"11 g · Rs 5 Pack",5.0,4.76],[150001478,"12 g · Rs 5 Pack",5.0,4.76],[150001997,"20 g · Rs 10 Pack",10.0,9.52],[150001785,"22 g · Rs 10 Pack",10.0,9.52],[150001479,"30 g · Rs 10 Pack",10.0,9.52],[150001477,"100 g",40.0,38.1],[150001476,"100 g · Poly",40.0,38.1],[150001475,"250 g · Poly",120.0,114.29],[150001480,"250 g · Ceka",130.0,123.81],[150001481,"500 g · Ceka",240.0,228.57],[150001474,"500 g · Standy Pouch",240.0,228.57],[150001482,"500 g · Jar",245.0,233.33],[150001473,"1 kg · Standy Pouch",460.0,438.1],[150001483,"1 kg · Jar",470.0,447.62]]],["Glucoshakti Orange",18,[[180006973,"125 g",45.0,42.86],[180006974,"250 g",80.0,76.19],[180006975,"500 g",175.0,166.67]]],["Glucoshakti Regular",18,[[180006970,"125 g",30.0,28.57],[180006971,"250 g",59.0,56.19],[180006972,"500 g",115.0,109.52]]],["Herbal Powervita Plus",18,[[150000838,"200 g",80.0,76.19],[150000835,"500 g · Refill",195.0,185.71],[150000834,"500 g · Jar",210.0,200.0]]],["Herbal Powervita Plus Jar",18,[[150000840,"500 g · Free Cup",255.0,242.86]]],["Special Thandai",18,[[180003003,"750 ml",290.0,276.19]]],["Thandai Powder",18,[[180002930,"500 g",280.0,266.67]]],["Chana Dal Papad",19,[[150000760,"200 g",60.0,60.0]]],["Delight Roasted Almonds",19,[[150001620,"",70.0,66.67]]],["Energy Bar With Choco Chips",19,[[150001563,"15 g",15.0,14.29],[150000743,"18 g",15.0,14.29],[150001558,"30 g",30.0,28.57],[150000738,"40 g",30.0,28.57]]],["Makhana",19,[[180030897,"100 g",220.0,209.52],[180002937,"250 g",450.0,428.57]]],["Masala Boondi",19,[[150000894,"40 g",9.0,8.57],[150000993,"100 g · 40 Pc",23.0,21.9],[150000895,"100 g",25.0,23.81],[150000985,"200 g",50.0,47.62]]],["Moong Dal Papad",19,[[150001262,"200 g · – T",60.0,60.0]]],["Namkeen Aloo Bhujia",19,[[150002824,"200 g",55.0,52.38],[150002886,"200 g · 60Pc",55.0,52.38],[150002840,"400 g",108.0,102.86]]],["Namkeen Aloo Bhujia Mrp 10/",19,[[150002822,"",10.0,9.52]]],["Namkeen Bhujia",19,[[150002825,"200 g",54.0,51.43],[150002764,"400 g",107.0,101.9]]],["Namkeen Chana Dal",19,[[150002826,"200 g",55.0,52.38]]],["Namkeen Chana Dal Mrp 10/",19,[[150002823,"",10.0,9.52]]],["Namkeen Classic Peanut Mrp10/",19,[[150002827,"",10.0,9.52]]],["Namkeen Classic Peanuts",19,[[150002829,"200 g",54.0,51.43]]],["Namkeen Crunchy Peanut Mrp 10/",19,[[150002771,"300 pcs",10.0,9.52]]],["Namkeen Crunchy Peanuts",19,[[150002765,"200 g",55.0,52.38]]],["Namkeen Hing Chana",19,[[150002681,"200 g · 60Pc",55.0,52.38]]],["Namkeen Hing Chana Mrp 10/",19,[[150002677,"300 pcs",10.0,9.52]]],["Namkeen Khatta Meetha",19,[[150002766,"200 g",55.0,52.38],[150002767,"400 g",108.0,102.86]]],["Namkeen Khatta Meetha Mrp 10",19,[[150002816,"",10.0,9.52]]],["Namkeen Malai Sev",19,[[150002683,"200 g",56.0,53.33]]],["Namkeen Malai Sev Mrp 10/",19,[[150002678,"100 pcs",10.0,9.52]]],["Namkeen Moong Dal",19,[[150000714,"200 g · MRP Rs 52",52.0,49.52],[150002830,"200 g · MRP Rs 57",57.0,54.29],[150002768,"400 g",112.0,106.67]]],["Namkeen Moong Dal Mrp 10/",19,[[150002770,"300 pcs",10.0,9.52]]],["Namkeen Navratan Mixture",19,[[150002841,"400 g",108.0,102.86]]],["Namkeen Navratan Mixture Mrp 10/",19,[[150002819,"",10.0,9.52]]],["Namkeen Navrtan Mix.",19,[[150002831,"200 g",55.0,52.38]]],["Papad Kali Mirch",19,[[150000713,"",60.0,60.0]]],["Rayata Boondi",19,[[150000994,"100 g · 40 Pc",23.0,21.9],[150000948,"200 g",45.0,42.86]]],["Rayta Boondi",19,[[150000892,"40 g",9.0,8.57],[150000893,"100 g",25.0,23.81]]],["Roasted & Coffe Flavoured Cashew",19,[[180006861,"250 g",390.0,371.43]]],["Roasted & Jalapeno Flv. Almonds",19,[[180006815,"250 g",390.0,371.43]]],["Roasted & Smoky Pink Salt Cashew",19,[[180006816,"250 g",390.0,371.43]]],["Roasted Chana",19,[[150001249,"200 g",55.0,52.38],[150000858,"500 g",120.0,114.29]]],["Roasted Coconut Oil",19,[[150000767,"500 ml · Pouch",245.0,233.33],[150000766,"1 L · Pouch",475.0,452.38]]],["Roasted Dalia",19,[[180031081,"500 g",52.0,49.52]]],["Roasted Diet-Flaxseed Blck Salt",19,[[150000818,"28 g",12.0,11.43],[150000774,"150 g",61.0,58.1]]],["Roasted Diet-Flaxseed Chili Lime",19,[[150000817,"25 g",12.0,11.43],[150000773,"150 g",63.0,60.0]]],["Roasted Diet-Melon 'N' Flaxseed",19,[[150000819,"18 g",22.0,20.95],[150000783,"150 g",170.0,161.9]]],["Roasted Diet-Oat Mix. Wasabi",19,[[150000777,"125 g",60.0,57.14]]],["Roasted Diet-Quinoa-Masala Flav",19,[[150000821,"12 g",10.0,9.52],[150000772,"80 g",61.0,58.1]]],["Roasted Diet-Rice Crispy Mixture",19,[[150000820,"25 g",12.0,11.43],[150000776,"125 g",55.0,52.38]]],["Roasted Diet-Roasted Mix. Lime",19,[[150000775,"125 g",51.0,48.57]]],["Rostd Dt-Flaxseed Blk Salt",19,[[150002686,"150 g · 24Pc",66.0,62.86]]],["Rostd Dt-Flxseed Chili Lime",19,[[150002687,"150 g · 24Pc",68.0,64.76]]],["Rostd Dt-Melon 'N' Flxseed",19,[[150002688,"150 g · 24 Pc",170.0,161.9]]],["Rostd Dt-Quinoa-Masala Flav",19,[[150002689,"80 g · 12 Pc",65.0,61.9]]],["Rostd Dt-Roasted Mix. Lime",19,[[150002690,"125 g · 12 Pc",55.0,52.38]]],["Rosted Chana Hing Jeera",19,[[150000914,"",52.0,49.52]]],["Soyavita Jalapeno Soya Chips",19,[[150000808,"27 g",10.0,9.52]]],["Soyavita Masala Soya Katori",19,[[150000805,"27 g",9.0,8.57],[150000823,"60 g",18.0,17.14]]],["Soyavita Soya Katori",19,[[150000807,"27 g",9.0,8.57],[150000825,"60 g",18.0,17.14]]],["Soyavita Soya Piri Piri Chips",19,[[150000806,"27 g",10.0,9.52],[150000824,"60 g",20.0,19.05]]],["Soyavita Soya Stick",19,[[150000809,"27 g",10.0,9.52],[150000822,"60 g",20.0,19.05]]],["Tasty Peanuts Namkeen",19,[[150000836,"35 g",10.0,9.52]]],["Vermicelli Roasted",19,[[150001590,"85 g",10.0,9.52],[150000802,"200 g",23.0,21.9],[150000786,"400 g",45.0,42.86],[150000787,"900 g",98.0,93.33]]],["Choco Flakes",20,[[150001520,"30 g · 96 Pcs",9.0,8.57]]],["Chocos",20,[[150001087,"125 g",49.0,46.67],[150001088,"250 g",89.0,84.76]]],["Corn Flakes",20,[[150001089,"875 g",222.0,211.43]]],["Corn Flakes Mix D Cut",20,[[150001093,"500 g · Pouch 18 Pc",124.0,118.1]]],["Cornflakes Mix",20,[[150001522,"35 g · 96 Pcs",10.0,9.52]]],["Masala Oats",20,[[150001097,"40 g",15.0,14.29],[150001096,"200 g",65.0,61.9],[150001098,"400 g",120.0,114.29]]],["Muesli Fruit & Nut",20,[[150001100,"30 g",13.0,12.38],[150002672,"30 g · 96 Pc",13.0,12.38],[150001523,"200 g · 20 Pcs",106.0,100.95],[150001524,"450 g · 10 Pcs",231.0,220.0]]],["Oats",20,[[150001104,"40 g",10.0,9.52],[150001103,"200 g",45.0,42.86],[150001105,"500 g",100.0,95.24],[150001102,"1000 g",200.0,190.48]]],["Tomato Oats",20,[[150001109,"40 g",13.0,12.38],[150001108,"200 g",57.0,54.29],[150001110,"400 g",106.0,100.95]]],["Almond Date Protein Bar",21,[[150002269,"35 g",40.0,38.1]]],["Chocolious Choco Fills Pillow",21,[[150001521,"20 g · 96 Pc",9.0,8.57]]],["Chocolious-Choco Fill Pillow",21,[[150001084,"125 g",62.0,59.05],[150001085,"250 g",120.0,114.29]]],["Classic Herbal Protein Bar",21,[[150000854,"35 g",53.0,50.48]]],["Delight 50% Nuts",21,[[150001623,"",85.0,80.95]]],["Delight Cashew & Raisins",21,[[150001618,"",65.0,61.9]]],["Delight Choco Crispy",21,[[150001622,"",55.0,52.38]]],["Delight Fruit & Nuts",21,[[150001621,"",60.0,57.14]]],["Delight Hazelnut",21,[[150001619,"",80.0,76.19]]],["Delight Kids Fruits & Nuts",21,[[150001542,"23 g",25.0,23.81]]],["Energy Bar With Orange Peel",21,[[150001566,"15 g",10.0,9.52],[150000747,"18 g",15.0,14.29],[150001562,"30 g",25.0,23.81],[150000742,"40 g",30.0,28.57]]],["Energy Bar With Strawberry Chunks",21,[[150001567,"15 g",15.0,14.29],[150000746,"18 g",15.0,14.29],[150001561,"30 g",30.0,28.57],[150000741,"40 g",30.0,28.57]]],["Herbal Health Food Bar",21,[[150000816,"35 g",26.0,24.76]]],["Immunity Bar",21,[[150000842,"35 g",26.0,24.76]]],["Super Star Cow Milk Bar With Almonds",21,[[150001565,"15 g",15.0,14.29],[150000745,"18 g",15.0,14.29],[150001560,"30 g",30.0,28.57],[150000740,"40 g",30.0,28.57]]],["Super Star Cow's Milk Bar",21,[[150001564,"15 g",15.0,14.29],[150000744,"18 g",10.0,9.52],[150001559,"30 g",30.0,28.57],[150000739,"40 g",25.0,23.81]]],["Utsav Chocolate",21,[[150001609,"4 pcs",250.0,238.1],[150001608,"6 pcs",500.0,476.19]]],["Agra Chocolate Gajjak",22,[[180002903,"400 g",135.0,128.57]]],["Agra Chololate Gajjak",22,[[180002915,"200 g",70.0,66.67]]],["Agra Gur Gajjak",22,[[180002913,"200 g",100.0,95.24],[180002901,"400 g",190.0,180.95]]],["Agra Orange Gajjak",22,[[180003013,"400 g",115.0,109.52]]],["Agra Sugar Gajjak",22,[[180002914,"200 g",95.0,90.48],[180002902,"400 g",185.0,176.19]]],["Chocolate Ball Gajjak",22,[[180002908,"400 g",135.0,128.57]]],["Gajjak Gud Khasta",22,[[180002917,"200 g",80.0,76.19]]],["Gajjak Gur Khasta",22,[[180002905,"400 g",155.0,147.62]]],["Gajjak Sugar Khasta",22,[[180005457,"200 g",75.0,71.43],[180005453,"400 g",145.0,138.1]]],["Gud Rewari",22,[[180002912,"200 g",70.0,66.67]]],["Gur Badam Pista Patti",22,[[180002916,"200 g",85.0,80.95],[180002904,"400 g",165.0,157.14]]],["Gur Rewari",22,[[180002899,"400 g",135.0,128.57]]],["Orange Ball Gajjak",22,[[180003015,"400 g",105.0,100.0]]],["Peanut Chikki",22,[[180002918,"200 g",65.0,61.9],[180002906,"400 g",125.0,119.05]]],["Peanut Chikki Round",22,[[180002909,"400 g",110.0,104.76]]],["Peanut Cream Chikki",22,[[180002919,"200 g",70.0,66.67],[180002907,"400 g",135.0,128.57]]],["Peanut Cream Chikki Round",22,[[180002910,"400 g",135.0,128.57]]],["Sugar Badam Pista Patti",22,[[180003014,"400 g",135.0,128.57]]],["Sugar Rewari",22,[[180002911,"200 g",65.0,61.9],[180002900,"400 g",125.0,119.05]]],["Aarogya Poushtik Ladoo",23,[[180002924,"500 g",290.0,276.19]]],["Besan Ladoo",23,[[180003016,"",230.0,219.05]]],["Gulab Jamun",23,[[180002898,"1 kg",250.0,238.1]]],["Gulab Jamun Instant Mix",23,[[150000927,"200 g",96.0,91.43]]],["Hing Peda",23,[[180026103,"100 g · New",65.0,61.9],[180002801,"100 g",70.0,66.67],[180002802,"200 g",121.0,115.24]]],["Rasgulla",23,[[180002897,"1 kg",250.0,238.1]]],["Soan Papdi",23,[[180031768,"250 g",68.0,64.76],[180031767,"500 g",135.0,128.57]]],["Soanpapdi (Chocolate)",23,[[180003010,"250 g",65.0,61.9]]],["Soanpapdi (Elaichi)",23,[[180002920,"250 g",70.0,66.67],[180002921,"500 g",140.0,133.33]]],["Soanpapdi (Orange)",23,[[180003011,"250 g",65.0,61.9]]],["Soanpapdi (Pure Ghee Ela+Choc)",23,[[180003012,"",150.0,142.86]]],["Soanpapdi (Pure Ghee Elaichi)",23,[[180002922,"250 g",90.0,85.71],[180002923,"500 g",180.0,171.43]]],["Utsav Ladoo Box N-114",23,[[180026072,"",599.0,570.48]]],["Amla Candy",24,[[180002713,"250 g",100.0,95.24],[180002695,"500 g",175.0,166.67]]],["Amla Candy (Fssai)",24,[[180002732,"500 g",190.0,180.95]]],["Amla Chatpata Candy",24,[[180002714,"250 g",105.0,100.0],[180002696,"500 g",180.0,171.43]]],["Amla Chatpata Candy (Fssai)",24,[[180005259,"500 g",195.0,185.71]]],["Anardana Churan",24,[[180002994,"100 g",35.0,33.33]]],["Anardana Goli",24,[[180026105,"100 g · New",42.0,40.0],[180002799,"100 g",45.0,42.86]]],["Bel Candy",24,[[180002715,"250 g",80.0,76.19],[180002699,"500 g",140.0,133.33]]],["Bel Candy (Fssai)",24,[[180002733,"500 g",155.0,147.62]]],["Ginger Candy",24,[[180002725,"100 g",70.0,66.67]]],["Hikick Candy - Kacha Aam (Jar)",24,[[150000841,"",150.0,142.86]]],["Hing Goli",24,[[180026102,"100 g · New",84.0,80.0],[180002800,"100 g",90.0,85.71]]],["Honey",24,[[180010052,"500 g",210.0,200.0],[180010050,"1 kg",410.0,390.48]]],["Jeera Khatti -Meethi Goli",24,[[180002996,"100 g",35.0,33.33]]],["Mango Candy",24,[[180002706,"250 g",120.0,114.29]]],["Mint Candy Menthol",24,[[150000845,"",150.0,142.86]]],["Pineapple Candy",24,[[180002989,"250 g",90.0,85.71]]],["Almond (Badam)",25,[[180002939,"250 g",315.0,300.0],[180005272,"250 g · Mono",450.0,428.57]]],["Cashew (Kaju)",25,[[180002941,"250 g",275.0,261.9],[180005256,"250 g · Mono",400.0,380.95]]],["Dates (Ajwa)",25,[[180007507,"500 g",703.0,669.52]]],["Dates (Kalmi)",25,[[180007515,"500 g",468.0,445.71]]],["Dates (Khajur)",25,[[180005228,"500 g",300.0,285.71]]],["Dates (Madjool)",25,[[180007519,"500 g",825.0,785.71]]],["Dried Blueberries",25,[[180025936,"100 g",271.0,258.1]]],["Dried Kiwi Slice",25,[[180025935,"200 g",159.0,151.43]]],["Dried Reddish Cranberries Whole",25,[[180025934,"200 g",220.0,209.52]]],["Dried Strawberry",25,[[180025937,"200 g",318.0,302.86]]],["Fig (Anjeer)",25,[[180002940,"250 g",465.0,442.86],[180002950,"250 g · Mono",525.0,500.0]]],["Mamra Almond Gold",25,[[180022479,"250 g",684.0,651.43],[180025867,"500 g",1350.0,1285.71]]],["Mamra Almond Premium",25,[[180022480,"250 g",759.0,722.86],[180025868,"500 g",1500.0,1428.57]]],["Mix Dry Fruits With Berries & Seed",25,[[180022519,"250 g",225.0,214.29],[180022522,"500 g",421.0,400.95]]],["Mixed Dehydrated Fruits (4*5 Packs Each)",25,[[180025938,"",4840.0,4609.52]]],["Munakka Raisin",25,[[180002945,"250 g",250.0,238.1],[180005258,"250 g · Mono",290.0,276.19]]],["Nutrela Maxx Nuts Almond",25,[[150001506,"200 g",275.0,261.9]]],["Nutrela Maxx Nuts Cashew",25,[[150001507,"200 g",335.0,319.05]]],["Nutrela Maxx Nuts Pistachio",25,[[150001503,"200 g",395.0,376.19]]],["Nutrela Maxx Nuts Walnut",25,[[150001505,"200 g",495.0,471.43]]],["Pista",25,[[180002949,"250 g · Mono",580.0,552.38]]],["Raisins",25,[[180005257,"250 g · Mono",200.0,190.48]]],["Raisins (Kishmish)",25,[[180002943,"250 g",100.0,95.24]]],["Raisins Black",25,[[180002951,"250 g · Mono",180.0,171.43]]],["Raisins Black (Bold)",25,[[180002947,"250 g · Mono",165.0,157.14]]],["Raisins Black (Kishmish Kali)",25,[[180002942,"250 g",110.0,104.76]]],["Raw Peanuts",25,[[180006957,"500 g",110.0,104.76],[180025985,"500 g · 10 Pcs",110.0,104.76]]],["Roas & Jalapeno Flv. Cashew Nuts",25,[[180006814,"250 g",390.0,371.43]]],["Utsav Df Box (1*4) N-102",25,[[180026063,"",699.0,665.71]]],["Utsav Df Box (1*4) N-103",25,[[180026066,"",1449.0,1380.0]]],["Utsav Df Box (1*4) N-108",25,[[180026070,"",1199.0,1141.9]]],["Utsav Df Box (1*4) N-109",25,[[180026071,"",949.0,903.81]]],["Utsav Df Box (1*4) N-111",25,[[180026065,"",749.0,713.33]]],["Utsav Df Box (1*4) N-126",25,[[180026075,"",599.0,570.48]]],["Utsav Df Box (1*5) N-104",25,[[180026067,"",1499.0,1427.62]]],["Utsav Df Box (1*5) N-125",25,[[180026074,"",1349.0,1284.76]]],["Utsav Df Box (1*6) N-106-A",25,[[180026068,"",899.0,856.19]]],["Utsav Df Box (1*6) N-106-B",25,[[180026069,"",949.0,903.81]]],["Walnut Inshell",25,[[180022573,"400 g",430.0,409.52]]],["Walnut Kernels",25,[[180002946,"250 g",410.0,390.48],[180002948,"250 g · Mono",580.0,552.38]]],["Chia Seeds",26,[[180025909,"200 g",168.0,160.0]]],["Mixed Seeds (4*5 Packets Each)",26,[[180025944,"",2920.0,2780.95]]],["Pumpkin Seeds",26,[[180025908,"200 g",187.0,178.1]]],["Amla Murabba",27,[[180002697,"1 kg",205.0,195.24]]],["Amla Pickle",27,[[180002730,"500 g",112.0,106.67],[180002698,"1 kg",187.0,178.1]]],["Bamboo Shoot Pickle (Spicy)",27,[[150001584,"200 g",135.0,128.57]]],["Bel Murabba",27,[[180002700,"1 kg",165.0,157.14]]],["Bharwa Lal Mirch Pickle",27,[[180009233,"500 g",185.0,176.19]]],["Garlic Pickle",27,[[180031137,"200 g",75.0,71.43],[180002728,"500 g",185.0,176.19],[180002723,"1 kg",370.0,352.38]]],["Ginger Pickle",27,[[180002727,"500 g",150.0,142.86],[180002722,"1 kg",281.0,267.62]]],["Green Chilli Lemon Pickle",27,[[180031155,"200 g",75.0,71.43],[180008588,"500 g",185.0,176.19]]],["Green Chilli Pickle",27,[[180002992,"",175.0,166.67]]],["Himalayan Cherry Pepper Pickle",27,[[150001198,"200 g",180.0,171.43]]],["Karela Pickle",27,[[180002993,"1 kg",135.0,128.57]]],["Kathal Pickle",27,[[180002991,"500 g",100.0,95.24]]],["Khatta Mitha Nimboo Chutney",27,[[180002825,"250 g",84.0,80.0]]],["Lemon Pickle",27,[[180031138,"200 g",50.0,47.62],[180002731,"500 g",120.0,114.29]]],["Lishoda Pickle",27,[[180002990,"1 kg",210.0,200.0]]],["Mango Pickle",27,[[150002595,"200 g",50.0,47.62],[180005564,"500 g",120.0,114.29]]],["Mix Pickle",27,[[180002729,"500 g",115.0,109.52]]],["Mixed Murabba",27,[[180009941,"1 kg",220.0,209.52]]],["Mixed Pickle",27,[[150001780,"200 g",46.0,43.81],[180002724,"1 kg",206.0,196.19]]],["Pat Mango Chutney",27,[[180031076,"250 g",90.0,85.71],[180031077,"500 g",280.0,266.67]]],["Stuffed Red Chilli Pickle",27,[[150002593,"200 g",75.0,71.43]]],["Sweet Lemon Pickle",27,[[180031288,"250 g",80.0,76.19]]],["Apple Vinegar",28,[[180002673,"500 ml",130.0,110.17]]],["Apple Vinegar With Haldi & Ginger",28,[[180025957,"500 ml",175.0,148.31]]],["Beetroot Vinegar",28,[[180026089,"500 ml",175.0,148.31]]],["Dark Soya Sauce",28,[[180008904,"200 g",46.0,43.81]]],["Green Chilli Sauce",28,[[180008905,"180 g",46.0,43.81]]],["Himalayan Cherry Pepper Paste",28,[[150001197,"200 g",195.0,185.71]]],["Himalayan Cherry Pepper Sauce",28,[[150001195,"60 g",120.0,114.29]]],["Hot Hill Cherry Pepper Sauce",28,[[180002726,"60 g",100.0,95.24]]],["Jamun Vinegar",28,[[180002668,"500 ml",110.0,93.22]]],["Red Chilli Sauce",28,[[180008906,"180 g",46.0,43.81]]],["Tomato Ketchup",28,[[150001781,"90 g · Pichku Pack",20.0,19.05]]],["Tomato Ketchup W. Onion Garlc",28,[[180002716,"200 g · Bottle",62.0,59.05],[180002705,"500 g · Bottle",115.0,109.52]]],["Tomato Ketchup W. Onion Garlic",28,[[150000828,"450 g · Pouch · MRP Rs 75",75.0,71.43],[180006968,"450 g · Pouch · MRP Rs 85",85.0,80.95],[150000826,"950 g · Pouch · MRP Rs 150",150.0,142.86],[180006967,"950 g · Pouch · MRP Rs 170",170.0,161.9],[180002718,"1 kg · Bottle",165.0,157.14]]],["Tomato Ketchup W/O Onion Garlic",28,[[180002719,"1 kg · Bottle",160.0,152.38]]],["Tomato Ketchup W/O Onion Grlc",28,[[180002717,"200 g · Bottle",52.0,49.52],[150000949,"450 g · Pouch · MRP Rs 70",70.0,66.67],[180006969,"450 g · Pouch · MRP Rs 80",80.0,76.19],[180002707,"500 g · Bottle",105.0,100.0],[150000827,"950 g · Pouch · MRP Rs 140",140.0,133.33],[180006966,"950 g · Pouch · MRP Rs 160",160.0,152.38]]],["White Vinegar Sauce",28,[[180008907,"170 ml",45.0,38.14]]],["Aloevera Mixed Fruit Jam",29,[[180002720,"500 g",85.0,80.95]]],["Aloevera Pineapple Jam",29,[[180002721,"500 g",85.0,80.95]]],["Dates Almond Spread",29,[[180026005,"180 g",200.0,190.48]]],["Guava Jam",29,[[180002701,"500 g",170.0,161.9]]],["Mixed Fruit Jam",29,[[150002037,"90 g",25.0,23.81],[180002703,"500 g",135.0,128.57]]],["Pineapple Jam",29,[[180002704,"500 g",135.0,128.57]]],["Amrit Rasayan",30,[[180002811,"500 g",155.0,147.62],[180002810,"1 kg",300.0,285.71]]],["Arogya Swaras",30,[[180002674,"500 ml",140.0,133.33]]],["Badam Pak",30,[[180002812,"250 g",195.0,185.71],[180002813,"500 g",375.0,357.14]]],["Balprash",30,[[180022384,"500 g",280.0,266.67]]],["Chyawanprabha Adv. No Added Sugar",30,[[180002822,"750 g",440.0,419.05]]],["Chyawanprash Avleh",30,[[180002814,"1 kg",325.0,309.52]]],["Gond Katira",30,[[180031047,"100 g",120.0,114.29]]],["Harad Murabba",30,[[180002702,"1 kg",220.0,209.52]]],["Isabgol",30,[[180002927,"100 g",159.0,151.43]]],["Liver Health Liquid",30,[[180031297,"500 ml",350.0,333.33]]],["Musli Pak",30,[[180002815,"200 g",468.0,445.71]]],["Pat Cholesterol Care Liquid",30,[[180030899,"500 ml",267.0,254.29]]],["Pat Diabetic Care Liquid",30,[[180030898,"500 ml",267.0,254.29]]],["Pat Orthocare Liquid",30,[[180030900,"500 ml",267.0,254.29]]],["Peedanil Ointment",30,[[180031049,"25 g",65.0,61.9]]],["Sheetal Oil",30,[[180026719,"100 ml",55.0,52.38],[180026159,"100 ml · New",57.0,54.29]]],["Shodhit Harad",30,[[180026104,"100 g · New",42.0,40.0],[180002804,"100 g",45.0,42.86]]],["Special Chyawanprash",30,[[180002817,"500 g",215.0,204.76],[180002816,"1 kg",420.0,400.0],[180022417,"1 kg · P-02",720.0,685.71]]],["Spl. Chyawanpras",30,[[180031139,"500 g · Free Hing 10G",215.0,204.76]]],["Tejus Tailum",30,[[180026368,"100 ml",66.0,62.86]]],["Walnut Oil",30,[[180026846,"20 ml",200.0,190.48]]],["Bcaa_Guvava",31,[[180026024,"",19200.0,18285.71]]],["Bcaa_Watermelon",31,[[180026021,"",19200.0,18285.71]]],["Creatine Monohydrate",31,[[180026022,"",10656.0,10148.57]]],["Isoveda (Choc-Irish)",31,[[180008898,"1 kg",4999.0,4760.95],[180008899,"2 kg",9499.0,9046.67]]],["Isoveda (Frevan-Ice)",31,[[180008896,"1 kg",4048.0,3855.24]]],["Isoveda (Frevani Ice-Cream)",31,[[180008897,"2 kg",9499.0,9046.67]]],["Isoveda(Malai-Kulfi)",31,[[180008894,"1 kg",4999.0,4760.95],[180008895,"2 kg",9499.0,9046.67]]],["Mass Gainer (Frvan-Ice)",31,[[180008886,"1 kg",1334.0,1270.48],[180008887,"2 kg",2580.0,2457.14]]],["Mass Gainer (Mal-Kulfi)",31,[[180008884,"1 kg",1334.0,1270.48],[180008885,"2 kg",2580.0,2457.14]]],["Nutrela Sports Testo Booster",31,[[180008901,"",978.0,931.43]]],["Pat.Nu Green Plant Protein",31,[[180025965,"500 g · Choc Flv",978.0,931.43]]],["Pat.Nutspo.Pre-Workout",31,[[180026023,"300 g · Watermelon",19200.0,18285.71]]],["Whey Per (Fvic)",31,[[180008890,"1 kg",3113.0,2964.76],[180008891,"2 kg",6699.0,6380.0]]],["Whey Per.(Choc-Irish)",31,[[180008892,"1 kg",3499.0,3332.38],[180008893,"2 kg",6699.0,6380.0]]],["Whey Per.(Malai-Kulfi)",31,[[180008888,"1 kg",3499.0,3332.38],[180008889,"2 kg",6699.0,6380.0]]],["Daily Active",32,[[180008900,"90 caps",1308.0,1245.71]]],["Nut.Mel+Ashw.Gummies-Mix.Ber Flv",32,[[150001447,"",699.0,665.71]]],["Nut.Multi-Vit.Kids Gummies-Str Flv",32,[[150001446,"",488.0,464.76]]],["Org Omega 3,6,7,9",32,[[150001396,"90 caps",907.0,863.81]]],["Pat Nutrela Bone Health Natural Capsule",32,[[180002089,"",7710.0,7342.86]]],["Pat Nutrela Daily Active Capsule 750 Mg",32,[[180002078,"",10680.0,10171.43]]],["Pat Nutrela Iron Complex Natural Capsule",32,[[180002090,"",4620.0,4400.0]]],["Pat Nutrela Org Omega 3,6,7,9",32,[[150000303,"",18600.0,17714.29]]],["Pat Nutrela Spirulina Natural",32,[[180002174,"",6660.0,6342.86]]],["Pat Nutrela Vit B12 Natural Capsule",32,[[180002092,"",4380.0,4171.43]]],["Pat Nutrela Vit D2K Natural Vanila(60)",32,[[180002091,"",7470.0,7114.29]]],["Pat. Nut Dly Energy Cap 750 Mg-Purch Bom",32,[[180002079,"",8010.0,7628.57]]],["Pat. Nutrela Moringa Tablets",32,[[180025948,"60 pcs",222.0,211.43]]],["Pat.Nut. Vit.C+Zn",32,[[180025919,"60 caps",222.0,211.43]]],["Pat.Nut.Vit.B-Complex",32,[[180025922,"30 caps",267.0,254.29]]],["Nut Kid's Superfood Print Laminate",33,[[180025996,"150 g",221.0,210.48]]],["Nut Liver Health Powder",33,[[180030942,"400 g",1333.0,1269.52]]],["Nut Men's Superfood Print Laminate",33,[[180025997,"150 g",221.0,210.48]]],["Nut Women's Superfood Print Laminate",33,[[180025998,"150 g",221.0,210.48]]],["Nutrela Coll. Builder",33,[[180025926,"200 g · Laminate",889.0,846.67]]],["Nutrela Collagenprash",33,[[180005290,"400 g",605.0,576.19]]],["Nutrela Diabetic Care",33,[[180002173,"",7464.0,7108.57]]],["Nutrela Kids Superfood",33,[[180002265,"",7788.0,7417.14]]],["Nutrela Men's Superfood",33,[[180002263,"",6396.0,6091.43]]],["Nutrela Mother's Plus",33,[[180002307,"",6396.0,6091.43]]],["Nutrela Orthocare",33,[[180025920,"300 g · Laminate",845.0,804.76]]],["Nutrela Renal Care Powder",33,[[180002308,"400 g",10656.0,10148.57]]],["Nutrela Slim Choice",33,[[180002309,"",15996.0,15234.29]]],["Nutrela Women's Superfood",33,[[180002264,"",6396.0,6091.43]]],["Pat Nutrela Weight Gain",33,[[180002085,"500 g",6408.0,6102.86],[180002457,"2 kg",7828.0,7455.24]]],["Weight Gain 1Kg_Mango",33,[[180022570,"",1023.0,974.29]]],["Weight Gain 500G_Mango",33,[[180022569,"",534.0,508.57]]],["Weight Gain Choco Flavor",33,[[180022566,"500 g",534.0,508.57],[180022567,"1 kg",1023.0,974.29]]],["Advance Dant Kanti Manjan",34,[[180026371,"100 g",103.0,98.1]]],["D.K. Nat.Tp.",34,[[180031208,"18 g",10.0,9.52],[180031641,"100 g",60.0,57.14]]],["D.K.10X Ultra Clean Toothbrush B3G1",34,[[150002679,"",240.0,228.57]]],["D.K.10X Ultra Clean Toothbrush Pck12N",34,[[150002968,"",80.0,76.19]]],["D.K.Natural Tp. Rs.20/-To.B8G1 Hanger P.",34,[[180031581,"",20.0,19.05]]],["D.K.Natural Tp.Rs.20/-To.B11G1 Hanger P.",34,[[180031580,"",20.0,19.05]]],["D.K.Naturaltp.",34,[[180031154,"43 g",20.0,19.05]]],["D.K.Ultra Shine Toothbrush 12N Disp",34,[[150002983,"",75.0,71.43]]],["D.K.Ultra Smiley Toothbrush 12N Disp",34,[[150002978,"",70.0,66.67]]],["Dant K.Nat.(200+100) With Tongue Cleaner",34,[[180026619,"",130.0,123.81]]],["Dant Kanti (200+200+100)G Free Sanitizer",34,[[180026639,"",200.0,190.48]]],["Dant Kanti Adv",34,[[180026596,"100 g · C.O Sensitive Tb",90.0,85.71]]],["Dant Kanti Adv. Dental Cream",34,[[180026416,"100 g · P-3",240.0,228.57],[180026295,"100 g · P-4",320.0,304.76]]],["Dant Kanti Aloevera Gel Toothpaste",34,[[180026158,"80 g",53.0,50.48]]],["Dant Kanti D.C Advance",34,[[180031551,"45 g · 7+1",30.0,28.57]]],["Dant Kanti D.C Advance 100-gm",34,[[180026173,"48 pcs",80.0,76.19]]],["Dant Kanti D.C Advance ?20/-H.Pack(7+1)",34,[[180031544,"",20.0,19.05]]],["Dant Kanti Dental Cream (Adv) 2X100-gm",34,[[180026170,"",142.0,135.24]]],["Dant Kanti Dental Cream (Advance) 100-gm",34,[[180026493,"",80.0,76.19]]],["Dant Kanti Dental Cream (Advance) 50-gm",34,[[180026143,"",44.0,41.9]]],["Dant Kanti Dental Cream Junior",34,[[180026460,"100 g",35.0,33.33],[180026171,"100 g · 48",35.0,33.33]]],["Dant Kanti Dental Cream(Regular)",34,[[180026622,"15 g",5.0,4.76],[180026507,"100 g",40.0,38.1]]],["Dant Kanti F.P.",34,[[180026496,"300 g · With 75G Bath Soap",112.0,106.67],[180026580,"300 g",130.0,123.81]]],["Dant Kanti Fresh A.Gel",34,[[180030920,"45 g · To.Free",20.0,19.05],[180030921,"80 g · 25%Extra Free",65.0,61.9]]],["Dant Kanti Fresh A.Gel Tp.",34,[[180026310,"80 g · 25%Extra",57.0,54.29],[180026319,"80 g · 25%Extra-Ii",65.0,61.9]]],["Dant Kanti Fresh Active Gel T.P",34,[[180026161,"80 g",45.0,42.86]]],["Dant Kanti Fresh Active Gel Tp",34,[[180026320,"45 g · To.Ii",20.0,19.05]]],["Dant Kanti Fresh Active Geltp.",34,[[180026262,"45 g · T.O",17.0,16.19]]],["Dant Kanti Gum Paint",34,[[180031075,"20 ml",75.0,71.43]]],["Dant Kanti Hanger Pack - 12 X",34,[[180026502,"20 g",120.0,114.29]]],["Dant Kanti Junior Tp.(Strawbery)",34,[[180026294,"80 g · C.O",89.0,84.76]]],["Dant Kanti Kids Gentle Toothbrush",34,[[150001667,"",18.0,17.14]]],["Dant Kanti Medicated Oral Gel",34,[[180026172,"100 g · 48",53.0,50.48]]],["Dant Kanti Mouthwash",34,[[180031074,"100 ml",65.0,55.08]]],["Dant Kanti Nat.",34,[[180026597,"200 g",85.0,80.95]]],["Dant Kanti Nat. Tothpaste",34,[[180026236,"800 g · Value Pak",396.0,377.14]]],["Dant Kanti Nat.Tp",34,[[180026550,"100 g · Shampoo Offer",42.0,40.0],[180031405,"100 g · Co.Normal T.Brush",60.0,57.14]]],["Dant Kanti Nat.Tp.43Gto.B11+1Free Hanger",34,[[180031160,"",20.0,19.05]]],["Dant Kanti Nat.Tp.43Gto.B8+1Free Hanger",34,[[180031161,"",20.0,19.05]]],["Dant Kanti Natural",34,[[180030955,"16 g",10.0,9.52],[180026227,"18 g · R10/-T.O 16Sachet",10.0,9.52],[180026582,"20 g · Trade Ofr Pack",10.0,9.52],[180026592,"20 g · To 12+1",10.0,9.52],[180026588,"20 g",10.0,9.52],[180026651,"50 g · Trade Offer 12+1",20.0,19.05],[180026696,"50 g · T.O Shmpoo Sachet",20.0,19.05],[180026637,"100 g · T.O Aloevera 80G",40.0,38.1],[180026636,"100 g · MRP Rs 45",45.0,42.86],[180026628,"100 g · C.P-Paytm Offer",45.0,42.86],[180026620,"100 g · 20G Free + T.O",50.0,47.62],[180026650,"100 g · T.O. 20G Natural",50.0,47.62],[180026646,"100 g · MRP Rs 60",60.0,57.14],[180026640,"200 g · Co Aloe. Tp 20Gm",75.0,71.43],[180026629,"200 g · MRP Rs 85",85.0,80.95],[180026599,"200 g · Co_Fw Rs 10 Pack",85.0,80.95],[180026598,"200 g · MRP Rs 95",95.0,90.48],[180026624,"200 g · C.O Dishwash10/",105.0,100.0],[180026623,"300 g · Free Santzr.50Ml",145.0,138.1],[180026656,"300 g · C.O",145.0,138.1],[180026691,"600 g · C.O Sensitive50G",290.0,276.19]]],["Dant Kanti Natural (200+200)gm+Red",34,[[180026642,"100 g",170.0,161.9]]],["Dant Kanti Natural Mrp 10/-T.O 16 Sachet",34,[[180026666,"",10.0,9.52]]],["Dant Kanti Natural T.P",34,[[180026572,"100 g · Offer Pack",40.0,38.1],[180026465,"100 g",45.0,42.86],[180026581,"200 g · Offer Pack",75.0,71.43]]],["Dant Kanti Natural Toothpaste",34,[[180026556,"20 g",10.0,9.52],[180031104,"38 g · Rs 20 Pack/",17.5,16.67],[180026245,"40 g · Rs 20 Pack/",20.0,19.05],[180026700,"40 g · T.O",20.0,19.05],[180031048,"40 g · 11+1",20.0,19.05],[180031173,"43 g",20.0,19.05],[180026554,"50 g",20.0,19.05],[180026543,"100 g · MRP Rs 40",40.0,38.1],[180026192,"100 g · MRP Rs 60",60.0,57.14],[180026689,"100 g · T.O",60.0,57.14],[180026520,"200 g",75.0,71.43],[180026168,"200 g · 72Pc",114.0,108.57],[180026235,"500 g · New",249.0,237.14],[180026847,"700 g",355.0,338.1]]],["Dant Kanti Natural Toothpaste Rs 20/-",34,[[180026632,"",20.0,19.05]]],["Dant Kanti Natural Toothpaste Rs.10",34,[[180030878,"",10.0,9.52]]],["Dant Kanti Natural Toothpaste(200+",34,[[180026148,"100 g",174.0,165.71]]],["Dant Kanti Natural Tothpaste",34,[[180026424,"40 g · To.Brush",20.0,19.05]]],["Dant Kanti Natural Tothpaste-100Gto.Bc.",34,[[180030919,"",60.0,57.14]]],["Dant Kanti Natural Tp",34,[[180031085,"38 g · T.O B11+1Free",17.5,16.67],[180031176,"43 g · To.B11+1Free",20.0,19.05],[180026250,"200 g · Free Brush",114.0,108.57],[180030951,"200 g · C.O.Brush20/",114.0,108.57],[180031247,"200 g · Co.Brush ₹18",114.0,108.57],[180026257,"300 g · Brush Rs 70 Pack/",174.0,165.71],[180026685,"600 g · C.O As Liquid",260.0,247.62]]],["Dant Kanti Natural Tp.Rs.10/- T.O B10G2",34,[[180031491,"",10.0,9.52]]],["Dant Kanti Natural Tp.Rs.20/To.B11+1Free",34,[[180031582,"",20.0,19.05]]],["Dant Kanti Natural(200Gx3)Big Saver Pack",34,[[180026191,"",286.0,272.38]]],["Dant Kanti Normal Toothbrush T.Offer",34,[[150001747,"",108.0,102.86]]],["Dant Kanti Red Tp.(Pan Fl.)",34,[[180026309,"80 g · 25% Extra",57.0,54.29]]],["Dant Kanti Red Tp.(Pan Flavur)",34,[[180026443,"800 g · E-Com",338.0,321.9]]],["Dant Kanti Sensitiv Tothpaste",34,[[180026283,"50 g · P-4",284.0,270.48]]],["Dant Kanti Sensitive Toothpaste",34,[[180026197,"50 g",71.0,67.62]]],["Dant Kanti Sensitive Tp-50Gx3 Disp. Pack",34,[[180026199,"",213.0,202.86]]],["Dant Kanti Sensitive Tp.?20/-H.Pack(7+1)",34,[[180031543,"",20.0,19.05]]],["Dant Kanti Ultra Smiley Toothbrush B2G1",34,[[150002669,"",140.0,133.33]]],["Dant Manjan",34,[[150001689,"100 g",105.0,100.0]]],["Dantkanti Adv",34,[[180026583,"100 g",80.0,76.19]]],["Dantkanti Aloevera Gel Toothpaste",34,[[180026525,"20 g",10.0,9.52]]],["Dantkanti Fresh Active Gel Red T.P",34,[[180026174,"20 g",10.0,9.52]]],["Dantkanti Red Toothpaste",34,[[180026175,"20 g",10.0,9.52],[180026162,"100 g",45.0,42.86]]],["Dantkanti Toothpaste F.P(200+200+100)gm",34,[[180026539,"",170.0,161.9]]],["Dk -Flexi Toothbrush Hanger (11+2)",34,[[150001674,"",220.0,209.52]]],["Dk. Fresh Act. Gel Toothpaste",34,[[180026848,"300 g",213.0,202.86]]],["Dk.Fresh Act.Gel Tp.",34,[[180026321,"300 g · 80Gx3+25%Extra",195.0,185.71]]],["Dk.Nat.Tp.",34,[[180031566,"18 g",10.0,9.52]]],["Jiggle Wiggle Toothbrush",34,[[150001665,"",44.0,41.9]]],["Junior Smiley Toothbrush",34,[[150001666,"",31.0,29.52]]],["Normal Toothbrush Double Trade Offer",34,[[150002270,"",120.0,114.29]]],["Peedantak Pain Reliever",34,[[180026126,"50 g",65.0,61.9]]],["Super Dish Wash Bar",34,[[150001734,"175 g · Tp Free 3Pcs",10.0,8.47]]],["Toothbrush (Active Care)",34,[[150001652,"",25.0,23.81]]],["Toothbrush (Curvy)",34,[[150001653,"",20.0,19.05]]],["Toothbrush (Fresh Active)",34,[[150001654,"",13.5,12.86]]],["Toothbrush (Junior)",34,[[150001655,"",20.0,19.05]]],["Toothbrush (Sensitive Plus 4 In 1)",34,[[150001761,"",30.0,28.57]]],["Toothbrush (Sensitive)",34,[[150001656,"",30.0,28.57]]],["Toothbrush (Triple Action)",34,[[150001657,"",30.0,28.57]]],["Toothbrush All In One (Hanger)",34,[[150001700,"",240.0,228.57],[150001664,"144 pcs",18.0,17.14]]],["Toothbrush Black (Hanger)",34,[[150001658,"",138.0,131.43]]],["Toothbrush Carbon Hd",34,[[150001659,"",70.0,66.67]]],["Toothbrush Carbon Hd Buy 2 Get 2 Offer",34,[[150001660,"",140.0,133.33]]],["Toothbrush Dant Kanti Kids 10X Smiley",34,[[150002661,"",75.0,71.43]]],["Toothbrush Normal Hanger",34,[[150001662,"336 pcs",10.0,9.52]]],["Toothbrush Sensitive Plus -T(Hanger)",34,[[150001670,"",186.0,177.14]]],["Almond Hair Oil",35,[[180026372,"50 ml",33.0,31.43]]],["Almond Keshar Handwash",35,[[180026818,"175 ml",90.0,76.27]]],["Amla Hair Oil",35,[[180026144,"50 ml",24.0,22.86],[180026616,"200 ml",80.0,76.19]]],["Coconut Hair Wash",35,[[180026824,"150 ml",95.0,90.48]]],["Hair Care Offer Pack",35,[[180026826,"",230.0,219.05]]],["Hair Conditioner Almond",35,[[180026118,"100 g",60.0,50.85]]],["Hair Conditioner Colour Protection",35,[[180026110,"100 g",60.0,50.85]]],["Hair Conditioner Damage Control",35,[[180026117,"100 g",60.0,50.85]]],["Hair Conditioner Protein",35,[[180026128,"100 g",60.0,50.85]]],["K.K. Hair Clean.Anti-Dandruff",35,[[180026282,"450 ml · P-2",420.0,400.0]]],["K.K. Hair Clean.Milk Protien",35,[[180026280,"450 ml · P-2",390.0,371.43]]],["K.K.Adv.H.Hair Expert Oil",35,[[180031460,"30 ml · T.O B5G1",500.0,476.19]]],["Kesh K. Adv.H.Hair Expertoil",35,[[180026259,"100 ml · C.O",375.0,357.14]]],["Kesh K. Anti Dandruf Hair Cleanser",35,[[180026205,"180 ml",122.0,116.19]]],["Kesh K. Anti-D. Hair Cleanser",35,[[180026315,"180 ml · T.O",115.0,109.52]]],["Kesh K. Hair C Aloevera",35,[[180026601,"200 ml · Co Dk Rs 10 Pack",85.0,80.95]]],["Kesh K. Hair C Natural",35,[[180026638,"200 ml · Co Dk Rs 10 Pack",75.0,71.43]]],["Kesh K. Hair C Shikakai",35,[[180026609,"200 ml · Co Dk Rs 10 Pack",95.0,90.48]]],["Kesh K. Hair C. Anti-D.",35,[[180026614,"200 ml · Co Dk Rs 10 Pack",110.0,104.76]]],["Kesh K. Hair C. M.Ptn",35,[[180026645,"200 ml · Co Dk Rs 10 Pack",95.0,90.48]]],["Kesh K. Hair C. Reetha",35,[[180026644,"200 ml · Co Dk Rs 10 Pack",85.0,80.95]]],["Kesh K. Hair Clean. Aloevera",35,[[180026281,"450 ml · P-2",380.0,361.9]]],["Kesh K. Herbal Mehandi (Burgundy)",35,[[150001646,"15 g",30.0,25.42]]],["Kesh K. Milk Pr. Hair Cleanser",35,[[180026314,"180 ml · T.O",120.0,114.29]]],["Kesh K. Natural Hair Cleanser",35,[[180026313,"180 ml · T.O",100.0,95.24]]],["Kesh K. Reetha Hair Cleanser",35,[[180026317,"180 ml · T.O",120.0,114.29]]],["Kesh K. Shikakai Hair Cleanser",35,[[180026316,"180 ml · To",120.0,114.29]]],["Kesh K.A.Dandruff H.Clensr",35,[[180031393,"180 ml · C.O B.C",122.0,116.19]]],["Kesh K.Aloe. Hair Cleanser",35,[[180031396,"180 ml · C.O B.C",110.0,104.76]]],["Kesh K.Aloevera Hair Cleanser",35,[[180026318,"180 ml · To",120.0,114.29]]],["Kesh K.H.Clnsr Alo.",35,[[180026613,"450 ml · With Hair Cond",195.0,185.71]]],["Kesh K.H.Clnsr Anti D.",35,[[180026463,"450 ml · W. Hair Cond",245.0,233.33]]],["Kesh K.H.Clnsr M.Pro",35,[[180026459,"450 ml · W. Hair Cond",215.0,204.76]]],["Kesh K.H.Clnsr Nat.",35,[[180026466,"450 ml · With Hair Cond",175.0,166.67]]],["Kesh K.H.Clnsr Silk & Shine",35,[[180026468,"450 ml · W.Cond",185.0,176.19]]],["Kesh K.Hair Clensr M.Protin-180Mlc.O B.C",35,[[180031395,"",110.0,104.76]]],["Kesh K.Hair Clensr Natural",35,[[180031392,"180 ml · C.O B.C",95.0,90.48]]],["Kesh K.Reetha Hair Clensr",35,[[180031394,"180 ml · C.O B.C",110.0,104.76]]],["Kesh K.Shikakai Hair Clensr 180Mlc.O B.C",35,[[180031398,"",110.0,104.76]]],["Kesh K.Silk&Shine H.Clensr",35,[[180031397,"180 ml · C.O B.C",110.0,104.76]]],["Kesh Kanti Adv. H.H. Expert Shampo",35,[[180026216,"100 ml",106.0,100.95]]],["Kesh Kanti Adv.H.Hair Expertoil",35,[[180026258,"30 ml · T.O",100.0,84.75]]],["Kesh Kanti Advance H.Hair Expertoil",35,[[180026214,"30 ml",100.0,95.24],[180026201,"100 ml",375.0,357.14]]],["Kesh Kanti Almond Hair Oil",35,[[180026409,"100 ml",60.0,57.14],[180026408,"200 ml",115.0,109.52]]],["Kesh Kanti Almond Kesh Tail",35,[[180026498,"100 ml",65.0,61.9],[180026486,"200 ml",120.0,114.29]]],["Kesh Kanti Aloe.Hair Gel(Set-Look)",35,[[180026820,"60 ml",50.0,42.37]]],["Kesh Kanti Aloe.Hair Gel(Wet-Look)",35,[[180026821,"60 ml",40.0,33.9]]],["Kesh Kanti Aloevera Hair Cleanser",35,[[180026215,"180 ml",110.0,104.76],[180026438,"650 ml",600.0,571.43]]],["Kesh Kanti Amla Hair Oil",35,[[180026272,"100 ml",42.0,40.0],[180026271,"200 ml",80.0,76.19]]],["Kesh Kanti Amla Kesh Tail",35,[[180026480,"100 ml",45.0,42.86],[180026500,"200 ml",85.0,80.95]]],["Kesh Kanti Anti-Dandruff Hair Cl.",35,[[180026439,"650 ml",600.0,571.43]]],["Kesh Kanti H Clnsr Aloe",35,[[180026608,"200 ml · Offer Pack",85.0,80.95],[180026658,"450 ml · Offer Pack",170.0,161.9]]],["Kesh Kanti H Clnsr M.Ptn",35,[[180026660,"200 ml · Offer Pac",95.0,90.48],[180026603,"450 ml · Offer Pac",190.0,180.95]]],["Kesh Kanti H Clnsr Nat",35,[[180026578,"200 ml · Offer Pack",75.0,71.43],[180026684,"450 ml · Offer Pack",150.0,142.86]]],["Kesh Kanti H. Cleanser A.Dandruff",35,[[180026456,"200 ml",110.0,104.76],[180026165,"450 ml",210.0,200.0]]],["Kesh Kanti H. Cleanser M.Protein",35,[[180031644,"5.5 ml",1.0,0.95],[180026479,"200 ml",105.0,100.0],[180026155,"450 ml",195.0,185.71]]],["Kesh Kanti H.C. Aloevera With Neem",35,[[180031212,"5.7 ml",1.0,0.95]]],["Kesh Kanti H.Cln.Alo.",35,[[180026627,"200 ml · T.P Dk.N.50G",255.0,242.86]]],["Kesh Kanti H.Cln.M.Pr.",35,[[180026657,"200 ml · T.P Dk.N.50G",285.0,271.43]]],["Kesh Kanti H.Cln.Nat.",35,[[180026635,"200 ml · T.P Dk.N.50G",225.0,214.29]]],["Kesh Kanti H.Clnsr. M.Prot_Cp",35,[[180026532,"6 ml · B2G1",4.0,3.81]]],["Kesh Kanti Hair Cle. Milk Protein",35,[[180026261,"650 ml",650.0,619.05]]],["Kesh Kanti Hair Clean.Natural",35,[[180026279,"450 ml · P-2",340.0,323.81]]],["Kesh Kanti Hair Cleanser A.Dandruf",35,[[180026448,"8 ml",3.0,2.86]]],["Kesh Kanti Hair Cleanser Aloe Vera",35,[[180026494,"200 ml",100.0,95.24]]],["Kesh Kanti Hair Cleanser Aloevera",35,[[180026528,"5 ml",1.0,0.95],[180026483,"8 ml",3.0,2.86],[180026156,"450 ml",190.0,180.95]]],["Kesh Kanti Hair Cleanser Aloevera Neem₹1",35,[[180026649,"",1.0,0.95]]],["Kesh Kanti Hair Cleanser An.Dandruff",35,[[180026600,"6 ml",2.0,1.9]]],["Kesh Kanti Hair Cleanser M.Protien",35,[[180026473,"8 ml",3.0,2.86],[180026204,"180 ml",110.0,104.76]]],["Kesh Kanti Hair Cleanser Natural",35,[[180026548,"5 ml",1.0,0.95],[180026553,"5.5 ml",1.0,0.95],[180031211,"6.2 ml",1.0,0.95],[180026535,"8 ml",2.0,1.9],[180026203,"180 ml",95.0,90.48],[180026475,"200 ml",90.0,85.71],[180026154,"450 ml",170.0,161.9]]],["Kesh Kanti Hair Cleanser Reetha",35,[[180026470,"8 ml",3.0,2.86],[180026469,"200 ml",95.0,90.48]]],["Kesh Kanti Hair Cleanser Shikakai",35,[[180026522,"8 ml",3.0,2.86],[180026457,"200 ml",100.0,95.24]]],["Kesh Kanti Hair Clnsr Silk & Shine",35,[[180026560,"8 ml",3.0,2.86],[180026164,"200 ml",90.0,85.71],[180026373,"450 ml",170.0,161.9]]],["Kesh Kanti Hair Oil 120 Ml_Tp A.Vera",35,[[180026566,"80 g",450.0,428.57]]],["Kesh Kanti Herbal Hair Expert Oil",35,[[180026618,"100 ml",400.0,380.95]]],["Kesh Kanti Herbal Mehandi (Burgundy)",35,[[150001743,"",30.0,25.42]]],["Kesh Kanti Herbal Mehandi (Dark Brown) T",35,[[150001647,"",20.0,16.95]]],["Kesh Kanti Herbal Mehandi (Nat. Black)",35,[[150001648,"",20.0,16.95],[150002639,"20 g · Co & To",20.0,16.95]]],["Kesh Kanti Herbal Mehandi (Nat. Brown) T",35,[[150001649,"",20.0,16.95]]],["Kesh Kanti Natural Hair Cl.",35,[[180030911,"650 ml · E-Com",565.0,538.1]]],["Kesh Kanti Natural Hair Cleanser",35,[[180026260,"650 ml",600.0,571.43]]],["Kesh Kanti Oil",35,[[180026793,"120 ml · Sp. Offer Pack",450.0,428.57]]],["Kesh Kanti Reetha Hair Cleanser",35,[[180026206,"180 ml",110.0,104.76],[180026436,"650 ml",600.0,571.43]]],["Kesh Kanti Sarson Amla Hair Oil",35,[[180026208,"175 ml",53.0,50.48]]],["Kesh Kanti Shikakai Hair Cleanser",35,[[180026207,"180 ml",110.0,104.76],[180026437,"650 ml",600.0,571.43]]],["Kesh Kanti Silk&Shine Hair Cleansr",35,[[180026697,"180 ml",110.0,104.76]]],["Kesh Kanti Tel",35,[[180026129,"120 ml",124.0,118.1],[180026140,"300 ml",267.0,254.29],[180026296,"300 ml · P-2",534.0,508.57]]],["Keshkanti H.Cln.Alo.",35,[[180026653,"200 ml · C.P A.Vgel15Ml",85.0,80.95]]],["Keshkanti H.Cln.M.P.",35,[[180026674,"200 ml · C.P A.Vgel15Ml",95.0,90.48]]],["Keshkanti H.Cln.Nat.",35,[[180026669,"200 ml · C.P A.Vgel15Ml",75.0,71.43]]],["Keshkanti Hair Cle.Milk P.",35,[[180030910,"650 ml · E-Com",600.0,571.43]]],["Keshkanti Haircl.Aloevera Rs1 Free",35,[[180026648,"192 pcs",1.0,0.95]]],["Keshkanti Haircln.Aloevera Rs1 Free 96No",35,[[180026238,"",1.0,0.95]]],["Keshkanti Haircln.Natural Rs1 Free",35,[[180026672,"192 pcs",1.0,0.95]]],["Keshkanti Haircln.Natural Rs1 Free 96 No",35,[[180026237,"",1.0,0.95]]],["Keshkanti Tel",35,[[180026311,"120 ml",560.0,474.58]]],["Sheetal Hair Oil",35,[[180026160,"50 ml",31.0,29.52]]],["A.Vera Kanti B.Clnsr.(3X1)",36,[[180026595,"150 g",90.0,85.71]]],["Almond-Kesar Kanti Body Cleanser",36,[[180026541,"75 g",20.0,19.05]]],["Aloe Vera K.B.Cln(3X1)",36,[[180026611,"150 g · Co Dk Rs 10 Pack",130.0,123.81]]],["Aloevera K. Body Cnsr",36,[[180026593,"75 g",22.0,20.95]]],["Aloevera K.Body Cln.(150Gx3)C.O Soap R20",36,[[180026661,"",130.0,123.81]]],["Aloevera Kanti Body Cleanser",36,[[180026704,"45 g",10.0,9.52],[180026533,"57 g",10.0,9.52],[180026085,"75 g",23.0,21.9],[180026515,"100 g",25.0,23.81],[180026134,"150 g",46.0,43.81],[180026241,"150 g · X 4N",138.0,131.43],[180031121,"150 g · B3G1",138.0,131.43],[180031530,"150 g · P-8",276.0,262.86]]],["Aloevera Kanti Body Cleanser-(3X1)",36,[[180026526,"150 g",80.0,76.19]]],["Aloevera Kanti Body Cleanser-(4X1)",36,[[180026711,"45 g",40.0,38.1],[180026509,"57 g · MRP Rs 38",38.0,36.19],[180026631,"57 g · MRP Rs 40",40.0,38.1],[180026150,"75 g",83.0,79.05]]],["Aloevera Kanti Body Cleanser-47Gx216U",36,[[180031336,"",10.0,9.52]]],["Aloevera Kanti Body Cleanser-4X45Gx54U",36,[[180026220,"",40.0,38.1]]],["Aloevera Kanti Body Cleanser-4X47Gx54U",36,[[180031333,"",40.0,38.1]]],["Aloevera Kanti Body Cln(150Gx3)+Free",36,[[180026625,"75 g",130.0,123.81]]],["Aloevera Kanti Body Cln-(4X1)",36,[[180026503,"100 g",74.0,70.48]]],["Aloevera Kanti Body Cln.",36,[[180026299,"45 g · T.O 48 Sach",9.0,8.57],[180026302,"75 g · C.O B4G1Free",92.0,87.62],[180026213,"150 g · Mnthly Pack",102.0,97.14]]],["Aqua Fresh Body Cleanser",36,[[180031497,"75 g",44.0,41.9],[180026399,"125 g",71.0,67.62],[180026405,"125 g · B3G1 Free",213.0,202.86],[180026423,"125 g · P-4",284.0,270.48],[180026413,"125 g · P-8",569.0,541.9]]],["Aquafresh Body Cleanser",36,[[180026450,"75 g",35.0,33.33]]],["Aquafresh Body Cleanser 75 G_Cp B2G1",36,[[180026568,"",50.0,47.62]]],["Body Lotion",36,[[180026664,"15 ml",5.0,4.24],[180026108,"100 ml",60.0,50.85]]],["D.Kanti Nat.",36,[[180026617,"100 g",45.0,42.86]]],["Haldi Ch. Kanti Body Cleanser",36,[[180026218,"45 g",10.0,9.52]]],["Haldi Ch.Kanti Body Cln.",36,[[180026303,"75 g · C.O B4G1Free",104.0,99.05]]],["Haldi Chandan Body Cleanser",36,[[180026242,"150 g · X 4N",153.0,145.71]]],["Haldi Chandan K.B.Cln(3X1)",36,[[180026604,"150 g · Co Dk ₹10",130.0,123.81]]],["Haldi Chandan Kanti Body Cl",36,[[180026300,"45 g · T.O 48Sac",10.0,9.52]]],["Haldi Chandan Kanti Body Cleanser",36,[[180026659,"20 g",5.0,4.76],[180026668,"45 g",10.0,9.52],[180026545,"57 g",10.0,9.52],[180026119,"75 g",26.0,24.76],[180026523,"100 g",22.0,20.95],[180026130,"150 g",51.0,48.57],[180031123,"150 g · B3G1",153.0,145.71]]],["Haldi Chandan Kanti Body Cln-(3X1)",36,[[180026490,"150 g",84.0,80.0]]],["Haldi Chandan Kanti Body Cln-(4X1)",36,[[180026488,"57 g",38.0,36.19],[180026149,"75 g",87.0,82.86],[180026487,"100 g",74.0,70.48]]],["Haldi Chandan Kanti Body Clns-(4X1)",36,[[180026615,"57 g",40.0,38.1]]],["Haldi Chandan Kanti Body Clnsr.(4X1)",36,[[180026705,"45 g",40.0,38.1]]],["Haldi Chandan Knti Body Clnsr",36,[[180031532,"150 g · P-8",306.0,291.43]]],["Haldi Chandan Knti Body Clnsr- 4X",36,[[180031335,"47 g",40.0,38.1]]],["Haldi Chandan Knti Body Clnsr-47Gx216U",36,[[180031338,"",10.0,9.52]]],["Haldi Chandan Knti Body Clnsr.4X45Gx54U",36,[[180026221,"",40.0,38.1]]],["Haldi Chndn K.Body Cnsr",36,[[180026591,"75 g",22.0,20.95]]],["Haldichandan K.Bodycln.(150Gx3)C.O Dk 20",36,[[180026677,"",130.0,123.81]]],["Haldichndn Kanti Bodycln.",36,[[180026212,"150 g · Mnthly Pac",115.0,109.52]]],["Lemon Body Cleanser",36,[[180031427,"75 g · 72 Pc",33.0,31.43],[180026453,"125 g",45.0,42.86],[180026375,"125 g · 48 Pc",53.0,50.48],[180026557,"125 g · Offer Pack",110.0,104.76],[180026390,"125 g · C.O. B3G1 Free",160.0,152.38],[180026420,"125 g · P-4",213.0,202.86],[180026415,"125 g · P-8",427.0,406.67]]],["Lemon Body Cleanser-75Gx4N(Disp.Pack)",36,[[180031549,"",120.0,114.29]]],["Lemon Honey Kanti Body Cleanser",36,[[180026489,"75 g",20.0,19.05]]],["Lime Fresh Body Cleanser",36,[[180026210,"75 g",22.0,20.95]]],["Mint Tulsi Body Cleanser",36,[[180026452,"75 g · MRP Rs 35",35.0,33.33],[180031496,"75 g · MRP Rs 44",44.0,41.9],[180026398,"125 g",71.0,67.62],[180026404,"125 g · B3G1 Free",213.0,202.86],[180026422,"125 g · P-4",284.0,270.48],[180026412,"125 g · P-8",568.0,540.95]]],["Mogra Body Cleanser",36,[[180026454,"75 g · MRP Rs 35",35.0,33.33],[180031495,"75 g · MRP Rs 44",44.0,41.9],[180026397,"125 g",71.0,67.62],[180026406,"125 g · B3G1 Free",213.0,202.86],[180026421,"125 g · P-4",284.0,270.48],[180026411,"125 g · P-8",569.0,541.9]]],["Mogra Body Cleanser- 75Gx4N(Disp.Pack)",36,[[180031564,"",150.0,142.86]]],["Multani Mitti Body Cleanser",36,[[180026481,"75 g",45.0,42.86],[180026589,"75 g · C.P B3G1",105.0,100.0]]],["Multani Mitti Body Clenser",36,[[180026231,"75 g",66.0,62.86],[180026269,"75 g · B3G1 Free",198.0,188.57]]],["Neem K. Body Cleanser",36,[[180026680,"75 g",22.0,20.95]]],["Neem Kanti Body Cleanser",36,[[180026690,"45 g",10.0,9.52],[180026547,"50 g",10.0,9.52],[180026125,"75 g",23.0,21.9],[180026521,"100 g",22.0,20.95],[180026135,"150 g",46.0,43.81],[180026240,"150 g · X 4N",138.0,131.43],[180031122,"150 g · B3G1",138.0,131.43],[180031531,"150 g · P-8",276.0,262.86]]],["Neem Kanti Body Cleanser Scheme(2+1)",36,[[180026516,"150 g",85.0,80.95]]],["Neem Kanti Body Cleanser- 47Gx216U",36,[[180031337,"",10.0,9.52]]],["Neem Kanti Body Cleanser- 4X47Gx54U",36,[[180031334,"",40.0,38.1]]],["Neem Kanti Body Cleanser-(4X1)",36,[[180026710,"45 g",40.0,38.1],[180026527,"50 g · MRP Rs 38",38.0,36.19],[180026654,"50 g · MRP Rs 40",40.0,38.1],[180026167,"75 g",83.0,79.05]]],["Neem Kanti Body Cleanser-4X45Gx54U",36,[[180026222,"",40.0,38.1]]],["Neem Kanti Body Cln -(4X1)",36,[[180026517,"100 g",80.0,76.19]]],["Neem Kanti Body Cln(150Gx3)C.O F.W. ₹10",36,[[180026607,"",130.0,123.81]]],["Neem Kanti Body Cln.",36,[[180026304,"75 g · C.O B4G1 Free",92.0,87.62]]],["Neem Kanti Body Cln.(150Gx3) C.O F.W R20",36,[[180026665,"",130.0,123.81]]],["Neem Kanti Body Clnsr.",36,[[180026301,"45 g · T.O 48 Sachet",9.0,8.57],[180026211,"150 g · Monthly Pack",102.0,97.14]]],["Oat-Almond Inten.Care Body Lotion",36,[[180026401,"100 ml",95.0,80.51]]],["Panchgavya Body Cleanser",36,[[180026478,"75 g",22.0,20.95],[180026492,"150 g",40.0,38.1]]],["Panchgavya Kanti Body Clenser",36,[[180026229,"75 g",28.0,26.67],[180026230,"150 g",49.0,46.67]]],["Rose Body Cleanser",36,[[180031428,"75 g · 72 Pc",33.0,31.43],[180026501,"125 g",45.0,42.86],[180026376,"125 g · 48 Pc",53.0,50.48],[180026575,"125 g · Offer Pack",110.0,104.76],[180026389,"125 g · C.O. B3G1 Free",160.0,152.38],[180026419,"125 g · P-4",213.0,202.86],[180026414,"125 g · P-8",427.0,406.67]]],["Rose Body Cleanser-75Gx4N(Disp.Pack)",36,[[180031548,"",120.0,114.29]]],["Rose Kanti Body Cleanser",36,[[180031429,"45 g",10.0,9.52],[180026477,"75 g · MRP Rs 20",20.0,19.05],[180031432,"75 g · MRP Rs 26",26.0,24.76],[180031466,"75 g · C.Ob4G1Free",104.0,99.05],[180031430,"150 g · 72N",51.0,48.57],[180031467,"150 g · B3G1Free",153.0,145.71]]],["Rose Kanti Body Cleanser-45Gx4X54U",36,[[180031465,"",40.0,38.1]]],["S. Mysore Sandal Body Clen.",36,[[180026270,"75 g · B3G1 Fre",198.0,188.57]]],["Saun. Coco Body Butter Cream",36,[[180026198,"200 g · 12Pc",425.0,360.17]]],["Saundarya Body Lotion",36,[[180026444,"100 ml",100.0,84.75],[180026146,"200 ml",180.0,152.54],[180026166,"300 ml",265.0,224.58],[180026147,"400 ml",350.0,296.61]]],["Saundarya Body Lotion (B)",36,[[180026145,"100 ml",100.0,84.75]]],["Saundarya Body Lotion 100Ml_Cp",36,[[180026482,"",60.0,50.85]]],["Saundarya Body Lotion 200Ml_Cp",36,[[180026506,"",115.0,97.46]]],["Saundarya Body Lotion 300Ml_Cp",36,[[180026508,"",175.0,148.31]]],["Saundarya Coco Body Butter Cream",36,[[180026518,"200 g",425.0,360.17]]],["Saundarya Cream Body Cleanser 75-gm",36,[[180026484,"",45.0,42.86]]],["Saundarya Honey-Kesar Body Cleanser",36,[[180026395,"125 g",71.0,67.62]]],["Saundarya Sandal Body Cleanser",36,[[180026370,"75 g",66.0,62.86]]],["Shea-Safron Cream Bathing Bar",36,[[180026441,"125 g · B3G1",373.0,355.24]]],["Turmeric Charcoal Bathing Bar",36,[[180026440,"125 g · B3G1",356.0,339.05]]],["White Lily Advance Beauty Bar",36,[[180026268,"75 g",35.0,33.33]]],["Aloe Kanti Gel",37,[[180026396,"100 ml",100.0,84.75]]],["Aloe Pudding Gel",37,[[180026417,"200 ml · To.S.Face W.60G",230.0,194.92],[180026442,"200 ml · E-Com",230.0,194.92]]],["Aloe Soft Moisturizing Cream",37,[[180026248,"50 g",100.0,84.75]]],["Aloesoft Moist.Cream-50Gto.B3G1R.Fw.",37,[[180031380,"100 g",300.0,254.24]]],["Aloevera Apricoat Scrub Tube",37,[[180026531,"60 g",70.0,59.32]]],["Aloevera B.Clns(3X1)",37,[[180026695,"150 g · Save Rs 14 Pack/",70.0,66.67]]],["Aloevera Gel Face Wash",37,[[180026200,"60 ml",70.0,59.32]]],["Aloevera Kanti B.C.",37,[[180031217,"45 g",10.0,9.52]]],["Aloevera Mois. Cr. 50G_T.P Beauty Cr.",37,[[180026569,"25 g",75.0,63.56]]],["Aloevera Moisturizing Cream",37,[[180026464,"50 g",75.0,63.56]]],["Aloevera Multani Mitti Face Pack",37,[[180026536,"60 g",70.0,59.32]]],["Aloevera Neem Cucumber Face Pack",37,[[180026383,"60 g",70.0,59.32]]],["Anti Aging Cream",37,[[180026139,"15 g",300.0,254.24],[180026138,"50 g",700.0,593.22]]],["Anti B H Handwsh-200Mlx2 Fre Neem Bc ₹22",37,[[180026655,"",90.0,76.27]]],["Anti Wrinkle Cream",37,[[180026107,"50 g",150.0,127.12],[180026274,"50 g · P-2",300.0,254.24]]],["Apricot Face Scrub",37,[[180031223,"60 g",75.0,63.56],[180026403,"100 g",130.0,110.17]]],["Balm",37,[[180026505,"10 g · MRP Rs 18",18.0,17.14],[180026186,"10 g · MRP Rs 30",30.0,28.57],[180026510,"25 g · MRP Rs 45",45.0,42.86],[180026185,"25 g · MRP Rs 60",60.0,57.14]]],["Balm 25Gm_Dispenser Pack (24N*",37,[[180026717,"6 pcs",360.0,342.86]]],["Balm Fast Relief",37,[[180026267,"25 g · Shrn.T.O 10+2 Free",60.0,57.14],[180026266,"25 g · Dispn.T.O 5+1 Free",300.0,285.71]]],["Beauty Cream",37,[[180026163,"25 g",39.0,33.05],[180026476,"50 g",70.0,59.32]]],["Beauty Cream Adv.",37,[[180026244,"50 g",95.0,80.51]]],["Beauty Crm. 50G_T.P Borosafe A. Crm.",37,[[180026524,"50 g",70.0,59.32]]],["Borosafe Antiseptic",37,[[180026698,"20 g · Cream",20.0,16.95],[180026369,"50 g · Cream",45.0,38.14]]],["Candifade Anti Fungal Cream",37,[[180026400,"25 ml",90.0,85.71]]],["Crack Heal Cream",37,[[180026109,"50 g",60.0,50.85]]],["D.K. Medicated Oral Gel",37,[[180031390,"100 g · To.24N Free",53.0,50.48]]],["Face Wash(Orng+Aloe)",37,[[180026499,"60 g",55.0,46.61]]],["Haldi Ch. Kanti B.C",37,[[180031216,"45 g",10.0,9.52]]],["Haldichandan B.Clns(3X1)",37,[[180026663,"150 g · Save Rs 14 Pack/",70.0,66.67]]],["Herbal Facial Foam",37,[[180026131,"60 g",70.0,59.32]]],["Herbal Shave Gel",37,[[180026472,"50 g",40.0,38.1],[180026290,"50 g · C.O + T.O",66.0,55.93],[180026428,"50 g · 72 N",66.0,62.86]]],["Herbal Shaving Cream",37,[[180026291,"80 g · T.O",75.0,71.43],[180026429,"80 g",75.0,71.43],[180026122,"100 g",55.0,52.38]]],["K.K. Color Dark Brown (Cream & Dev)",37,[[150001644,"",35.0,29.66]]],["K.K. Color Natural Black (Cream & Dev)",37,[[150001645,"",40.0,33.9]]],["Lemon Honey Facewash",37,[[180026124,"60 g",55.0,46.61]]],["Lip Balm (Strawberry)",37,[[180026458,"10 g",25.0,21.19]]],["Men's Beard Entice Face Wash",37,[[180026195,"100 g",110.0,93.22]]],["Men's Charcoal Active Face Wash",37,[[180026193,"100 g",115.0,97.46]]],["Men's Energy Active Face Wash",37,[[180026194,"100 g",110.0,93.22]]],["Mint&Tulsi B.Cleanser-75Gx4N(Disp.Pack)",37,[[180031565,"",150.0,142.86]]],["Moist.Cream-50Gto.B3G1R.Fw.",37,[[180031379,"100 g",300.0,254.24]]],["Moisturizer Cream",37,[[180026449,"50 g · MRP Rs 75",75.0,63.56],[180026247,"50 g · MRP Rs 100",100.0,84.75]]],["Moisturizer Crm. 50G_T.P Beauty Crm.",37,[[180026544,"25 g",75.0,63.56]]],["Multani Mitti Face Pack",37,[[180031224,"60 g",75.0,63.56],[180026402,"100 g",130.0,110.17]]],["Multani Mitti Face Scrub",37,[[180031226,"60 g",75.0,63.56]]],["Neem Kanti B.C.",37,[[180031218,"45 g",10.0,9.52]]],["Neem Tulsi Face Wash Jar",37,[[180026495,"15 ml · *36Pc",340.0,288.14]]],["Orange Aloevera Face Wash",37,[[180031230,"60 g · New",75.0,63.56],[180026264,"100 g",130.0,110.17]]],["Orange Honey Facewash",37,[[180026123,"60 g",55.0,46.61]]],["Rose Face Wash",37,[[180026451,"60 g",55.0,46.61],[180031229,"60 g · New",75.0,63.56],[180026263,"100 g",130.0,110.17]]],["Rose Facial Toner Mist",37,[[180026287,"100 ml",85.0,72.03]]],["S. Aloevera Gel Kesar Chandan",37,[[180026410,"150 ml · P-3",390.0,330.51]]],["Saun. Neem Tulsi Face Wash",37,[[180026277,"100 g · P-4",380.0,322.03]]],["Saun.Aloev.Gel",37,[[180026584,"150 ml",270.0,228.81]]],["Saundarya Aloe Gel Kesar Chandan",37,[[180031119,"100 ml",85.0,72.03]]],["Saundarya Aloe Vera Gel",37,[[180030962,"150 ml · C.O",110.0,93.22]]],["Saundarya Aloevera Gel",37,[[180026641,"15 ml",15.0,12.71],[180026701,"15 ml · 36 Pc",15.0,12.71],[180026662,"60 ml · To 12+1",45.0,38.14],[180026152,"60 ml",55.0,46.61],[180030953,"60 ml · T.O. 5+1",275.0,233.05],[180031120,"100 ml",75.0,63.56],[180026153,"150 ml",110.0,93.22],[180026699,"150 ml · B2G1 F.Wash",220.0,186.44],[180026273,"150 ml · P- 3",330.0,279.66]]],["Saundarya Aloevera Gel 150Mlb2G1 Gel F.W",37,[[180026687,"",200.0,169.49]]],["Saundarya Aloevera Gel K.Chandan",37,[[180026381,"60 ml",65.0,55.08],[180026382,"150 ml",130.0,110.17]]],["Saundarya Aloeveragel",37,[[180026673,"150 ml · To 15+1",90.0,76.27]]],["Saundarya B.Lotion 400Ml_Cp A.Wrnkle",37,[[180026514,"50 g",350.0,296.61]]],["Saundarya Coconut Nourishing Cream",37,[[180026157,"50 g",70.0,59.32]]],["Saundarya Face Wash",37,[[180026127,"60 g",70.0,59.32],[180026633,"60 g · Trade Offer 12+1",70.0,59.32],[180026289,"60 g · T.O 5+1 Av.Gel",350.0,296.61],[180026142,"100 g",105.0,88.98],[180026278,"100 g · P-4",420.0,355.93]]],["Saundarya Gold Face Massage Cream",37,[[180026202,"40 g",300.0,254.24]]],["Saundarya Honey Kesar Bc.",37,[[180026407,"125 g · B3G1 Free",213.0,202.86]]],["Saundarya Multani Mitti Face Scrub",37,[[180026504,"60 g",75.0,63.56],[180026265,"100 g",130.0,110.17]]],["Saundarya Neem Tulsi Face Wash",37,[[180026461,"60 g · MRP Rs 45",45.0,38.14],[180026188,"60 g · MRP Rs 60",60.0,50.85]]],["Saundarya Neem Tulsi Face Wash 100-G",37,[[180026141,"",95.0,80.51]]],["Shower Gel",37,[[180026176,"250 ml",150.0,127.12],[180026275,"250 ml · P-2",300.0,254.24]]],["Shower Gel(Aqua Pure)",37,[[180031448,"250 ml",199.0,168.64],[180026298,"250 ml · B2G1 Free",500.0,423.73]]],["Shower Gel(Berry Splash)",37,[[180031447,"250 ml",199.0,168.64],[180026297,"250 ml · B2G1 Free",500.0,423.73]]],["Sun Screen Cream Spf30",37,[[180026133,"50 g",100.0,84.75]]],["Sun Screen Crem (Spf 30)",37,[[180026276,"50 g · P-4",400.0,338.98]]],["Super Steel Scrub",37,[[150001650,"",10.0,8.47]]],["Super Steel Scrub With Scrub Pad",37,[[150001651,"",20.0,16.95]]],["Swarna Kanti Cream",37,[[180026137,"15 g",499.0,422.88],[180026136,"50 g",1099.0,931.36]]],["Total Facial Care Kit",37,[[180026718,"",360.0,305.08]]],["Ubtan Face Wash",37,[[180031225,"60 g",75.0,63.56],[180031459,"100 g",130.0,110.17]]],["Ubtan Facewash",37,[[180026308,"100 g · To. Buy 2Get1 Free",400.0,338.98]]],["Uv-Pro Adv.Sun Defence Cream",37,[[180031502,"50 g · Spf-50",225.0,190.68]]],["Uv-Pro Adv.Sun Defns Cream",37,[[180026293,"50 g · Spf-50T.O",650.0,550.85]]],["Shishu Care Baby Cream",38,[[180026474,"25 g",40.0,33.9]]],["Shishu Care Body Cleanser",38,[[180026462,"75 g",45.0,42.86],[180026431,"75 g · 48 N",53.0,50.48],[180026435,"75 g · P-4",212.0,201.9]]],["Shishu Care Body Lotion",38,[[180026446,"100 ml",85.0,72.03],[180026426,"200 ml",200.0,169.49]]],["Shishu Care Body Wash Gel",38,[[180026447,"100 ml",75.0,63.56],[180026427,"200 ml",200.0,169.49]]],["Shishu Care Cream",38,[[180026432,"25 g · 72 N",45.0,38.14],[180026433,"25 g · P-5",225.0,190.68]]],["Shishu Care Diaper Rash Cream",38,[[180026430,"25 g · 72 N",70.0,59.32],[180026434,"25 g · P-3",210.0,177.97]]],["Shishu Care Diapper Rash Cream",38,[[180026455,"25 g",70.0,59.32]]],["Shishu Care Hair Cleanser",38,[[180026445,"100 ml",80.0,76.19],[180026307,"200 ml",178.0,169.52]]],["Shishu Care Hair Oil",38,[[180026471,"100 ml",70.0,66.67],[180026306,"200 ml",213.0,202.86]]],["Shishu Care Kit",38,[[180026817,"",500.0,423.73]]],["Shishu Care Massage Oil",38,[[180026467,"100 ml",85.0,72.03],[180026425,"200 ml",240.0,203.39]]],["Shishu Care Talc",38,[[180026825,"100 g",60.0,57.14]]],["Aloevera Hand Wash",39,[[180026169,"200 ml",45.0,38.14],[180026151,"250 ml",60.0,50.85],[180031340,"675 ml",105.0,88.98],[180026209,"750 ml",115.0,97.46]]],["Anti Bacterial Herbal Handwash",39,[[180031331,"675 ml",99.0,83.9],[180031330,"1.35 L",189.0,160.17],[180030950,"1.5 L",200.0,169.49]]],["Germi-X Hand Sanitizer",39,[[180026379,"50 ml",25.0,21.19],[180026384,"120 ml",55.0,46.61],[180026385,"300 ml",130.0,110.17]]],["H.Handwash (Anti B.)",39,[[180026573,"200 ml",90.0,76.27]]],["Hand Sanitizer",39,[[180026377,"120 ml",55.0,46.61],[180026519,"300 ml",130.0,110.17]]],["Herbal Handwash (Anti Bacterial)",39,[[180026120,"200 ml",45.0,38.14],[180026121,"250 ml",60.0,50.85],[180026380,"750 ml",110.0,93.22],[180026378,"1 L",175.0,148.31]]],["Olive Handwash",39,[[180026819,"175 ml",90.0,76.27]]],["Personal Care Gift Box",40,[[180026630,"",645.0,546.61]]],["Skin Care Gift Box",40,[[180026634,"",849.0,719.49]]],["Herbal W.Detr.Powder 1Kg_Cp Det.Cake",41,[[180026612,"",55.0,46.61]]],["Herbal Wash Detergent Cake",41,[[180031417,"60 g · Rs 5 Pack/",5.0,4.24],[180026286,"145 g · Rs 10 Pack/",10.0,8.47],[180026585,"198 g",10.0,8.47],[180026285,"225 g",20.0,16.95],[180031425,"225 g · ×4",70.0,59.32],[150001737,"250 g · MRP Rs 12",12.0,10.17],[180026574,"250 g · MRP Rs 20",20.0,16.95]]],["Herbal Wash Detergent Cake 120",41,[[180031563,"",10.0,8.47]]],["Herbal Wash Detergent Cake Rs 10/-",41,[[180026678,"",10.0,8.47]]],["Herbal Wash Detergent Powder",41,[[180031263,"450 g",40.0,33.9],[180026179,"500 g · MRP Rs 36",36.0,30.51],[150001678,"500 g · MRP Rs 38",38.0,32.2],[180031262,"900 g",78.0,66.1],[180026178,"1 kg · MRP Rs 70",70.0,59.32],[150001677,"1 kg · MRP Rs 72",72.0,61.02],[150001640,"2 kg · MRP Rs 138",138.0,116.95],[150001676,"2 kg · MRP Rs 142",142.0,120.34],[180026180,"2 kg · MRP Rs 160",160.0,135.59],[150001641,"5 kg · MRP Rs 345",345.0,292.37],[150001675,"5 kg · MRP Rs 350",350.0,296.61],[180026177,"5 kg · MRP Rs 400",400.0,338.98]]],["Herbal Wash+ Det. Powder Rs10 Co.(96)",41,[[150001791,"",10.0,8.47]]],["Herbal Wash+ Detergent Powder Rs10 Co.",41,[[150001683,"",10.0,8.47]]],["Herbo Wash A.Matic D.Pwd",41,[[180026391,"1 kg · Free H.Wash",210.0,177.97]]],["Herbo Wash A.Matic D.Pwdr.",41,[[180026693,"2 kg",420.0,355.93]]],["Herbo Wash Adv. Blue Bar Rs 10/-",41,[[180026234,"",10.0,8.47]]],["Herbo Wash Adv. Blue Matic Liquid",41,[[180026233,"500 ml",110.0,93.22]]],["Herbo Wash Adv. Matic Det. Powder",41,[[180026374,"500 g",110.0,93.22]]],["Herbo Wash Adv.Detergent Powder",41,[[180026187,"1 kg",210.0,177.97]]],["Herbo Wash Advance Blue Bar",41,[[180026708,"100 g",10.0,8.47],[180026190,"250 g",30.0,25.42]]],["Herbo Wash Detergent Cake",41,[[180026284,"225 g",25.0,21.19],[180031426,"225 g · ×4",90.0,76.27],[150001726,"250 g · MRP Rs 16",16.0,13.56],[180026586,"250 g · MRP Rs 25",25.0,21.19]]],["Herbo Wash Detergent Cake Rs 10/-",41,[[180026223,"",10.0,8.47]]],["Herbo Wash Detergent Powder",41,[[180031261,"450 g",48.0,40.68],[180026183,"500 g",43.0,36.44],[180031260,"900 g",95.0,80.51],[180026181,"1 kg",85.0,72.03],[150001643,"2 kg · MRP Rs 168",168.0,142.37],[180026182,"2 kg · MRP Rs 190",190.0,161.02],[180026184,"6 kg",550.0,466.1]]],["Herbo Wash Detr. Powder 1Kg_Cp B. Clnsr.",41,[[180026594,"",70.0,59.32]]],["Popular Detergent Cake",41,[[180026564,"125 g",6.0,5.08],[180026567,"250 g",12.0,10.17]]],["Popular Detergent Powder",41,[[180026671,"20 g",1.0,0.85],[180026682,"170 g",10.0,8.47],[180026652,"250 g",13.0,11.02],[180026688,"500 g",25.0,21.19],[180026667,"1 kg",50.0,42.37],[180026686,"2 kg",98.0,83.05],[180026675,"5 kg",240.0,203.39]]],["Popular Quality Detergent Cake",41,[[180026542,"100 g",5.0,4.24],[180026555,"198 g",10.0,8.47]]],["Premium Detergent Powder",41,[[180026549,"500 g",95.0,80.51],[180026546,"1 kg",185.0,156.78]]],["Somya Liquid Detergent",41,[[180026132,"500 ml",80.0,67.8]]],["Superior Detergent Cake",41,[[180026529,"125 g",8.0,6.78],[180026551,"250 g",16.0,13.56]]],["Superior Detergent Powder",41,[[180026570,"15 g",2.0,1.69],[180026643,"150 g",10.0,8.47],[180026621,"150 g · 50Pc",10.0,8.47],[180026605,"250 g",18.0,15.25],[180026577,"500 g",35.0,29.66],[180026558,"1 kg",70.0,59.32],[180026565,"2 kg",135.0,114.41]]],["Superior Quality Detergent Cake",41,[[180026512,"80 g",5.0,4.24],[180026511,"150 g",10.0,8.47]]],["Dish Wash Bar",42,[[180026561,"175 g",10.0,8.47],[180026537,"280 g",15.0,12.71]]],["Dishwash Bar",42,[[180026232,"600 g",60.0,50.85]]],["Super Dish Wash Bar",42,[[180026694,"70 g",5.0,4.24],[180026676,"160 g",10.0,8.47],[180026590,"160 g · T.P Free 3 Pcs",10.0,8.47],[180026716,"160 g · 72 Pc",10.0,8.47],[150001713,"160 g · T.P Free 3Pc",10.0,8.47],[180026606,"175 g · T.P Free 3 Pcs",10.0,8.47],[150001740,"250 g · MRP Rs 15",15.0,12.71],[180026626,"250 g · MRP Rs 22",22.0,18.64],[180026647,"250 g · 3X1",40.0,33.9],[180026707,"250 g · B3G1 Free",66.0,55.93],[180026571,"280 g · 3X1",40.0,33.9]]],["Super Dish Wash Bar Pack Of 4 @ ? 30/-",42,[[180031550,"",30.0,25.42]]],["Super Dish Wash Bar Pack Of 4 @ Rs. 30/-",42,[[180026288,"",30.0,25.42]]],["Super Dish Wash Bar Tub",42,[[150001703,"500 g · Scrub Pad",55.0,46.61]]],["Super Dish Wash Gel Lemon Power",42,[[180026249,"250 ml",50.0,42.37]]],["Super Dish Wash Gel Neem & Lemon",42,[[180026823,"200 ml",50.0,42.37]]],["Super Dish Wash Gel Rakh & Lemon",42,[[180031494,"130 ml",20.0,16.95],[180026497,"200 ml",50.0,42.37],[180026189,"250 ml · New",50.0,42.37],[180031492,"500 ml · Pouch",99.0,83.9],[180031637,"500 ml · Bt",100.0,84.75]]],["Super Dishwash Bar",42,[[180031115,"60 g",5.0,4.24],[180026709,"70 g · Free Pack",5.0,4.24],[180026305,"70 g",5.0,4.24],[180026224,"225 g",24.0,20.34],[180026226,"225 g · B3G1 Free",72.0,61.02]]],["Super Dishwash Bar Rs 10/- (63 N)",42,[[180031524,"",10.0,8.47]]],["Super Dishwash Bar Rs 10/- 63N",42,[[180026243,"",10.0,8.47]]],["Super Dishwash Bar Rs 10/- 72N",42,[[180026712,"",10.0,8.47]]],["Super Dishwash Bar Rs10",42,[[180026713,"",10.0,8.47]]],["Super Dishwash Bar With Scrub Pad",42,[[180026579,"",25.0,21.19]]],["Super Dishwash Bar-Rs10/- (T.O. Free 3N)",42,[[180026225,"",10.0,8.47]]],["Super Dishwash Scrub Pad Rs 10/",42,[[150001673,"",10.0,8.47]]],["Super Dishwash Scrub Pad Rs 10/- T(Free)",42,[[150001744,"",10.0,8.47]]],["Alovera Kanti Bc-150Gx3N+Free Germi X",43,[[180026679,"75 g",130.0,123.81]]],["Beauty Cream",43,[[180026534,"9 g · – Hanger Pack 1X24",7.0,5.93]]],["Borosafe Antiseptic Cream",43,[[180026552,"12 g · – Hanger",7.0,5.93]]],["Germi X Advance Germ Kill Spray",43,[[180026540,"200 ml",110.0,93.22],[180026392,"200 ml · Ipa",110.0,93.22],[180026563,"500 ml",200.0,169.49],[180026393,"500 ml · Ipa",200.0,169.49]]],["Germi X Antiseptic Liquid",43,[[180026388,"125 ml",55.0,46.61]]],["Germi X Antiseptic Soap",43,[[180026386,"75 g",30.0,28.57],[180026387,"75 g · B3G1 Free",90.0,85.71]]],["Germix Flor Cleaner Hypochlorite Free",43,[[180026254,"1 L",175.0,148.31]]],["Glistine Glass Cleaner",43,[[180026252,"500 ml",95.0,80.51]]],["Glistine Hard Surface Cleaner",43,[[180026253,"500 ml",90.0,76.27]]],["Glistine Kitchen Cleaner",43,[[180026251,"500 ml",120.0,101.69]]],["Gonyle Floor Cleaner",43,[[150001637,"1 L",70.0,59.32],[150001746,"5 L",330.0,279.66]]],["Green Flush Toilet Cleaner Low Hcl",43,[[180026255,"500 ml",95.0,80.51]]],["Green Flush Toilet Cleanr Hcl Free",43,[[180026256,"500 ml",99.0,83.9]]],["Green Flush Toilet Clnr (Low Hcl)500Mlt",43,[[150001774,"",70.0,59.32]]],["Green Flush Toilet Clnr(Hcl Free)",43,[[150001698,"500 ml",75.0,63.56]]],["Hypochlorite Free Germi X Flr Cleaner",43,[[150001697,"",125.0,105.93]]],["Mosquito Repellent Aloevera Gel",43,[[180026822,"80 ml",75.0,63.56]]],["Pristine Glass Cleaner 500 Mlt",43,[[150001775,"",70.0,59.32]]],["Pristine Hard Surface Cleaner",43,[[150001753,"500 ml",85.0,72.03]]],["Pristine Kitchen Cleaner",43,[[150001754,"500 ml",85.0,72.03]]],["Saundarya Neem Tulsi Facewash",43,[[180026576,"15 g · Hanger",10.0,8.47]]],["Super Toilet Cleaner",43,[[180031542,"500 ml",99.0,83.9]]]]}</script>
+<script>
+/* ============ STRINGS: every key must exist in en, hi and mr (no silent fallback) ============ */
+const STR={
+en:{freeTag:"FREE",hello:"Hello, {n}",orderingAs:"Ordering as {n} · {m}",change:"Change",pickOff:"Shop pickup is not available right now.",closedNow:"Orders are paused right now. Please call the shop.",stAccepted:"Accepted",stOut:"Out for delivery",stReady:"Ready for pickup",stCancelled:"Cancelled",catFail:"Could not refresh products. Check your connection.",retry:"Try again",orderFail:"Order could not be saved. Check your connection and try again.",search:"Search products or categories...",b1h:"Trust of Ayurveda",b1p:"Atta, oil, biscuits, health products and more.",b2h:"Every home's need",b2p:"All your household items in one place.",b3h:"Healthy India, Prosperous India",b3p:"Patanjali products, straight to your home.",all:"All",home:"Home",cats:"Categories",track:"Track",cart:"Cart",addCart:"Add to cart",added:"Added to cart",placeO:"Place Order",final:"Final payable",place:"Place order",back:"Back",items:"items",yourCart:"Your cart",empty:"Your cart is empty",contShop:"Continue shopping",od:"Order details",remember:"When you tap Place order, we will ask for your name and mobile number once and remember them.",pickT:"Pickup time",noteO:"Note (optional)",delOpt:"Delivery option",pickShop:"Pickup from shop",pickSub:"At your chosen time",homeDel:"Home delivery",unlockAt:"Unlocks at {m}",needMsg:"Add {n} more to unlock home delivery in Akola (minimum {m}).",delOff:"Only shop pickup is available right now.",addr:"Delivery address",shareLoc:"Share my location",locOk:"Location captured",locNo:"Location permission denied. You can paste a Google Maps link below.",mapsL:"Google Maps link (optional)",payM:"Payment method",payShop:"Pay at shop",payShopS:"Cash / UPI at the shop",payNow:"Pay now",payNowS:"Pay online with UPI",payAtShop:"Pay {a} at the shop by cash or UPI.",payUpi:"UPI ID: {u}",fee:"Delivery charge",detT:"Your details",name:"Name",mob:"Mobile (10 digits)",confirm:"Confirm order",askName:"Please enter your name",askMob:"Enter a 10-digit mobile number",askAddr:"Please enter the delivery address",done:"Order received",orderNo:"Order number",sendWA:"Send on WhatsApp",newO:"New order",yourOrders:"Your orders",noOrders:"No orders yet",reorder:"Order again",stNew:"New",stPacked:"Packed",stDelivered:"Delivered",stPicked:"Picked up",profile:"Profile",saveBtn:"Save",clear:"Remove my details",saved:"Details saved",devOnly:"These orders are shown only on this phone.",noProd:"No products found",outStock:"Out of stock",mrp:"MRP",special:"Special Price",off:"{n}% OFF",youSave:"You save {a}",itemsMrp:"Items at MRP",discount:"Discount",subtotal:"Subtotal",youPay:"You pay",savedBanner:"You are saving {a} on this order",showMore:"Show more",results:"Results for \"{q}\"",browseCats:"Shop by category",pCount:"{n} products",allIn:"All {n}",today:"Today",tomorrow:"Tomorrow",selSize:"Select size",total:"Total",langLbl:"Language",callLbl:"Call",aMinus:"Decrease",aPlus:"Increase",aRemove:"Remove",offers:"Offers",pay:"Payment",slot:"Pickup slot"},
+hi:{freeTag:"मुफ़्त",hello:"नमस्ते, {n}",orderingAs:"{n} · {m} के नाम से ऑर्डर",change:"बदलें",pickOff:"अभी दुकान से पिकअप उपलब्ध नहीं है।",closedNow:"अभी ऑर्डर बंद हैं। कृपया दुकान को कॉल करें।",stAccepted:"स्वीकार किया",stOut:"डिलीवरी के लिए निकला",stReady:"पिकअप के लिए तैयार",stCancelled:"रद्द",catFail:"उत्पाद अपडेट नहीं हो सके। इंटरनेट जाँचें।",retry:"फिर कोशिश करें",orderFail:"ऑर्डर सेव नहीं हो सका। इंटरनेट जाँचें और फिर कोशिश करें।",search:"उत्पाद या श्रेणी खोजें...",b1h:"आयुर्वेद का भरोसा",b1p:"आटा, तेल, बिस्कुट, स्वास्थ्य उत्पाद और बहुत कुछ।",b2h:"हर घर की ज़रूरत",b2p:"घर का सारा सामान एक ही जगह।",b3h:"स्वस्थ भारत, समृद्ध भारत",b3p:"पतंजलि उत्पाद, सीधे आपके घर।",all:"सभी",home:"होम",cats:"श्रेणियां",track:"ट्रैक",cart:"कार्ट",addCart:"कार्ट में जोड़ें",added:"कार्ट में जुड़ गया",placeO:"ऑर्डर करें",final:"कुल देय",place:"ऑर्डर करें",back:"वापस",items:"आइटम",yourCart:"आपका कार्ट",empty:"आपका कार्ट खाली है",contShop:"खरीदारी जारी रखें",od:"ऑर्डर विवरण",remember:"ऑर्डर दबाने पर हम आपका नाम और मोबाइल नंबर एक बार पूछेंगे और याद रखेंगे।",pickT:"पिकअप का समय",noteO:"नोट (वैकल्पिक)",delOpt:"डिलीवरी विकल्प",pickShop:"दुकान से पिकअप",pickSub:"आपके चुने हुए समय पर",homeDel:"घर पर डिलीवरी",unlockAt:"{m} पर उपलब्ध",needMsg:"अकोला में घर पर डिलीवरी के लिए {n} और जोड़ें (न्यूनतम {m})।",delOff:"अभी सिर्फ़ दुकान से पिकअप उपलब्ध है।",addr:"डिलीवरी का पता",shareLoc:"मेरी लोकेशन भेजें",locOk:"लोकेशन मिल गई",locNo:"लोकेशन की अनुमति नहीं मिली। नीचे Google Maps लिंक डाल सकते हैं।",mapsL:"Google Maps लिंक (वैकल्पिक)",payM:"भुगतान का तरीका",payShop:"दुकान पर भुगतान",payShopS:"दुकान पर कैश / UPI",payNow:"अभी भुगतान करें",payNowS:"UPI से ऑनलाइन भुगतान",payAtShop:"{a} दुकान पर कैश या UPI से दें।",payUpi:"UPI आईडी: {u}",fee:"डिलीवरी शुल्क",detT:"आपकी जानकारी",name:"नाम",mob:"मोबाइल (10 अंक)",confirm:"ऑर्डर पक्का करें",askName:"कृपया अपना नाम लिखें",askMob:"10 अंकों का मोबाइल नंबर लिखें",askAddr:"डिलीवरी का पता लिखें",done:"ऑर्डर मिल गया",orderNo:"ऑर्डर नंबर",sendWA:"WhatsApp पर भेजें",newO:"नया ऑर्डर",yourOrders:"आपके ऑर्डर",noOrders:"अभी कोई ऑर्डर नहीं",reorder:"दोबारा ऑर्डर करें",stNew:"नया",stPacked:"पैक हो गया",stDelivered:"डिलीवर हुआ",stPicked:"ले लिया",profile:"प्रोफ़ाइल",saveBtn:"सेव करें",clear:"मेरी जानकारी हटाएं",saved:"जानकारी सेव हो गई",devOnly:"ये ऑर्डर सिर्फ़ इसी फ़ोन पर दिखते हैं।",noProd:"कोई उत्पाद नहीं मिला",outStock:"स्टॉक में नहीं",mrp:"MRP",special:"विशेष कीमत",off:"{n}% छूट",youSave:"आप बचाएंगे {a}",itemsMrp:"MRP पर कुल",discount:"छूट",subtotal:"उप-कुल",youPay:"आप देंगे",savedBanner:"इस ऑर्डर पर आप {a} बचा रहे हैं",showMore:"और दिखाएं",results:"\"{q}\" के नतीजे",browseCats:"श्रेणी के अनुसार खरीदें",pCount:"{n} उत्पाद",allIn:"सभी {n}",today:"आज",tomorrow:"कल",selSize:"साइज़ चुनें",total:"कुल",langLbl:"भाषा",callLbl:"कॉल",aMinus:"कम करें",aPlus:"बढ़ाएं",aRemove:"हटाएं",offers:"ऑफ़र",pay:"भुगतान",slot:"पिकअप स्लॉट"},
+mr:{freeTag:"मोफत",hello:"नमस्कार, {n}",orderingAs:"{n} · {m} या नावाने ऑर्डर",change:"बदला",pickOff:"सध्या दुकानातून पिकअप उपलब्ध नाही.",closedNow:"सध्या ऑर्डर बंद आहेत. कृपया दुकानात कॉल करा.",stAccepted:"स्वीकारले",stOut:"डिलिव्हरीसाठी निघाले",stReady:"पिकअपसाठी तयार",stCancelled:"रद्द",catFail:"उत्पादने अपडेट होऊ शकली नाहीत. इंटरनेट तपासा.",retry:"पुन्हा प्रयत्न करा",orderFail:"ऑर्डर सेव होऊ शकला नाही. इंटरनेट तपासा आणि पुन्हा प्रयत्न करा.",search:"उत्पादने किंवा श्रेणी शोधा...",b1h:"आयुर्वेदावर विश्वास",b1p:"पीठ, तेल, बिस्किटे, आरोग्य उत्पादने आणि बरेच काही.",b2h:"प्रत्येक घराची गरज",b2p:"घरातील सर्व सामान एकाच ठिकाणी.",b3h:"स्वस्थ भारत, समृद्ध भारत",b3p:"पतंजली उत्पादने, थेट तुमच्या घरी.",all:"सर्व",home:"होम",cats:"श्रेणी",track:"ट्रॅक",cart:"कार्ट",addCart:"कार्टमध्ये जोडा",added:"कार्टमध्ये जोडले",placeO:"ऑर्डर करा",final:"एकूण देय",place:"ऑर्डर करा",back:"मागे",items:"वस्तू",yourCart:"तुमचे कार्ट",empty:"तुमचे कार्ट रिकामे आहे",contShop:"खरेदी सुरू ठेवा",od:"ऑर्डर तपशील",remember:"ऑर्डर दाबल्यावर आम्ही तुमचे नाव आणि मोबाईल नंबर एकदा विचारू आणि लक्षात ठेवू.",pickT:"पिकअपची वेळ",noteO:"टीप (ऐच्छिक)",delOpt:"डिलिव्हरी पर्याय",pickShop:"दुकानातून पिकअप",pickSub:"तुम्ही निवडलेल्या वेळी",homeDel:"घरपोच डिलिव्हरी",unlockAt:"{m} वर उपलब्ध",needMsg:"अकोल्यात घरपोच डिलिव्हरीसाठी {n} आणखी जोडा (किमान {m}).",delOff:"सध्या फक्त दुकानातून पिकअप उपलब्ध आहे.",addr:"डिलिव्हरीचा पत्ता",shareLoc:"माझे लोकेशन पाठवा",locOk:"लोकेशन मिळाले",locNo:"लोकेशनची परवानगी मिळाली नाही. खाली Google Maps लिंक टाकू शकता.",mapsL:"Google Maps लिंक (ऐच्छिक)",payM:"पेमेंट पद्धत",payShop:"दुकानात पेमेंट",payShopS:"दुकानात कॅश / UPI",payNow:"आता पेमेंट करा",payNowS:"UPI ने ऑनलाइन पेमेंट",payAtShop:"{a} दुकानात कॅश किंवा UPI ने द्या.",payUpi:"UPI आयडी: {u}",fee:"डिलिव्हरी शुल्क",detT:"तुमची माहिती",name:"नाव",mob:"मोबाईल (10 अंक)",confirm:"ऑर्डर निश्चित करा",askName:"कृपया तुमचे नाव लिहा",askMob:"10 अंकी मोबाईल नंबर लिहा",askAddr:"डिलिव्हरीचा पत्ता लिहा",done:"ऑर्डर मिळाली",orderNo:"ऑर्डर नंबर",sendWA:"WhatsApp वर पाठवा",newO:"नवीन ऑर्डर",yourOrders:"तुमच्या ऑर्डर",noOrders:"अजून ऑर्डर नाही",reorder:"पुन्हा ऑर्डर करा",stNew:"नवीन",stPacked:"पॅक झाले",stDelivered:"डिलिव्हर झाले",stPicked:"घेतले",profile:"प्रोफाइल",saveBtn:"सेव्ह करा",clear:"माझी माहिती काढा",saved:"माहिती सेव्ह झाली",devOnly:"या ऑर्डर फक्त याच फोनवर दिसतात.",noProd:"उत्पादन सापडले नाही",outStock:"स्टॉक संपला",mrp:"MRP",special:"खास किंमत",off:"{n}% सूट",youSave:"तुमची बचत {a}",itemsMrp:"MRP नुसार एकूण",discount:"सूट",subtotal:"उप-एकूण",youPay:"तुम्ही द्याल",savedBanner:"या ऑर्डरवर तुम्ही {a} वाचवत आहात",showMore:"आणखी दाखवा",results:"\"{q}\" चे निकाल",browseCats:"श्रेणीनुसार खरेदी",pCount:"{n} उत्पादने",allIn:"सर्व {n}",today:"आज",tomorrow:"उद्या",selSize:"आकार निवडा",total:"एकूण",langLbl:"भाषा",callLbl:"कॉल",aMinus:"कमी करा",aPlus:"वाढवा",aRemove:"काढा",offers:"ऑफर",pay:"पेमेंट",slot:"पिकअप स्लॉट"}
+};
+const LN={en:"EN",hi:"हि",mr:"मरा"},LF={en:"English",hi:"हिंदी",mr:"मराठी"},LORD=["en","hi","mr"],LI={en:0,hi:1,mr:2};
+(function(){const ks=l=>Object.keys(STR[l]).sort().join();["hi","mr"].forEach(l=>{if(ks(l)!==ks("en")){const a=Object.keys(STR.en).filter(k=>!(k in STR[l])),b=Object.keys(STR[l]).filter(k=>!(k in STR.en));console.error("i18n mismatch",l,"missing:",a,"extra:",b)}})})();
+let lang="en";
+const t=(k,r)=>{const L=STR[lang];if(!L||!(k in L)){console.error("missing i18n key",lang,k);return"["+k+"]"}let s=L[k];if(r)for(const x in r)s=s.split("{"+x+"}").join(r[x]);return s};
+const $=id=>document.getElementById(id);
+const esc=v=>String(v==null?"":v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ec=c=>encodeURIComponent(String(c)).replace(/'/g,"%27");   /* safe item code for inline handlers */
+const truth=v=>v===true||String(v).toUpperCase()==="TRUE";
+const ic=(id,c="i")=>`<svg class="${c}"><use href="#i-${id}"/></svg>`;
+const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+
+/* ============ DATA (built from Patanjali_Products_Public.xlsx) ============ */
+let D=JSON.parse($("data").textContent),MAINS=[],SUBS=[],PRODUCTS=[],BYCODE={};
+const BUILTIN=D;
+function cdnImg(u,w){
+  u=String(u||"").trim();
+  if(!/^https:\/\//i.test(u))return"";
+  if(/res\.cloudinary\.com\/[^/]+\/image\/upload\//i.test(u)&&!/\/image\/upload\/[^/]*f_auto/i.test(u)){
+    return u.replace(/(\/image\/upload\/)/i,"$1f_auto,q_auto,w_"+(w||400)+"/");
+  }
+  return u;
+}
+function imgErr(el,icId){
+  const p=el.parentElement;if(p)p.innerHTML=ic(icId);else el.style.display="none";
+}
+function catIconHtml(o,w){
+  return o.img?`<img loading="lazy" src="${esc(cdnImg(o.img,w||160))}" alt="" onerror="imgErr(this,'${esc(o.ic)}')">`:ic(o.ic);
+}
+function buildCatalog(src){
+  D=src;
+  MAINS=D.M.map((m,i)=>({i,n:[m[0],m[1],m[2]],ic:m[3],img:/^https:\/\//i.test(String(m[4]||""))?String(m[4]):"",count:0}));
+  SUBS=D.S.map((s,i)=>({i,m:s[0],ic:s[1],n:[s[2],s[3],s[4]],img:/^https:\/\//i.test(String(s[5]||""))?String(s[5]):"",count:0}));
+  PRODUCTS=D.P.map((p,i)=>{
+    const vs=p[2].map(v=>({c:v[0],l:v[1],mrp:v[2],ex:v[3],sp:v[4],out:!!v[5]}));
+    return{id:i,name:p[0],sub:p[1],m:SUBS[p[1]].m,out:vs.length>0&&vs.every(x=>x.out)?1:0,img:/^https:\/\//i.test(String(p[3]||""))?String(p[3]):"",v:vs};
+  });
+  BYCODE={};
+  PRODUCTS.forEach(p=>{SUBS[p.sub].count++;MAINS[p.m].count++;p.v.forEach((v,j)=>BYCODE[v.c]=[p,j]);p.q=(p.name+" "+SUBS[p.sub].n.join(" ")+" "+MAINS[p.m].n.join(" ")).toLowerCase()});
+}
+buildCatalog(BUILTIN);
+const nm=o=>o.n[LI[lang]];
+const nmh=o=>esc(nm(o));
+const r2=x=>Math.round(x*100)/100;
+const fmt=n=>{n=r2(n);return"\u20B9"+(Number.isInteger(n)?n.toLocaleString("en-IN"):n.toLocaleString("en-IN",{minimumFractionDigits:2,maximumFractionDigits:2}))};
+const sell=v=>Math.min(v.mrp,v.sp>0?v.sp:(CONFIG.SELL_FROM==="sheet"?v.ex:v.mrp)); /* never above MRP */
+function pr(v){const s=sell(v),save=Math.max(0,r2(v.mrp-s));return{s,mrp:v.mrp,save,pct:save>0?Math.round(save/v.mrp*1000)/10:0}}
+let hasOffers=false;
+
+/* ============ STATE ============ */
+let view="home",cart=store.get("ps_cart",{}),selV={},homeMain=-1,query="",msel=0,plist={kind:"main",idx:0},user=store.get("ps_user",{}),S={type:"pickup",pay:"shop",slot:"",note:"",addr:"",maps:""};
+if(!cart||typeof cart!=="object"||Array.isArray(cart))cart={};
+if(!user||typeof user!=="object"||Array.isArray(user))user={};
+const hasUser=()=>!!(typeof user.name==="string"&&user.name.trim()&&/^\d{10}$/.test(String(user.mobile||"")));
+lang=store.get("ps_lang","");
+if(!STR[lang]){const nl=String(navigator.language||"").slice(0,2).toLowerCase();lang=STR[nl]?nl:"en"}
+const vi=p=>Math.min(selV[p.id]||0,p.v.length-1);
+const lineKey=v=>String(v.c);
+
+/* ============ PRODUCT CARD ============ */
+function sizesHtml(p,j){
+  if(p.v.length===1)return`<div class="one">${esc(p.v[0].l||"")}</div>`;
+  if(p.v.length<=4)return`<div class="sizes">${p.v.map((x,k)=>`<button class="sz ${k===j?"on":""}" onclick="pickV(${p.id},${k})">${esc(x.l||"-")}</button>`).join("")}</div>`;
+  return`<select class="vsel" aria-label="${t("selSize")}" onchange="pickV(${p.id},this.selectedIndex)">${p.v.map((x,k)=>`<option ${k===j?"selected":""}>${esc(x.l||"-")}  ·  ${fmt(sell(x))}</option>`).join("")}</select>`;
+}
+function priceHtml(v){
+  const P=pr(v);
+  if(P.save>0)return`<div class="pr"><span class="sp">${t("special")}</span><b>${fmt(P.s)}</b><div class="mr"><s>${t("mrp")} ${fmt(P.mrp)}</s><span class="off">${t("off",{n:P.pct})}</span></div><span class="sv">${t("youSave",{a:fmt(P.save)})}</span></div>`;
+  return`<div class="pr"><b>${fmt(P.s)}</b><span class="mp">${t("mrp")}</span></div>`;
+}
+function prodTotalInCart(p){return p.v.reduce((s,v)=>s+(cart[lineKey(v)]||0),0)}
+function card(p,idx,anim){
+  const j=vi(p),v=p.v[j],q=cart[lineKey(v)]||0,multi=p.v.length>1,tot=prodTotalInCart(p);
+  let buy;
+  if(p.out){
+    buy=`<button class="add" disabled style="opacity:.55">${t("outStock")}</button>`;
+  }else if(multi){
+    const subTxt=tot>0?(tot+" in cart · "+p.v.length+" options"):(p.v.length+" options");
+    buy=`<button class="add-opt" onclick="openVarSheet(${p.id})"><b>${t("addCart")}</b><small>${esc(subTxt)}</small></button>`;
+  }else if(v.out){
+    buy=`<button class="add" disabled style="opacity:.55">${t("outStock")}</button>`;
+  }else if(q){
+    buy=`<div class="step"><button onclick="chg('${ec(v.c)}',-1,this)" aria-label="${t("aMinus")}">${ic("minus")}</button><span>${q}</span><button onclick="chg('${ec(v.c)}',1,this)" aria-label="${t("aPlus")}">${ic("plus")}</button></div>`;
+  }else{
+    buy=`<button class="add" onclick="chg('${ec(v.c)}',1,this)">${ic("bag")}${t("addCart")}</button>`;
+  }
+  const szLine=multi?`<div class="one">${esc(v.l||"")}</div>`:sizesHtml(p,j);
+  return`<div class="card ${anim?"in":""}" id="p${p.id}" ${anim?`style="animation-delay:${(idx%8)*35}ms"`:""}>
+    <div class="img">${p.img?`<img loading="lazy" src="${esc(cdnImg(p.img,400))}" alt="" onerror="imgErr(this,'${esc(SUBS[p.sub].ic)}')">`:ic(SUBS[p.sub].ic)}</div>
+    <div class="n">${esc(p.name)}</div>${szLine}${priceHtml(v)}<div class="buy">${buy}</div>
+    ${p.out?`<div class="out">${t("outStock")}</div>`:""}</div>`;
+}
+let activeVarPid=null;
+function openVarSheet(pid){
+  const p=PRODUCTS[pid];if(!p)return;
+  activeVarPid=pid;
+  if(!$("sheet").classList.contains("show")){
+    history.pushState({vs:1},"");
+  }
+  renderVarSheet();
+}
+function renderVarSheet(){
+  const p=PRODUCTS[activeVarPid];if(!p)return;
+  const j=vi(p),v=p.v[j],q=cart[lineKey(v)]||0;
+  const pHtml=p.img?`<img src="${esc(cdnImg(p.img,240))}" alt="" onerror="imgErr(this,'${esc(SUBS[p.sub].ic)}')">`:ic(SUBS[p.sub].ic);
+  const foot=v.out
+    ?`<button class="primary" disabled style="opacity:.55">${t("outStock")}</button>`
+    :q?`<div class="step" style="min-height:54px;border-radius:27px"><button style="width:68px;height:54px" onclick="chgVarSheet('${ec(v.c)}',-1,this)" aria-label="${t("aMinus")}">${ic("minus")}</button><span style="font-size:20px">${q}</span><button style="width:68px;height:54px" onclick="chgVarSheet('${ec(v.c)}',1,this)" aria-label="${t("aPlus")}">${ic("plus")}</button></div>`
+    :`<button class="primary" onclick="chgVarSheet('${ec(v.c)}',1,this)">${t("addCart")}</button>`;
+  const pills=p.v.map((x,k)=>{
+    const xq=cart[lineKey(x)]||0;
+    return`<button type="button" class="vs-pill ${k===j?"on":""} ${x.out?"oos":""}" onclick="pickVarSheet(${k})"><span>${esc(x.l||"-")}</span>${xq?`<span class="vq">${xq} added</span>`:""}</button>`;
+  }).join("");
+  openSheet(`<div class="vs-head"><h3 class="serif">Make your selection</h3><button type="button" class="vs-x" onclick="closeSheet()" aria-label="Close">X</button></div>
+    <div class="vs-prod"><div class="vs-img">${pHtml}</div><div class="vs-meta"><b>${esc(p.name)}</b>${v.l?`<small style="color:var(--muted)">${esc(v.l)}</small>`:""}${priceHtml(v)}</div></div>
+    <div class="vs-lbl">Selected Quantity: ${esc(v.l||"-")}${v.out?" ("+t("outStock")+")":""}</div>
+    <div class="vs-pills">${pills}</div>
+    <div class="vs-foot">${foot}</div>`);
+}
+function pickVarSheet(k){
+  if(activeVarPid===null)return;
+  selV[activeVarPid]=k;
+  renderVarSheet();
+  refreshCard(PRODUCTS[activeVarPid]);
+}
+function chgVarSheet(code,d,el){
+  chg(code,d,el);
+  if(activeVarPid!==null&&$("sheet").classList.contains("show"))renderVarSheet();
+}
+function refreshCard(p){const el=$("p"+p.id);if(el)el.outerHTML=card(p,0,false)}
+function pickV(pid,j){selV[pid]=j;refreshCard(PRODUCTS[pid])}
+
+/* ============ FEEDS (paged, lightweight) ============ */
+const PAGE=24,feeds={};
+function fill(gid,list,withSkeleton){
+  const g=$(gid);feeds[gid]={list,n:0};g.innerHTML="";
+  $(gid==="gHome"?"mHome":"mList").hidden=true;
+  if(!list.length){g.innerHTML=`<div class="none">${t("noProd")}</div>`;return}
+  more(gid);
+}
+function more(gid){
+  const f=feeds[gid];if(!f)return;const g=$(gid),end=Math.min(f.n+PAGE,f.list.length);
+  let h="";for(let i=f.n;i<end;i++)h+=card(f.list[i],i-f.n,true);
+  g.insertAdjacentHTML("beforeend",h);f.n=end;
+  $(gid==="gHome"?"mHome":"mList").hidden=f.n>=f.list.length;
+}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const f=feeds[e.target.dataset.sent];if(f&&f.n<f.list.length)more(e.target.dataset.sent)}}),{rootMargin:"600px"});
+document.querySelectorAll("[data-sent]").forEach(el=>io.observe(el));
+function skeleton(gid,n){$(gid).innerHTML=Array.from({length:n||6},()=>'<div class="sk" style="border-radius:20px;height:270px"></div>').join("")}
+
+/* ============ SEARCH + FILTER ============ */
+function filtered(){
+  let l=PRODUCTS;const q=query.trim().toLowerCase();
+  if(q){const ts=q.split(/\s+/);l=l.filter(p=>ts.every(x=>p.q.includes(x)))}
+  else if(homeMain===-2)l=l.filter(p=>p.v.some(v=>pr(v).save>0));
+  else if(homeMain>=0)l=l.filter(p=>p.m===homeMain);
+  return l;
+}
+function renderHome(){
+  if(!catReady){skeleton("gHome",6);$("hCount").textContent="";return}
+  const ch=[`<button class="chip ${homeMain===-1&&!query?"on":""}" onclick="setHome(-1)">${t("all")}</button>`];
+  if(hasOffers)ch.push(`<button class="chip ${homeMain===-2?"on":""}" onclick="setHome(-2)">${t("offers")}</button>`);
+  MAINS.forEach(m=>ch.push(`<button class="chip ${homeMain===m.i&&!query?"on":""}" onclick="setHome(${m.i})">${nmh(m)}</button>`));
+  $("chips").innerHTML=ch.join("");
+  const l=filtered();
+  $("hTitle").textContent=query.trim()?t("results",{q:query.trim()}):(homeMain===-1?t("browseCats"):homeMain===-2?t("offers"):nm(MAINS[homeMain]));
+  $("hCount").textContent=t("pCount",{n:l.length});
+  $("bannerWrap").hidden=!!query.trim()||homeMain!==-1;
+  fill("gHome",l);
+  if(catFailed)$("gHome").insertAdjacentHTML("afterbegin",`<div class="retry"><button class="ghost" onclick="catFailed=false;catReady=false;renderHome();loadCatalog()">${t("retry")}</button></div>`);
+}
+function setHome(m){homeMain=m;query="";$("q").value="";renderHome()}
+
+/* ============ CATEGORIES (two-pane) ============ */
+function renderCats(keep){
+  if(!catReady){$("lpane").innerHTML="";$("rpane").innerHTML='<div class="sk" style="height:220px;border-radius:20px;margin:6px 0"></div>';return}
+  $("lpane").innerHTML=`<i class="lind" id="lind"></i>`+MAINS.map(m=>`<button class="lm ${m.i===msel?"on":""}" onclick="selMain(${m.i})"><span class="lic">${catIconHtml(m,120)}</span><span>${nmh(m)}</span></button>`).join("");
+  renderRight(!keep);moveInd();
+}
+function moveInd(){const b=$("lpane").querySelectorAll(".lm")[msel],i=$("lind");if(b){i.style.height=b.offsetHeight+"px";i.style.transform=`translateY(${b.offsetTop}px)`;}}
+function renderRight(anim){
+  const m=MAINS[msel],subs=SUBS.filter(s=>s.m===msel),rp=$("rpane");
+  rp.innerHTML=`<div class="rh"><h3 class="serif">${nmh(m)}</h3><button onclick="openMain(${msel})">${t("allIn",{n:m.count})}${ic("next")}</button></div>
+  <div class="tiles">${subs.map((s,k)=>`<button class="tile" onclick="openSub(${s.i})"><span class="tc t${(msel+k)%4}">${catIconHtml(s,180)}</span><span>${nmh(s)}</span><small>${t("pCount",{n:s.count})}</small></button>`).join("")}</div>`;
+  if(anim){rp.classList.remove("swap");void rp.offsetWidth;rp.classList.add("swap")}
+  rp.scrollTop=0;
+}
+function selMain(i){
+  if(i===msel)return;msel=i;
+  document.querySelectorAll(".lm").forEach((b,k)=>b.classList.toggle("on",k===i));
+  renderRight(true);moveInd();
+  const b=$("lpane").querySelectorAll(".lm")[i];if(b)b.scrollIntoView({block:"nearest",behavior:"smooth"});
+}
+function openSub(si){plist={kind:"sub",idx:si};msel=SUBS[si].m;showPlist(true)}
+function openMain(mi){plist={kind:"main",idx:mi};msel=mi;showPlist(true)}
+function plistItems(){return plist.kind==="sub"?PRODUCTS.filter(p=>p.sub===plist.idx):PRODUCTS.filter(p=>p.m===plist.idx)}
+function showPlist(push){
+  if(push)history.pushState({v:"plist"},"");
+  const mi=plist.kind==="sub"?SUBS[plist.idx].m:plist.idx;
+  go("plist",true);
+  const subs=SUBS.filter(s=>s.m===mi);
+  $("pChips").innerHTML=`<button class="chip ${plist.kind==="main"?"on":""}" onclick="plist={kind:'main',idx:${mi}};showPlist(false)">${t("all")}</button>`+subs.map(s=>`<button class="chip ${plist.kind==="sub"&&plist.idx===s.i?"on":""}" onclick="plist={kind:'sub',idx:${s.i}};showPlist(false)">${nmh(s)}</button>`).join("");
+  $("pTitle").textContent=plist.kind==="sub"?nm(SUBS[plist.idx]):nm(MAINS[plist.idx]);
+  const l=plistItems();$("pCount").textContent=t("pCount",{n:l.length});
+  skeleton("gList",4);requestAnimationFrame(()=>fill("gList",l));
+  window.scrollTo({top:0});
+}
+window.addEventListener("popstate",()=>{if(skipPop){skipPop=false;return}if($("sheet").classList.contains("show")){closeSheet();return}if(view==="plist")go("cats")});
+
+/* ============ CART ============ */
+function lines(){return Object.keys(cart).map(c=>{const [p,j]=BYCODE[c]||[];return p?{c,p,v:p.v[j],q:cart[c]}:null}).filter(Boolean)}
+const sub=()=>r2(lines().reduce((a,l)=>a+pr(l.v).s*l.q,0));
+const mrpTotal=()=>r2(lines().reduce((a,l)=>a+l.v.mrp*l.q,0));
+const count=()=>lines().reduce((a,l)=>a+l.q,0);
+function chg(code,d,el){
+  code=decodeURIComponent(code);const be=BYCODE[code];if(!be)return;const [p,j]=be;
+  if((p.out||p.v[j].out)&&d>0){toast(t("outStock"));return}
+  if(d>0&&el)fly(el);
+  const k=String(code),n=(cart[k]||0)+d;if(n<=0)delete cart[k];else cart[k]=n;
+  pendingId=null;store.set("ps_cart",cart);
+  if(d>0)toast(t("added"));
+  if(view==="cart")renderCart();else refreshCard(p);
+  syncCart();
+}
+function syncCart(){
+  const c=count(),s=sub(),nb=$("nb");
+  nb.textContent=c;nb.classList.toggle("show",c>0);$("fabAmt").textContent=fmt(s);
+  $("fab").hidden=!(c>0&&(view==="home"||view==="plist"||view==="track"));
+  $("final").hidden=!(view==="cart"&&c>0);
+}
+function bump(){[$("nb"),$("fab")].forEach(e=>{e.classList.remove("bumpy");void e.offsetWidth;e.classList.add("bumpy")})}
+function fly(btn){
+  const card=btn.closest(".card"),a=(card?card.querySelector(".img"):btn).getBoundingClientRect(),b=$("n3").getBoundingClientRect();
+  if(matchMedia("(prefers-reduced-motion:reduce)").matches){bump();return}
+  const d=document.createElement("div");d.className="fly";d.innerHTML=ic("leaf");document.body.appendChild(d);
+  const sx=a.left+a.width/2-22,sy=a.top+a.height/2-22,ex=b.left+b.width/2-22,ey=b.top+b.height/2-22;
+  d.animate([{transform:`translate(${sx}px,${sy}px) scale(1.1)`,opacity:1},{transform:`translate(${(sx+ex)/2}px,${Math.min(sy,ey)-90}px) scale(.85)`,opacity:1,offset:.5},{transform:`translate(${ex}px,${ey}px) scale(.35)`,opacity:.6}],{duration:700,easing:"cubic-bezier(.35,.1,.25,1)"}).onfinish=()=>{d.remove();bump()};
+}
+function slots(){
+  const out=[],now=new Date(),fm=d=>d.toLocaleTimeString("en-IN",{hour:"numeric",minute:"2-digit",hour12:true});
+  let d=new Date(now.getTime()+30*60000);d.setMinutes(d.getMinutes()<=30?30:60,0,0);
+  if(d.getHours()<CONFIG.OPEN_HOUR&&d.toDateString()===now.toDateString()){d=new Date(now);d.setHours(CONFIG.OPEN_HOUR,0,0,0)}
+  while(d.getHours()<CONFIG.CLOSE_HOUR&&d.getHours()>=CONFIG.OPEN_HOUR&&out.length<10){out.push({k:"t"+d.getTime(),l:t("today")+" "+fm(d)});d=new Date(d.getTime()+30*60000)}
+  if(!out.length){const k=new Date();k.setDate(k.getDate()+1);k.setHours(CONFIG.OPEN_HOUR,0,0,0);for(let i=0;i<8;i++){out.push({k:"t"+k.getTime(),l:t("tomorrow")+" "+fm(k)});k.setMinutes(k.getMinutes()+30)}}
+  return out;
+}
+function freeLines(){
+  const acc={};
+  FREE.forEach(r=>{const q=cart[r.t]||0,n=Math.floor(q/r.m)*r.q;if(n>0&&BYCODE[r.f]&&!BYCODE[r.f][0].out&&!BYCODE[r.f][0].v[BYCODE[r.f][1]].out)acc[r.f]=(acc[r.f]||0)+n});
+  return Object.keys(acc).map(c=>{const [p,j]=BYCODE[c];return {c,p,v:p.v[j],q:acc[c]}});
+}
+const freeHtml=()=>freeLines().map(l=>`<div class="li"><div class="t"><b>${esc(l.p.name)}</b><small>${l.v.l?esc(l.v.l)+" · ":""}x ${l.q}</small></div><span class="pill2">${t("freeTag")}</span></div>`).join("");
+function renderCart(){
+  const el=$("vCart"),L=lines();
+  if(!L.length){el.innerHTML=`<div class="empty">${ic("bag")}<h2 class="serif">${t("yourCart")}</h2><p>${t("empty")}</p><button class="primary" onclick="go('home')">${t("contShop")}</button></div>`;syncCart();return}
+  const s=sub(),mt=mrpTotal(),saved=r2(mt-s),can=CONFIG.DELIVERY_ON&&s>=CONFIG.DELIVERY_MIN,pickOk=CONFIG.PICKUP_ON!==false;
+  if(S.type==="delivery"&&!can&&pickOk)S.type="pickup";
+  if(S.type==="pickup"&&!pickOk&&can)S.type="delivery";
+  const fee=S.type==="delivery"?CONFIG.DELIVERY_CHARGE:0,pay=r2(s+fee),sl=slots();
+  if(!sl.some(x=>x.k===S.slot))S.slot=sl[0].k;
+  const dmsg=!CONFIG.DELIVERY_ON?t("delOff"):(can?"":t("needMsg",{n:fmt(CONFIG.DELIVERY_MIN-s),m:fmt(CONFIG.DELIVERY_MIN)}));
+  const msg=!pickOk?(CONFIG.DELIVERY_ON?(can?t("pickOff"):t("pickOff")+" "+dmsg):t("closedNow")):dmsg;
+  const who=hasUser()?`<div class="hint who"><span>${t("orderingAs",{n:esc(user.name),m:esc(user.mobile)})}</span><button class="link" onclick="openProfile()">${t("change")}</button></div>`:`<div class="hint">${t("remember")}</div>`;
+  el.innerHTML=`<div class="vh"><button class="hb" onclick="go('home')" aria-label="${t("back")}">${ic("back")}</button><h2 class="serif">${t("yourCart")}</h2><small>${count()} ${t("items")}</small></div>
+  ${saved>0?`<div class="banner2">${t("savedBanner",{a:fmt(saved)})}</div>`:""}
+  <div class="box">${L.map(l=>{const P=pr(l.v);return`<div class="li"><div class="t"><b>${esc(l.p.name)}</b><small>${l.v.l?esc(l.v.l)+" · ":""}${fmt(P.s)} ${P.save>0?`<s>${fmt(P.mrp)}</s>`:""}</small>${P.save>0?`<small class="sv2">${t("youSave",{a:fmt(r2(P.save*l.q))})}</small>`:""}</div>
+    <div class="mini"><button onclick="chg('${ec(l.v.c)}',-1)" aria-label="${t("aMinus")}">${ic("minus")}</button><span>${l.q}</span><button onclick="chg('${ec(l.v.c)}',1)" aria-label="${t("aPlus")}">${ic("plus")}</button></div>
+    <button class="trash" onclick="rm('${ec(l.c)}')" aria-label="${t("aRemove")}">${ic("trash")}</button></div>`}).join("")}
+    ${freeHtml()}
+    ${saved>0?`<div class="row"><span>${t("itemsMrp")}</span><span>${fmt(mt)}</span></div><div class="row g"><span>${t("discount")}</span><span>- ${fmt(saved)}</span></div>`:""}
+    <div class="row"><span>${t("subtotal")}</span><span>${fmt(s)}</span></div>
+    ${fee>0?`<div class="row"><span>${t("fee")}</span><span>${fmt(fee)}</span></div>`:""}
+    <div class="row tt"><span>${t("youPay")}</span><span>${fmt(pay)}</span></div></div>
+  <div class="box"><h3>${ic("doc")}${t("od")}</h3>${who}
+    <label class="l">${t("pickT")}</label><select class="f" onchange="S.slot=this.value">${sl.map(x=>`<option value="${x.k}" ${x.k===S.slot?"selected":""}>${x.l}</option>`).join("")}</select>
+    <label class="l">${t("noteO")}</label><textarea oninput="S.note=this.value">${esc(S.note)}</textarea></div>
+  <div class="box"><h3>${ic("truck")}${t("delOpt")}</h3><div class="opts">
+    <button class="opt ${S.type==="pickup"?"on":""} ${pickOk?"":"dis"}" onclick="setType('pickup')">${ic("store")}<b>${t("pickShop")}</b><small>${t("pickSub")}</small></button>
+    <button class="opt ${S.type==="delivery"?"on":""} ${can?"":"dis"}" onclick="setType('delivery')">${ic("truck")}<b>${t("homeDel")}</b><small>${can?"":t("unlockAt",{m:fmt(CONFIG.DELIVERY_MIN)})}</small></button></div>
+    ${msg?`<p class="msg">${msg}</p>`:""}
+    ${S.type==="pickup"&&CONFIG.MAP_URL?`<a class="shop-map-link" href="${esc(CONFIG.MAP_URL)}" target="_blank" rel="noopener">Open shop location on Google Maps</a>`:""}
+    ${S.type==="delivery"?`<label class="l">${t("addr")} *</label><textarea id="addrF" placeholder="House/flat no., street, landmark" oninput="S.addr=this.value;saveDraftAddr()">${esc(S.addr)}</textarea><span class="addr-suf">Fixed delivery area: Akola, Maharashtra (added automatically)</span>
+    <button type="button" class="ghost" id="locBtn" onclick="getLoc()">${t("shareLoc")}</button>
+    <p class="msg" id="locMsg" style="margin-top:6px"></p>
+    <div class="map-wrap ${mapFull?"fs":""}" id="mapWrap">
+      <div class="map-bar"><span>Pin on map (optional, within ${esc(CONFIG.DELIVERY_RADIUS_KM)} km)</span><button type="button" onclick="toggleMapFull()">${mapFull?"Done":"Full screen"}</button></div>
+      <div id="delMap"></div>
+      <div class="map-info ${mapInfoCls}" id="mapInfo">${esc(mapInfoText||"Tap the map or drag the pin to mark your exact location.")}</div>
+    </div>
+    <label class="l">${t("mapsL")}</label><input class="fld" id="mapsF" value="${esc(S.maps)}" oninput="S.maps=this.value;saveDraftAddr()">`:""}</div>
+  <div class="box"><h3>${ic("scan")}${t("payM")}</h3><div class="opts">
+    <button class="opt ${S.pay==="shop"?"on":""}" onclick="S.pay='shop';renderCart()">${ic("store")}<b>${t("payShop")}</b><small>${t("payShopS")}</small></button>
+    <button class="opt ${S.pay==="upi"?"on":""}" onclick="S.pay='upi';renderCart()">${ic("scan")}<b>${t("payNow")}</b><small>${t("payNowS")}</small></button></div>
+    <p class="msg">${S.pay==="upi"&&CONFIG.UPI_ID?t("payUpi",{u:esc(CONFIG.UPI_ID)}):t("payAtShop",{a:fmt(pay)})+(CONFIG.UPI_ID?"<br>"+t("payUpi",{u:esc(CONFIG.UPI_ID)}):"")}</p></div>`;
+  $("finAmt").textContent=fmt(pay);syncCart();if(S.type==="delivery")initDeliveryMap();
+}
+function rm(c){c=decodeURIComponent(c);delete cart[c];pendingId=null;store.set("ps_cart",cart);syncCart();renderCart()}
+function setType(x){if(x==="pickup"&&CONFIG.PICKUP_ON===false){toast(t("pickOff"));return}const can=CONFIG.DELIVERY_ON&&sub()>=CONFIG.DELIVERY_MIN;if(x==="delivery"&&!can){toast(CONFIG.DELIVERY_ON?t("needMsg",{n:fmt(CONFIG.DELIVERY_MIN-sub()),m:fmt(CONFIG.DELIVERY_MIN)}):t("delOff"));return}S.type=x;renderCart()}
+function normalizeAkolaAddr(a){
+  let s=String(a||"").trim().replace(/[\s,]+$/g,"");
+  if(!s)return"";
+  s=s.replace(/(?:[,\s]+(?:akola|maharashtra|mh))+\s*$/i,"").replace(/[\s,]+$/g,"");
+  return s?s+", Akola, Maharashtra":"Akola, Maharashtra";
+}
+function haversineKm(lat1,lng1,lat2,lng2){
+  const R=6371,rad=Math.PI/180,dLat=(lat2-lat1)*rad,dLng=(lng2-lng1)*rad;
+  const a=Math.sin(dLat/2)**2+Math.cos(lat1*rad)*Math.cos(lat2*rad)*Math.sin(dLng/2)**2;
+  return R*2*Math.atan2(Math.sqrt(a),Math.sqrt(1-a));
+}
+function isInAppBrowser(){return /WhatsApp|Instagram|FBAN|FBAV|Line|Telegram/i.test(navigator.userAgent||"")}
+function saveDraftAddr(){store.set("ps_draft_addr",{addr:S.addr||"",maps:S.maps||"",lat:pinLat,lng:pinLng})}
+(function(){const d=store.get("ps_draft_addr",null);if(d&&typeof d==="object"){if(d.addr)S.addr=String(d.addr);if(d.maps)S.maps=String(d.maps);if(isFinite(Number(d.lat))&&isFinite(Number(d.lng))){pinLat=Number(d.lat);pinLng=Number(d.lng)}}})();
+
+var pinLat=null,pinLng=null,mapFull=false,mapInfoText="",mapInfoCls="",leafMap=null,leafPin=null,leafCircle=null,leafLoading=false,leafReady=false;
+function setMapInfo(txt,cls){mapInfoText=txt;mapInfoCls=cls||"";const el=$("mapInfo");if(el){el.textContent=txt;el.className="map-info "+mapInfoCls}}
+function setLocMsg(txt){const el=$("locMsg");if(el)el.textContent=txt}
+
+function ensureLeaflet(cb){
+  if(leafReady&&window.L){cb();return}
+  if(leafLoading){const wait=setInterval(()=>{if(leafReady&&window.L){clearInterval(wait);cb()}},150);return}
+  leafLoading=true;
+  const css=document.createElement("link");
+  css.rel="stylesheet";css.href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css";
+  document.head.appendChild(css);
+  const js=document.createElement("script");
+  js.src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js";
+  js.onload=()=>{leafReady=true;leafLoading=false;cb()};
+  js.onerror=()=>{leafLoading=false;setMapInfo("Map tiles could not load right now. You can still type your address above and place your order.","err")};
+  document.head.appendChild(js);
+}
+
+function applyPin(lat,lng){
+  const sLat=Number(CONFIG.SHOP_LAT)||20.6923,sLng=Number(CONFIG.SHOP_LNG)||77.0030,maxR=Number(CONFIG.DELIVERY_RADIUS_KM)||8;
+  const dist=haversineKm(sLat,sLng,lat,lng);
+  if(dist>maxR){
+    setMapInfo("Ye location shop se "+dist.toFixed(1)+" km door hai. Home delivery sirf "+maxR+" km ke andar available hai.","err");
+    toast("Location "+maxR+" km range ke bahar hai.");
+    if(leafPin&&pinLat!==null&&pinLng!==null)leafPin.setLatLng([pinLat,pinLng]);
+    return false;
+  }
+  pinLat=Number(lat.toFixed(6));pinLng=Number(lng.toFixed(6));
+  S.maps="https://www.google.com/maps?q="+pinLat+","+pinLng;
+  const mf=$("mapsF");if(mf)mf.value=S.maps;
+  saveDraftAddr();
+  if(leafMap&&window.L){
+    if(!leafPin){
+      leafPin=L.marker([pinLat,pinLng],{draggable:true}).addTo(leafMap);
+      leafPin.on("dragend",()=>{const p=leafPin.getLatLng();applyPin(p.lat,p.lng)});
+    }else leafPin.setLatLng([pinLat,pinLng]);
+    leafMap.panTo([pinLat,pinLng]);
+  }
+  setMapInfo("Location set ("+dist.toFixed(1)+" km from shop). Sahi jagah na ho toh pin kheench kar adjust karein. Neeche address type karna zaroori hai.","ok");
+  return true;
+}
+
+function initDeliveryMap(){
+  const box=$("delMap");if(!box)return;
+  if(isInAppBrowser())setLocMsg("GPS location ke liye browser menu se Open in Chrome ya Safari karein.");
+  ensureLeaflet(()=>{
+    const el=$("delMap");if(!el)return;
+    const sLat=Number(CONFIG.SHOP_LAT)||20.6923,sLng=Number(CONFIG.SHOP_LNG)||77.0030,maxR=Number(CONFIG.DELIVERY_RADIUS_KM)||8;
+    if(leafMap){try{leafMap.remove()}catch(e){}leafMap=null;leafPin=null;leafCircle=null}
+    const center=(pinLat!==null&&pinLng!==null)?[pinLat,pinLng]:[sLat,sLng];
+    leafMap=L.map(el,{zoomControl:true}).setView(center,13);
+    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:"OpenStreetMap"}).addTo(leafMap);
+    leafCircle=L.circle([sLat,sLng],{radius:maxR*1000,color:"#3F6B2A",weight:2,fillColor:"#93C572",fillOpacity:0.14}).addTo(leafMap);
+    L.circleMarker([sLat,sLng],{radius:7,color:"#1E2E14",fillColor:"#3F6B2A",fillOpacity:1,weight:2}).addTo(leafMap).bindPopup("Patanjali Store, Akola (MH)");
+    if(pinLat!==null&&pinLng!==null){
+      leafPin=L.marker([pinLat,pinLng],{draggable:true}).addTo(leafMap);
+      leafPin.on("dragend",()=>{const p=leafPin.getLatLng();applyPin(p.lat,p.lng)});
+    }
+    leafMap.on("click",e=>applyPin(e.latlng.lat,e.latlng.lng));
+    setTimeout(()=>{if(leafMap)leafMap.invalidateSize()},180);
+  });
+}
+
+function toggleMapFull(){
+  mapFull=!mapFull;
+  const w=$("mapWrap");if(w)w.classList.toggle("fs",mapFull);
+  const b=w&&w.querySelector(".map-bar button");if(b)b.textContent=mapFull?"Done":"Full screen";
+  document.body.classList.toggle("lock",mapFull||view==="cats");
+  setTimeout(()=>{if(leafMap)leafMap.invalidateSize()},200);
+}
+
+function finishGps(p){
+  const btn=$("locBtn");if(btn){btn.disabled=false;btn.textContent=t("shareLoc")}
+  const ok=applyPin(p.coords.latitude,p.coords.longitude);
+  if(ok)toast(t("locOk"));
+  setLocMsg(ok?"Current location pin ho gayi hai. Ab neeche apna full address type karein.":"Location shop ke "+CONFIG.DELIVERY_RADIUS_KM+" km range ke bahar dikh rahi hai. Map par Akola mein pin karein.");
+}
+
+function handleGpsError(err,retried){
+  const btn=$("locBtn");
+  if(err&&err.code===3&&!retried){
+    setLocMsg("Signal slow hai, dobara try ho raha hai...");
+    navigator.geolocation.getCurrentPosition(finishGps,e2=>handleGpsError(e2,true),{enableHighAccuracy:false,timeout:12000,maximumAge:60000});
+    return;
+  }
+  if(btn){btn.disabled=false;btn.textContent=t("shareLoc")}
+  if(err&&err.code===1){
+    setLocMsg("Location blocked hai. Browser ke address bar mein lock/tune icon par tap karke Location ko Allow karein, ya map par manually pin karein.");
+  }else if(err&&err.code===2){
+    setLocMsg("Phone ka GPS/Location OFF hai. Use ON karke dobara try karein, ya map par pin karein.");
+  }else{
+    setLocMsg("Location time out ho gayi. Map par tap karke pin set karein ya sirf address type karein.");
+  }
+  toast("Map par manually pin kar sakte hain.");
+}
+
+function getLoc(){
+  if(isInAppBrowser())setLocMsg("Note: WhatsApp/Instagram browser mein GPS block ho sakta hai. Chrome/Safari mein kholein ya map par pin karein.");
+  if(!navigator.geolocation){setLocMsg("Is browser mein GPS support nahi hai. Map par pin karein ya address type karein.");return}
+  const btn=$("locBtn");if(btn){btn.disabled=true;btn.textContent="Finding your location..."}
+  // Must stay synchronous inside click handler so browser shows permission popup reliably
+  navigator.geolocation.getCurrentPosition(finishGps,err=>handleGpsError(err,false),{enableHighAccuracy:true,timeout:10000,maximumAge:30000});
+  if(navigator.permissions&&navigator.permissions.query){
+    navigator.permissions.query({name:"geolocation"}).then(st=>{
+      if(st.state==="denied"){
+        if(btn){btn.disabled=false;btn.textContent=t("shareLoc")}
+        setLocMsg("Location blocked hai. Address bar ke lock/tune icon se Location Allow karein, ya map par pin karein.");
+      }
+    }).catch(()=>{});
+  }
+}
+
+/* ============ ORDERS ============ */
+function slotLabel(k){const s=slots().find(x=>x.k===k);return (s||slots()[0]).l}
+let ordering=false,pendingId=null;
+async function placeOrder(){
+  if(ordering)return;
+  if(!hasUser()){askDetails();return}
+  const L=lines();if(!L.length)return;
+  if(S.type==="pickup"&&CONFIG.PICKUP_ON===false){toast(t("pickOff"));return}
+  if(S.type==="delivery"){
+    if(!S.addr.trim()){toast(pinLat!==null?"Map pin set hai. Kripya apna full address bhi type karein.":t("askAddr"));const af=$("addrF");if(af)af.focus();return}
+    if(pinLat!==null&&pinLng!==null){
+      const dKm=haversineKm(Number(CONFIG.SHOP_LAT)||20.6923,Number(CONFIG.SHOP_LNG)||77.0030,pinLat,pinLng);
+      const rKm=Number(CONFIG.DELIVERY_RADIUS_KM)||8;
+      if(dKm>rKm+0.05){toast("Delivery sirf "+rKm+" km ke andar available hai.");return}
+    }
+  }
+  if(S.type==="delivery"&&(!CONFIG.DELIVERY_ON||sub()<CONFIG.DELIVERY_MIN)){toast(t("delOff"));return}
+  const fee=S.type==="delivery"?CONFIG.DELIVERY_CHARGE:0,total=r2(sub()+fee),d=new Date();
+  if(!pendingId)pendingId="PS"+String(d.getDate()).padStart(2,"0")+String(d.getMonth()+1).padStart(2,"0")+"-"+Math.floor(1000+Math.random()*9000);
+  const o={id:pendingId,time:d.toISOString(),name:user.name,mobile:user.mobile,type:S.type,address:S.type==="delivery"?normalizeAkolaAddr(S.addr):"",maps:S.type==="delivery"?S.maps:"",slot:slotLabel(S.slot),note:S.note,pay:S.pay,fee,total,mrpTotal:mrpTotal(),status:"New",store:CONFIG.STORE_NAME,
+    items:L.map(l=>({code:l.v.c,name:l.p.name,size:l.v.l,mrp:l.v.mrp,price:pr(l.v).s,qty:l.q}))};
+  ordering=true;const fb=document.querySelector("#final .primary");if(fb)fb.disabled=true;
+  try{
+    if(CONFIG.API_URL){
+      const res=await apiCall("placeOrder",{order:o});
+      if(res){
+        const g=Number(res.grand_total);if(res.grand_total!=null&&isFinite(g))o.total=g;
+        const f=Number(res.delivery_fee);if(res.delivery_fee!=null&&isFinite(f))o.fee=f;
+        const sid=res.order_id||res.id;if(sid)o.id=String(sid);
+        if(Array.isArray(res.items)&&res.items.length)o.items=res.items.map(i=>({code:i.variant_id,name:i.product_name,size:i.weight_label,mrp:i.unit_mrp,price:i.unit_price,qty:i.qty,free:!!i.is_free}));
+      }
+    }
+  }catch(err){
+    toast(err.message||t("orderFail"));
+    if(["DELIVERY_OFF","PICKUP_OFF","BELOW_MINIMUM","OUT_OF_STOCK","INSUFFICIENT_STOCK","ITEM_UNAVAILABLE","PRICE_CHANGED"].includes(err.code))loadCatalog();
+    return;
+  }finally{ordering=false;if(fb)fb.disabled=false}
+  pendingId=null;
+  const all=store.get("ps_orders",[]);all.unshift(o);all.length=Math.min(all.length,50);store.set("ps_orders",all);
+  cart={};store.set("ps_cart",cart);S.note="";PRODUCTS.forEach(p=>delete selV[p.id]);syncCart();showDone(o);
+}
+function waText(o){
+  return`New order - ${CONFIG.STORE_NAME}\nOrder: ${o.id}\nName: ${o.name}\nMobile: ${o.mobile}\nType: ${o.type==="delivery"?"Home delivery":"Shop pickup"} (${o.slot})\n`+(o.type==="delivery"?`Address: ${o.address}\n${o.maps?"Location: "+o.maps+"\n":""}`:"")+o.items.map(i=>i.free?`- ${i.name}${i.size?" "+i.size:""} x ${i.qty} (FREE)`:`- ${i.name}${i.size?" "+i.size:""} x ${i.qty} @ ${fmt(i.price)} = ${fmt(i.price*i.qty)}`).join("\n")+`\n`+(o.mrpTotal>o.total-o.fee?`Total savings: ${fmt(r2(o.mrpTotal-(o.total-o.fee)))}\n`:"")+(o.fee?`Delivery: ${fmt(o.fee)}\n`:"")+`Total: ${fmt(o.total)}\nPayment: ${o.pay==="upi"?"UPI":"Pay at shop"}`+(o.note?`\nNote: ${o.note}`:"");
+}
+const waLink=o=>`https://wa.me/${CONFIG.WHATSAPP_NUMBER}?text=${encodeURIComponent(waText(o))}`;
+function showDone(o){
+  const sv=r2(o.mrpTotal-(o.total-o.fee));
+  $("vDone").innerHTML=`<div class="done"><div class="ck">${ic("check")}</div><h2 class="serif">${t("done")}</h2><div class="sn">${esc(CONFIG.STORE_NAME)}</div><p>${t("orderNo")}</p><div class="no">${esc(o.id)}</div>
+   <div class="box">${o.items.map(i=>`<div class="row"><span>${esc(i.name)}${i.size?" · "+esc(i.size):""} x ${i.qty}</span><span>${i.free?t("freeTag"):fmt(i.price*i.qty)}</span></div>`).join("")}${sv>0?`<div class="row g"><span>${t("discount")}</span><span>- ${fmt(sv)}</span></div>`:""}${o.fee?`<div class="row"><span>${t("fee")}</span><span>${fmt(o.fee)}</span></div>`:""}<div class="row tt"><span>${t("total")}</span><span>${fmt(o.total)}</span></div></div>
+   ${alertCardHtml("doneAlertBox")}<a class="primary wa" href="${waLink(o)}" target="_blank" rel="noopener">${ic("chat")}${t("sendWA")}</a><button class="ghost" onclick="go('home')">${t("newO")}</button></div>`;
+  go("done");
+}
+const STK={new:"stNew",placed:"stNew",accepted:"stAccepted",packed:"stPacked",out_for_delivery:"stOut",delivered:"stDelivered",ready_for_pickup:"stReady",picked_up:"stPicked","picked up":"stPicked",cancelled:"stCancelled"};
+const stL=s=>{const k=STK[String(s||"").toLowerCase()];return k?t(k):String(s||"")};
+const DONE_ST=["delivered","picked_up","picked up","cancelled"];
+let trackOK=true,syncing=false;
+async function syncTrack(){            /* batched live status check; safe if individual orders are missing */
+  if(!trackOK||syncing||!CONFIG.API_URL)return;syncing=true;
+  try{
+    const all=store.get("ps_orders",[]);
+    const open=all.slice(0,12).filter(o=>!DONE_ST.includes(String(o.status).toLowerCase())&&o.id&&o.mobile);
+    if(!open.length)return;
+    let ch=false;
+    try{
+      const br=await apiCall("orders.trackBatch",{orders:open.map(o=>({order_id:o.id,mobile:o.mobile}))});
+      const map=(br&&br.results)||{};
+      open.forEach(o=>{const r=map[o.id];if(r&&r.status&&r.status!==o.status){o.status=r.status;ch=true}});
+    }catch(e){
+      if(e.code==="UNKNOWN_ACTION"){
+        for(const o of open.slice(0,8)){
+          try{const r=await apiCall("orders.track",{order_id:o.id,mobile:o.mobile});if(r&&r.status&&r.status!==o.status){o.status=r.status;ch=true}}
+          catch(e2){if(e2.code==="UNKNOWN_ACTION"){trackOK=false;break}if(e2.code==="NETWORK")break}
+        }
+      }
+    }
+    if(ch){store.set("ps_orders",all);if(view==="track")renderTrack(true)}
+  }finally{syncing=false}
+}
+let myOrdersBusy=false,trackLookupMob=String((user&&user.mobile)||"").replace(/\D/g,"").slice(-10);
+function mapServerOrder(x){
+  return{
+    id:String(x.order_id||x.id||""),
+    time:x.created_at||x.time||new Date().toISOString(),
+    name:String(x.customer_name||x.name||""),
+    mobile:String(x.customer_mobile||x.mobile||"").replace(/\D/g,"").slice(-10),
+    type:x.order_type||x.type||"pickup",
+    slot:String(x.slot_label||x.slot||""),
+    pay:String(x.pay_mode||"").toLowerCase().includes("upi")?"upi":"shop",
+    fee:Number(x.delivery_fee||0),
+    total:Number(x.grand_total||x.total||0),
+    mrpTotal:Number(x.product_total||0),
+    status:String(x.status||"placed"),
+    cancel_reason:String(x.cancel_reason||""),
+    items:(Array.isArray(x.items)?x.items:[]).map(i=>({
+      code:i.variant_id!=null?i.variant_id:i.code,
+      name:String(i.product_name||i.name||""),
+      size:String(i.weight_label||i.size||""),
+      mrp:Number(i.unit_mrp||i.mrp||0),
+      price:Number(i.unit_price!=null?i.unit_price:i.price||0),
+      qty:Number(i.qty||1),
+      free:!!(i.is_free||i.free)
+    }))
+  };
+}
+async function loadMyOrders(mobileOverride,showMsg){
+  const mob=String(mobileOverride||trackLookupMob||(user&&user.mobile)||"").replace(/\D/g,"").slice(-10);
+  if(mob.length!==10){if(showMsg)toast(t("askMob"));return}
+  if(!CONFIG.API_URL||myOrdersBusy)return;
+  myOrdersBusy=true;trackLookupMob=mob;
+  try{
+    const res=await apiCall("orders.my",{mobile:mob});
+    const list=(res&&Array.isArray(res.orders))?res.orders.map(mapServerOrder):[];
+    if(list.length){
+      const existing=store.get("ps_orders",[]).filter(o=>String(o.mobile||"").replace(/\D/g,"").slice(-10)!==mob);
+      const merged=list.concat(existing).sort((a,b)=>(Date.parse(b.time)||0)-(Date.parse(a.time)||0)).slice(0,50);
+      store.set("ps_orders",merged);
+      if(!hasUser()&&list[0].name){user={name:list[0].name,mobile:mob};store.set("ps_user",user);renderHello()}
+      if(showMsg)toast(list.length+" order mile.");
+    }else if(showMsg){
+      toast(t("noOrders"));
+    }
+    if(view==="track")renderTrack(true);
+    loadInbox();
+    healPushToken(false);
+  }catch(e){
+    if(showMsg)toast(e.message||t("orderFail"));
+  }finally{
+    myOrdersBusy=false;
+  }
+}
+function lookupTrackByPhone(){
+  const el=$("trackMobF");
+  const m=el?el.value.replace(/\D/g,"").slice(-10):"";
+  if(m.length!==10){toast(t("askMob"));return}
+  loadMyOrders(m,true);
+}
+function phoneLookupBoxHtml(){
+  const cur=trackLookupMob||String((user&&user.mobile)||"").replace(/\D/g,"").slice(-10);
+  return `<div class="box"><h3>Apne Orders Dekhein</h3><p class="msg" style="margin-top:0">Order ID ki zaroorat nahi hai. Sirf apna 10-digit mobile number daalein.</p><input class="fld" id="trackMobF" type="tel" inputmode="numeric" maxlength="10" placeholder="10-digit mobile number" oninput="this.value=this.value.replace(/\D/g,'')" value="${esc(cur)}"><button type="button" class="primary" style="margin-top:10px;min-height:48px;font-size:16px" onclick="lookupTrackByPhone()">Orders Dekhein</button></div>`;
+}
+function renderTrack(noSync){
+  const o=store.get("ps_orders",[]),el=$("vTrack");
+  const mob=String((user&&user.mobile)||trackLookupMob||"").replace(/\D/g,"").slice(-10);
+  if(!o.length){
+    el.innerHTML=`<div class="vh"><h2 class="serif">${t("yourOrders")}</h2></div>`+phoneLookupBoxHtml()+`<div class="empty" style="padding:26px 20px">${ic("box")}<p>${myOrdersBusy?"Orders load ho rahe hain...":t("noOrders")}</p><button class="ghost" onclick="go('home')">${t("contShop")}</button></div>`;
+    if(!noSync&&mob.length===10)loadMyOrders(mob,false);
+    return;
+  }
+  el.innerHTML=`<div class="vh"><h2 class="serif">${t("yourOrders")}</h2></div>`+phoneLookupBoxHtml()+alertCardHtml("")+inboxCardHtml()+o.map((x,n)=>`<div class="box">
+    <div class="ord"><b>${esc(x.id)}</b><span class="pill2">${esc(stL(x.status))}</span></div>
+    <div class="sum">${new Date(x.time).toLocaleString({en:"en-IN",hi:"hi-IN",mr:"mr-IN"}[lang],{day:"numeric",month:"short",hour:"numeric",minute:"2-digit"})} · ${x.items.map(i=>esc(i.name)+" x"+i.qty).join(", ")}</div>
+    ${x.cancel_reason?`<p class="msg" style="margin:0 0 8px">Reason: ${esc(x.cancel_reason)}</p>`:""}
+    <div class="ord"><b>${fmt(x.total)}</b><button class="link" onclick="reorder(${n})">${t("reorder")}</button></div></div>`).join("");
+  if(!noSync){if(mob.length===10)loadMyOrders(mob,false);else syncTrack();loadInbox();healPushToken(false)}
+}
+function reorder(n){
+  const x=store.get("ps_orders",[])[n];if(!x)return;
+  const next={};
+  x.items.forEach(i=>{if(i.free)return;const e=BYCODE[i.code];if(e&&!e[0].out&&!e[0].v[e[1]].out)next[String(i.code)]=i.qty});
+  if(!Object.keys(next).length){toast(t("outStock"));return}
+  cart=next;pendingId=null;store.set("ps_cart",cart);
+  syncCart();go("cart");
+}
+
+/* ============ SHEETS / PROFILE ============ */
+function openSheet(h){$("sb").innerHTML=`<div class="grab"></div>`+h;$("sheet").classList.add("show")}
+let skipPop=false;
+function closeSheet(){$("sheet").classList.remove("show");activeVarPid=null;if(history.state&&history.state.vs){skipPop=true;history.back()}}
+function detForm(btn,fn){return`<label class="l">${t("name")}</label><input class="fld" id="dn" autocomplete="name" value="${esc(user.name||"")}"><label class="l">${t("mob")}</label><input class="fld" id="dm" type="tel" inputmode="numeric" autocomplete="tel-national" maxlength="10" oninput="this.value=this.value.replace(/\\D/g,'')" value="${esc(user.mobile||"")}"><button class="primary" style="margin-top:16px" onclick="${fn}()">${btn}</button>`}
+function askDetails(){openSheet(`<h3 class="serif">${t("detT")}</h3>${detForm(t("confirm"),"saveDetails")}`)}
+function openProfile(){openSheet(`<h3 class="serif">${t("profile")}</h3>${detForm(t("saveBtn"),"saveProfile")}<button class="ghost" onclick="clearUser()">${t("clear")}</button>`)}
+function readDet(){
+  const n=$("dn").value.trim(),m=$("dm").value.replace(/\D/g,"").slice(-10);
+  if(!n){toast(t("askName"));return null}
+  if(!/^\d{10}$/.test(m)){toast(t("askMob"));return null}
+  user={name:n,mobile:m};store.set("ps_user",user);renderHello();return user;
+}
+function saveDetails(){if(readDet()){closeSheet();placeOrder()}}
+function saveProfile(){if(readDet()){closeSheet();toast(t("saved"));if(view==="cart")renderCart()}}
+async function clearUser(){await removePushTokenOnLogout();user={};store.set("ps_user",{});closeSheet();renderHello();if(view==="cart")renderCart();if(view==="track")renderTrack(true)}
+function renderHello(){const h=$("hello");if(!h)return;if(hasUser()){h.textContent=t("hello",{n:user.name});h.hidden=false}else h.hidden=true}
+
+/* ============ NAVIGATION / LANGUAGE ============ */
+const NAVIDX={home:0,cats:1,plist:1,track:2,cart:3,done:0};
+function go(v,fromPlist){
+  const prev=view;view=v;
+  ["Home","Cats","Plist","Cart","Track","Done"].forEach(x=>$("v"+x).hidden=(x.toLowerCase()!==v));
+  document.body.classList.toggle("lock",v==="cats");
+  const i=NAVIDX[v];$("pl").style.setProperty("--i",i);
+  [0,1,2,3].forEach(k=>{const b=$("n"+k),on=k===i;if(on&&!b.classList.contains("on")){b.classList.add("pop");setTimeout(()=>b.classList.remove("pop"),520)}b.classList.toggle("on",on)});
+  if(v==="home")renderHome();
+  if(v==="cats"){renderCats(false)}
+  if(v==="cart")renderCart();
+  if(v==="track")renderTrack();
+  syncCart();
+  if(!fromPlist&&v!=="cats")window.scrollTo({top:0});
+  if(prev==="plist"&&v!=="plist"&&history.state&&history.state.v==="plist")history.back();
+}
+const ADDR0=CONFIG.STORE_ADDRESS;
+function applyHeader(){
+  $("locTxt").textContent={en:CONFIG.STORE_ADDRESS,hi:CONFIG.STORE_ADDRESS===ADDR0?"सिंधी कैंप, पक्की खोली, अकोला":CONFIG.STORE_ADDRESS,mr:CONFIG.STORE_ADDRESS===ADDR0?"सिंधी कॅम्प, पक्की खोली, अकोला":CONFIG.STORE_ADDRESS}[lang];
+  $("callBtn").href="tel:"+CONFIG.STORE_PHONE;
+}
+function applyLang(soft){
+  document.documentElement.lang=lang;
+  document.querySelectorAll("[data-i]").forEach(e=>e.textContent=t(e.dataset.i));
+  document.querySelectorAll("[data-ph]").forEach(e=>e.placeholder=t(e.dataset.ph));
+  $("hLangs").innerHTML=LORD.map(k=>`<button class="${k===lang?"on":""}" onclick="setLang('${k}')" aria-label="${LF[k]}">${LN[k]}</button>`).join("");
+  $("hLangs").setAttribute("aria-label",t("langLbl"));
+  applyHeader();renderHello();
+  if(view==="home")renderHome();else if(view==="cats")renderCats(true);else if(view==="plist"&&!soft)showPlist(false);else if(view==="cart")renderCart();else if(view==="track")renderTrack();else if(view==="done"&&!soft)go("home");
+  syncCart();
+}
+function setLang(k){lang=k;store.set("ps_lang",k);applyLang()}
+let tt;function toast(m){const e=$("toast");e.textContent=m;e.classList.add("show");clearTimeout(tt);tt=setTimeout(()=>e.classList.remove("show"),1800)}
+
+/* ============ BANNERS (default slides, replaced by admin banners when available) ============ */
+const bn=$("banner"),DEFSLIDES=bn.innerHTML;let dots=[...$("dots").children],bi=0,BANNERS=[];
+bn.addEventListener("scroll",()=>{bi=Math.round(bn.scrollLeft/bn.clientWidth);dots.forEach((d,i)=>d.classList.toggle("on",i===bi))},{passive:true});
+bn.addEventListener("click",e=>{const el=e.target.closest("[data-b]");if(el)bannerGo(BANNERS[+el.dataset.b])});
+if(!matchMedia("(prefers-reduced-motion:reduce)").matches)setInterval(()=>{const n=bn.children.length;if(view!=="home"||$("bannerWrap").hidden||n<2)return;bn.scrollTo({left:((bi+1)%n)*bn.clientWidth,behavior:"smooth"})},4200);
+function renderBanners(list){
+  const L=(list||[]).filter(b=>b&&/^https:\/\//i.test(String(b.image_url||""))).sort((a,b)=>(Number(a.sort_order)||0)-(Number(b.sort_order)||0));
+  if(!L.length){
+    if(bn.dataset.custom){bn.innerHTML=DEFSLIDES;delete bn.dataset.custom;BANNERS=[];$("dots").innerHTML="<i class=\"on\"></i><i></i><i></i>";dots=[...$("dots").children];bi=0}
+    return;
+  }
+  BANNERS=L;bn.dataset.custom="1";
+  bn.innerHTML=L.map((b,i)=>`<div class="slide ib" data-b="${i}" role="button"><img src="${esc(cdnImg(b.image_url,900))}" alt="" onerror="this.parentElement.style.display='none'">${b.title?`<div class="cap">${esc(b.title)}</div>`:""}</div>`).join("");
+  $("dots").innerHTML=L.map((_,i)=>`<i class="${i?"":"on"}"></i>`).join("");dots=[...$("dots").children];bi=0;bn.scrollLeft=0;
+}
+function bannerGo(b){
+  if(!b)return;const tg=String(b.link_target||"");
+  if(b.link_type==="category"){
+    if(CATMAP.subIdx[tg]!==undefined)openSub(CATMAP.subIdx[tg]);else if(CATMAP.mainIdx[tg]!==undefined)openMain(CATMAP.mainIdx[tg]);
+  }else if(b.link_type==="product"){
+    const i=CATMAP.pidx[tg];if(i!==undefined){query=PRODUCTS[i].name;$("q").value=query;go("home")}
+  }else if(b.link_type==="url"&&/^https:\/\//i.test(tg))window.open(tg,"_blank","noopener");
+}
+
+/* ============ BACKEND ============ */
+let catReady=false,catFailed=false,CATMAP={mainIdx:{},subIdx:{},pidx:{}},FREE=[];
+async function apiCall(action,data){
+  const ctl=typeof AbortController!=="undefined"?new AbortController():null,tm=ctl?setTimeout(()=>ctl.abort(),45000):0;
+  let j;
+  try{
+    const r=await fetch(CONFIG.API_URL,{method:"POST",headers:{"Content-Type":"text/plain;charset=UTF-8"},body:JSON.stringify({action,data:data||{}}),redirect:"follow",signal:ctl?ctl.signal:undefined});
+    const raw=await r.text();try{j=JSON.parse(raw)}catch(pe){const x=new Error(t("orderFail"));x.code="BAD_RESPONSE";throw x}
+  }catch(e){const x=new Error(t("orderFail"));x.code="NETWORK";throw x}
+  finally{clearTimeout(tm)}
+  if(!j||!j.ok){const er=(j&&j.error)||{};const e=new Error(er.message||t("orderFail"));e.code=er.code;e.extra=er.extra;throw e}
+  return j.data;
+}
+function toPortalData(c,old){
+  const mainIdx={},subIdx={},pidx={},oldM={},oldS={};
+  old.M.forEach(m=>oldM[m[0]]=m[3]);
+  old.S.forEach(s=>oldS[s[2]]=s[1]);
+  const cats=c.categories||[],mains=cats.filter(x=>!x.parent_id),subs=cats.filter(x=>x.parent_id);
+  const M=mains.map((x,i)=>{mainIdx[x.category_id]=i;return [x.name_en,x.name_hi||x.name_en,x.name_mr||x.name_en,oldM[x.name_en]||"leaf",x.image_url||""]});
+  const S=[];
+  subs.forEach(x=>{if(mainIdx[x.parent_id]===undefined)return;subIdx[x.category_id]=S.length;S.push([mainIdx[x.parent_id],oldS[x.name_en]||"bowl",x.name_en,x.name_hi||x.name_en,x.name_mr||x.name_en,x.image_url||""])});
+  const P=[];
+  (c.products||[]).forEach(p=>{
+    if(subIdx[p.category_id]===undefined)return;
+    const vs=(p.variants||[]).map(v=>{
+      const mrp=Number(v.mrp),eff=Number(v.effective_price),sp=eff>0&&eff<mrp?eff:0;
+      const n=Number(v.variant_id),code=Number.isFinite(n)&&String(n)===String(v.variant_id).trim()?n:String(v.variant_id);   /* numeric codes stay numbers; text codes stay text */
+      return [code,v.weight_label||"",mrp,mrp,sp,truth(v.in_stock)?0:1];
+    });
+    if(vs.length){pidx[p.product_id]=P.length;P.push([p.name,subIdx[p.category_id],vs,p.image_url||""])}
+  });
+  const free=[];
+  (c.products||[]).forEach(p=>(p.free_rules||[]).forEach(r=>free.push({t:String(r.trigger_variant_id),f:String(r.free_variant_id),q:Math.max(1,Number(r.free_qty)||1),m:Math.max(1,Number(r.min_trigger_qty)||1)})));
+  return {M,S,P,mainIdx,subIdx,pidx,free};
+}
+function applyCatalog(c){
+  const d=toPortalData(c,BUILTIN);
+  CATMAP={mainIdx:d.mainIdx,subIdx:d.subIdx,pidx:d.pidx};FREE=d.free||[];
+  buildCatalog(d);
+  let pruned=false;Object.keys(cart).forEach(k=>{if(!BYCODE[k]){delete cart[k];pruned=true}});if(pruned)store.set("ps_cart",cart);
+  hasOffers=PRODUCTS.some(p=>p.v.some(v=>pr(v).save>0));
+  const st=c.settings||{},num=v=>(v!==undefined&&v!==null&&v!==""&&isFinite(Number(v)))?Number(v):null;
+  if(st.delivery_enabled!==undefined)CONFIG.DELIVERY_ON=truth(st.delivery_enabled);
+  if(num(st.delivery_min)!==null)CONFIG.DELIVERY_MIN=num(st.delivery_min);
+  if(num(st.delivery_charge)!==null)CONFIG.DELIVERY_CHARGE=num(st.delivery_charge);
+  if(st.pickup_enabled!==undefined)CONFIG.PICKUP_ON=truth(st.pickup_enabled);
+  if(st.store_name)CONFIG.STORE_NAME=String(st.store_name);
+  if(st.store_phone)CONFIG.STORE_PHONE=String(st.store_phone).replace(/[^\d+]/g,"")||CONFIG.STORE_PHONE;
+  const wa=String(st.whatsapp||"").replace(/\D/g,"");if(wa)CONFIG.WHATSAPP_NUMBER=wa.length===10?"91"+wa:wa;
+  if(st.store_address)CONFIG.STORE_ADDRESS=String(st.store_address);
+  if(st.upi_id!==undefined)CONFIG.UPI_ID=String(st.upi_id||"");
+  if(num(st.open_hour)!==null)CONFIG.OPEN_HOUR=num(st.open_hour);
+  if(num(st.close_hour)!==null)CONFIG.CLOSE_HOUR=num(st.close_hour);
+  if(st.map_url)CONFIG.MAP_URL=String(st.map_url);
+  if(num(st.delivery_radius_km)!==null)CONFIG.DELIVERY_RADIUS_KM=num(st.delivery_radius_km);
+  if(num(st.shop_lat)!==null)CONFIG.SHOP_LAT=num(st.shop_lat);
+  if(num(st.shop_lng)!==null)CONFIG.SHOP_LNG=num(st.shop_lng);
+  renderBanners(c.banners);
+  catReady=true;catFailed=false;
+  if(view==="plist"){if((plist.kind==="sub"&&SUBS[plist.idx])||(plist.kind==="main"&&MAINS[plist.idx]))showPlist(false);else go("home")}
+  applyLang(true);
+}
+async function loadCatalog(){
+  if(!CONFIG.API_URL)return;
+  try{
+    const c=await apiCall("catalog.get");
+    if(!c||!Array.isArray(c.products)||!Array.isArray(c.categories))throw new Error("bad catalog");
+    applyCatalog(c);store.set("ps_cat",c);
+  }catch(err){
+    console.warn("Catalog load failed:",err);
+    if(!catReady){catReady=true;catFailed=true;rerender()}
+    toast(t("catFail"));
+  }
+}
+function rerender(){if(view==="home")renderHome();else if(view==="cats")renderCats(true)}
+
+/* init */
+$("q").addEventListener("input",e=>{query=e.target.value;if(view!=="home")go("home");else renderHome()});
+hasOffers=PRODUCTS.some(p=>p.v.some(v=>pr(v).save>0));
+applyLang();
+(function(){                      /* show the last good catalogue instantly, refresh in background */
+  const c=store.get("ps_cat",null);
+  if(c&&Array.isArray(c.products)&&Array.isArray(c.categories)){try{applyCatalog(c)}catch(e){console.warn("cached catalogue ignored",e)}}
+})();
+if(!catReady){skeleton("gHome",6);setTimeout(()=>{if(!catReady){catReady=true;catFailed=true;rerender();toast(t("catFail"))}},8000)}
+loadCatalog();
+window.addEventListener("resize",()=>{if(view==="cats")moveInd()});
+</script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-messaging-compat.js"></script>
+<script>
+/* ============ FCM WEB PUSH (self-healing, data-only, single sw.js scope) ============ */
+const FCM_CFG = {
+  apiKey: "AIzaSyAEw_5bE9O3vehM2QonvVQ1NO-Tt4-svfg",
+  authDomain: "akola-patanjali.firebaseapp.com",
+  projectId: "akola-patanjali",
+  storageBucket: "akola-patanjali.firebasestorage.app",
+  messagingSenderId: "213208642552",
+  appId: "1:213208642552:web:dd21beda888a4b0f401c0d"
+};
+const FCM_VAPID_KEY = "BHKyT2CLyp2GjMpv8-yt4EKqN9IAn828Env3AAKZPlkhv3RcgofNTmbFNSnvVJN4dus76e6ghaE9fQijZlJHtDg";
+const FCM_HEAL_MS = 6 * 3600 * 1000;
+let swRegPromise = null, fcmMsg = null, fcmBusy = false, inboxItems = [], inboxLoading = false;
+
+function isIosDevice(){return /iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1)}
+function isStandaloneMode(){return window.matchMedia("(display-mode: standalone)").matches||window.navigator.standalone===true}
+function pushSupported(){return ("serviceWorker" in navigator)&&("Notification" in window)&&("PushManager" in window)}
+function iosNeedsHomeScreen(){return isIosDevice()&&!isStandaloneMode()}
+
+function ensureSw(){
+  if(!("serviceWorker" in navigator))return Promise.resolve(null);
+  if(!swRegPromise){
+    swRegPromise = navigator.serviceWorker.register("./sw.js",{scope:"./"}).catch(err=>{
+      console.warn("SW register failed:",err);
+      swRegPromise = null;
+      return null;
+    });
+  }
+  return swRegPromise;
+}
+
+function getFcmInstance(){
+  if(fcmMsg)return fcmMsg;
+  if(typeof firebase==="undefined"||!firebase.messaging)return null;
+  try{
+    if(!firebase.apps.length)firebase.initializeApp(FCM_CFG);
+    fcmMsg = firebase.messaging();
+    return fcmMsg;
+  }catch(e){
+    console.warn("FCM init failed:",e);
+    return null;
+  }
+}
+
+function getProofOrder(){
+  const all = store.get("ps_orders",[]);
+  const mob = String((user&&user.mobile)||"").replace(/\D/g,"").slice(-10);
+  if(mob.length===10){
+    const hit = all.find(o=>o&&o.id&&String(o.mobile||"").replace(/\D/g,"").slice(-10)===mob);
+    if(hit)return {mobile:mob,order_id:String(hit.id)};
+  }
+  const first = all.find(o=>o&&o.id&&String(o.mobile||"").replace(/\D/g,"").slice(-10).length===10);
+  if(first)return {mobile:String(first.mobile).replace(/\D/g,"").slice(-10),order_id:String(first.id)};
+  return null;
+}
+
+async function fetchCurrentFcmToken(){
+  if(!pushSupported())return "";
+  const reg = await ensureSw();
+  if(!reg)return "";
+  const m = getFcmInstance();
+  if(!m)return "";
+  try{
+    return await m.getToken({vapidKey:FCM_VAPID_KEY,serviceWorkerRegistration:reg}) || "";
+  }catch(e){
+    console.warn("getToken failed:",e);
+    return "";
+  }
+}
+
+async function savePushToken(token,proof){
+  if(!token||!proof||!proof.mobile||!proof.order_id||!CONFIG.API_URL)return false;
+  try{
+    await apiCall("push.save",{mobile:proof.mobile,order_id:proof.order_id,token});
+    store.set("ps_fcm_tok",token);
+    store.set("ps_fcm_meta",{mobile:proof.mobile,order_id:proof.order_id,at:Date.now()});
+    return true;
+  }catch(e){
+    console.warn("push.save failed:",e);
+    return false;
+  }
+}
+
+async function enableOrderAlerts(){
+  if(fcmBusy)return;
+  if(iosNeedsHomeScreen()){
+    toast("iPhone par alerts ke liye pehle Share se Add to Home Screen karein.");
+    return;
+  }
+  if(!pushSupported()){
+    toast("Is browser mein push notifications support nahi hai.");
+    return;
+  }
+  const proof = getProofOrder();
+  if(!proof){
+    toast("Alerts chalu karne ke liye pehle ek order place karein.");
+    return;
+  }
+  fcmBusy = true;
+  try{
+    const perm = await Notification.requestPermission();
+    if(perm!=="granted"){
+      toast(perm==="denied"?"Browser settings se notifications Allow karein.":"Notifications permission nahi mili.");
+      if(view==="track")renderTrack(true);
+      if(view==="done")refreshDoneAlertBox();
+      return;
+    }
+    const token = await fetchCurrentFcmToken();
+    if(!token){
+      toast("Alert token nahi mil saka. Thodi der baad dobara try karein.");
+      return;
+    }
+    const ok = await savePushToken(token,proof);
+    toast(ok?"Order alerts chalu ho gaye hain.":"Alert save nahi ho saka. Internet check karke dobara try karein.");
+    if(view==="track")renderTrack(true);
+    if(view==="done")refreshDoneAlertBox();
+  }finally{
+    fcmBusy = false;
+  }
+}
+
+async function sendTestAlert(){
+  if(fcmBusy)return;
+  const proof = getProofOrder();
+  if(!proof){toast("Pehle ek order place karein.");return}
+  const token = store.get("ps_fcm_tok","") || await fetchCurrentFcmToken();
+  if(!token){toast("Pehle order alerts ON karein.");return}
+  fcmBusy = true;
+  try{
+    const res = await apiCall("push.test",{mobile:proof.mobile,order_id:proof.order_id,token});
+    if(res&&res.sent>0)toast("Test notification bhej diya gaya hai.");
+    else if(res&&res.matchedRows===0)toast("Ye device registered nahi hai. Alerts dobara ON karein.");
+    else toast("Test alert nahi gaya. Thodi der baad try karein.");
+  }catch(e){
+    toast(e.message||"Test alert fail ho gaya.");
+  }finally{
+    fcmBusy = false;
+  }
+}
+
+async function healPushToken(force){
+  if(!pushSupported()||Notification.permission!=="granted")return;
+  const proof = getProofOrder();
+  if(!proof)return;
+  const meta = store.get("ps_fcm_meta",null);
+  if(!force&&meta&&meta.mobile===proof.mobile&&(Date.now()-Number(meta.at||0))<FCM_HEAL_MS)return;
+  const token = await fetchCurrentFcmToken();
+  if(!token)return;
+  const savedTok = store.get("ps_fcm_tok","");
+  if(force||token!==savedTok||!meta||meta.mobile!==proof.mobile||(Date.now()-Number(meta.at||0))>=FCM_HEAL_MS){
+    await savePushToken(token,proof);
+  }
+}
+
+async function removePushTokenOnLogout(){
+  try{
+    let token = store.get("ps_fcm_tok","");
+    if(!token&&pushSupported()&&Notification.permission==="granted"){
+      token = await fetchCurrentFcmToken();
+    }
+    if(token&&CONFIG.API_URL){
+      try{await apiCall("push.remove",{token})}catch(e){}
+    }
+    if(fcmMsg&&typeof fcmMsg.deleteToken==="function"){
+      try{await fcmMsg.deleteToken()}catch(e){}
+    }
+  }catch(e){}
+  store.set("ps_fcm_tok","");
+  store.set("ps_fcm_meta",null);
+}
+
+async function loadInbox(){
+  const proof = getProofOrder();
+  if(!proof||!CONFIG.API_URL||inboxLoading)return;
+  inboxLoading = true;
+  try{
+    const res = await apiCall("inbox.get",{mobile:proof.mobile,order_id:proof.order_id});
+    inboxItems = (res&&Array.isArray(res.items))?res.items:[];
+    if(view==="track")renderTrack(true);
+  }catch(e){
+    /* silent */
+  }finally{
+    inboxLoading = false;
+  }
+}
+
+function alertStatusInfo(){
+  if(iosNeedsHomeScreen())return {cls:"off",title:"Order Updates",msg:"iPhone par alerts ke liye pehle Share icon se Add to Home Screen karein, phir app wahan se kholein.",btn:""};
+  if(!pushSupported())return {cls:"off",title:"Order Updates",msg:"Is browser mein background notifications support nahi hai.",btn:""};
+  const perm = Notification.permission;
+  const saved = !!store.get("ps_fcm_tok","");
+  if(perm==="denied")return {cls:"blocked",title:"Order Alerts: Blocked",msg:"Browser settings mein is site ke notifications Allow karein, phir page reload karein.",btn:""};
+  if(perm==="granted"&&saved)return {cls:"on",title:"Order Alerts: ON",msg:"Aapke order updates seedha is phone par aayenge.",btn:"test"};
+  return {cls:"off",title:"Order Updates Chalu Karein?",msg:"Order accept, pack, ready aur delivery ke updates seedha phone par paane ke liye alerts ON karein.",btn:"enable"};
+}
+
+function alertCardHtml(idAttr){
+  const proof = getProofOrder();
+  if(!proof)return "";
+  const st = alertStatusInfo();
+  const acts = st.btn==="enable"
+    ? `<div class="ab-row"><button type="button" class="primary" style="min-height:46px;font-size:15px" onclick="enableOrderAlerts()">Alerts Chalu Karein</button></div>`
+    : st.btn==="test"
+    ? `<div class="ab-row"><button type="button" class="ghost" onclick="sendTestAlert()">Test Alert Bhejein</button><button type="button" class="ghost" onclick="enableOrderAlerts()">Refresh Alerts</button></div>`
+    : "";
+  return `<div class="box alert-box" ${idAttr?`id="${idAttr}"`:""}><h3>${esc(st.title)}</h3><p class="msg" style="margin-top:0">${esc(st.msg)}</p>${acts}</div>`;
+}
+
+function refreshDoneAlertBox(){
+  const el = $("doneAlertBox");
+  if(el)el.outerHTML = alertCardHtml("doneAlertBox");
+}
+
+function inboxCardHtml(){
+  if(!inboxItems.length)return "";
+  return `<div class="box"><h3>Recent Updates</h3>${inboxItems.slice(0,8).map(x=>`<div class="inbox-row"><b>${esc(x.title)}</b><span>${esc(x.body)}</span><small>${esc(new Date(x.ts).toLocaleString("en-IN",{day:"numeric",month:"short",hour:"numeric",minute:"2-digit"}))}</small></div>`).join("")}</div>`;
+}
+
+/* ============ CUSTOM PWA INSTALL POPUP (loading until installed or 15s fallback) ============ */
+let deferredInstall = null, pwaState = "idle", pwaTimer = null, pwaDismissed = store.get("ps_pwa_dismissed",0);
+const PWA_COOLDOWN_MS = 24 * 3600 * 1000;
+
+function showPwaCard(){
+  if(isStandaloneMode()||pwaState==="installing"||pwaState==="installed")return;
+  if(pwaDismissed&&(Date.now()-Number(pwaDismissed))<PWA_COOLDOWN_MS)return;
+  const card = $("pwaCard");
+  if(card&&deferredInstall)card.hidden = false;
+}
+function hidePwaCard(){
+  const card = $("pwaCard");
+  if(card)card.hidden = true;
+}
+function dismissPwaCard(){
+  pwaDismissed = Date.now();
+  store.set("ps_pwa_dismissed",pwaDismissed);
+  hidePwaCard();
+}
+function openPwaModal(title,msg,showSpin,showClose){
+  $("pwaModalTitle").textContent = title;
+  $("pwaModalMsg").textContent = msg;
+  $("pwaSpin").hidden = !showSpin;
+  $("pwaModalClose").hidden = !showClose;
+  $("pwaModal").hidden = false;
+}
+function closePwaModal(){
+  $("pwaModal").hidden = true;
+  if(pwaTimer){clearTimeout(pwaTimer);pwaTimer = null}
+}
+async function startPwaInstall(){
+  if(!deferredInstall||pwaState==="installing"||pwaState==="installed")return;
+  pwaState = "installing";
+  hidePwaCard();
+  const promptEv = deferredInstall;
+  deferredInstall = null;
+  try{
+    promptEv.prompt();
+    const choice = await promptEv.userChoice;
+    if(!choice||choice.outcome!=="accepted"){
+      pwaState = "idle";
+      return;
+    }
+    openPwaModal("App install ho raha hai","Kripya thoda wait karein. Home screen par app add hote hi ye band ho jayega.",true,false);
+    if(pwaTimer)clearTimeout(pwaTimer);
+    pwaTimer = setTimeout(()=>{
+      if(pwaState==="installing"){
+        pwaState = "idle";
+        openPwaModal("Install background mein chal raha hai","Aap apna kaam jaari rakh sakte hain. Kuch seconds mein app home screen par aa jayega.",false,true);
+      }
+    },15000);
+  }catch(e){
+    pwaState = "idle";
+    closePwaModal();
+  }
+}
+
+window.addEventListener("beforeinstallprompt",(e)=>{
+  e.preventDefault();
+  if(isStandaloneMode()||pwaState==="installing"||pwaState==="installed")return;
+  deferredInstall = e;
+  setTimeout(showPwaCard,1800);
+});
+window.addEventListener("appinstalled",()=>{
+  pwaState = "installed";
+  deferredInstall = null;
+  hidePwaCard();
+  if(pwaTimer){clearTimeout(pwaTimer);pwaTimer = null}
+  openPwaModal("App install ho gaya hai","Patanjali Store, Akola (MH) ab aapke home screen par ready hai.",false,true);
+  setTimeout(()=>{if(pwaState==="installed")closePwaModal()},2500);
+});
+
+if("serviceWorker" in navigator){
+  ensureSw();
+  navigator.serviceWorker.addEventListener("message",(e)=>{
+    if(e.data&&e.data.type==="OPEN_TRACK")go("track");
+  });
+}
+window.addEventListener("hashchange",()=>{if(location.hash==="#track")go("track")});
+if(location.hash==="#track")setTimeout(()=>go("track"),300);
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")healPushToken(false)});
+setTimeout(()=>healPushToken(false),2500);
+setInterval(()=>healPushToken(false),FCM_HEAL_MS);
+</script>
+</body>
+</html>
